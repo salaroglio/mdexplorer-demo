@@ -1,11 +1,20 @@
 {
-  "mde_workflow": 3,
+  "mde_workflow": 4,
   "title": "Gara: dal bando alla decisione",
   "description": "Dal bando trovato sul portale alla decisione dell'account manager se partecipare.",
   "variables": {
-    "codice": "il codice del bando su cui si fa il giro, scelto con «Avvia il giro»",
-    "capitolato": "il documento di gara che l'account manager ha scaricato dal portale per quel bando",
-    "ricerca": "la ricerca dell'account manager, con la domanda che lascia a ciascun responsabile"
+    "codice": {
+      "description": "il codice del bando su cui si fa il giro, scelto con «Avvia il giro»",
+      "from": "ricerca.avvia-giro"
+    },
+    "capitolato": {
+      "description": "il documento di gara che l'account manager ha scaricato dal portale per quel bando",
+      "from": "ricerca.avvia-giro"
+    },
+    "ricerca": {
+      "description": "la ricerca dell'account manager, con la domanda che lascia a ciascun responsabile",
+      "from": "ricerca.avvia-giro"
+    }
   },
   "steps": [
     {
@@ -29,9 +38,6 @@
       },
       "start": "ask-owner",
       "inputs": {
-        "codice": "{codice}",
-        "capitolato": "{capitolato}",
-        "ricerca": "{ricerca}",
         "criterio": "2 — competenza"
       }
     },
@@ -46,9 +52,6 @@
       },
       "start": "ask-owner",
       "inputs": {
-        "codice": "{codice}",
-        "capitolato": "{capitolato}",
-        "ricerca": "{ricerca}",
         "criterio": "4 — rischio contrattuale"
       }
     },
@@ -63,9 +66,6 @@
       },
       "start": "ask-owner",
       "inputs": {
-        "codice": "{codice}",
-        "capitolato": "{capitolato}",
-        "ricerca": "{ricerca}",
         "criterio": "3 — tempi di consegna"
       }
     },
@@ -84,8 +84,6 @@
       },
       "start": "auto",
       "inputs": {
-        "codice": "{codice}",
-        "ricerca": "{ricerca}",
         "schede": {
           "from": [
             "tecnica.scheda",
