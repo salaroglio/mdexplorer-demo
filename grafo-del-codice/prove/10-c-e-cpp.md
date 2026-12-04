@@ -29,9 +29,11 @@ scarica la prima volta, dalla finestra «Ambiente di sviluppo».
    ![C / C++ pronto e spuntato, Solo su richiesta](assets/schermate/ambiente-di-sviluppo-cpp.png)
 
 4. Premi **«Analizza il codice»**. In un paio di secondi la finestra dice **«Analisi del codice completata»**: 11 file
-   nell'ambito, 11 file del grafo caricati nel database, 0 falliti.
+   nell'ambito, 11 file del grafo caricati nel database, 0 falliti. Se hai fatto la [prova 8](08-il-codice-e-il-database.md)
+   c'è anche **«2 relazioni dall'SQL del codice ricollegate agli oggetti del database analizzati»**: la tabella `TICKET`
+   che il C++ legge e scrive è quella vera, di `tabelle.sql`.
 
-   ![Analisi del codice completata: 11 file nell'ambito, 11 file del grafo caricati, 0 falliti](assets/schermate/analisi-completata-cpp.png)
+   ![Analisi del codice completata: 11 file, 11 file del grafo caricati, 0 falliti, 2 relazioni dall'SQL ricollegate](assets/schermate/analisi-completata-cpp.png)
 
 5. Premi **«Apri il grafo»**, poi **«Mostra i file»**: due parti, `include` e `src`, e i loro 11 file con le relazioni.
 
@@ -63,8 +65,9 @@ Tre cose che un parser senza compilatore non saprebbe fare:
 - **La chiamata virtuale.** Il codice chiama `Punteggio` sulla classe base; le due regole concrete sono **dedotte**,
   perché quale delle due parte lo decide l'oggetto, quando il programma gira.
 
-L'SQL scritto nelle stringhe si legge come nel Visual Basic della [prova 6](06-visual-basic-e-sql.md): la tabella è un
-simbolo esterno, e la relazione è dedotta dal testo della query.
+L'SQL scritto nelle stringhe si legge come nel Visual Basic della [prova 6](06-visual-basic-e-sql.md): la relazione è
+dedotta dal testo della query, e va alla tabella `TICKET` del database se la [prova 8](08-il-codice-e-il-database.md) l'ha
+messa nel grafo; altrimenti a un simbolo esterno con il suo nome.
 
 ## Chiedi a Mark
 

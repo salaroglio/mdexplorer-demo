@@ -37,18 +37,24 @@ dentro, tu scegli quali leggere, e «Analizza il codice» lo fa: in pochi second
 
 In un paio di secondi la finestra mostra **«Analisi del codice completata»**:
 
-![Analisi del codice completata: 15 file nell'ambito, 15 rianalizzati, 15 file del grafo caricati; sotto, la tabella con 56 simboli da descrivere in 33 richieste](assets/schermate/analisi-completata.png)
+![Analisi del codice completata: 15 file nell'ambito, 15 rianalizzati, 15 file del grafo caricati, 0 falliti](assets/schermate/analisi-completata.png)
 
 - **15 file nell'ambito (modo git)**: i file C# della cartella, letti dall'elenco di Git.
 - **15 candidati, 15 rianalizzati**: la prima volta si legge tutto. Se la rifai senza toccare il codice, vedrai «0 rianalizzati».
 - **15 file del grafo caricati nel database, 0 falliti**: quanti file del grafo sono finiti nel database del grafo.
 
-Sotto c'è una tabella che all'inizio dice «non ancora calcolato»: i numeri si calcolano a comando, perché il calcolo
-rilegge tutti i file del grafo della cartella. Premi **«Ricalcola»**: in pochi secondi la tabella dice **56 simboli da
-descrivere in 15 file**, **33 richieste all'LLM** su 5 livelli, quanto occupa il database del grafo e quanto ne occupa
-questa cartella, e la riga «Descrizioni e triple calcolate il …» dice quando. È il preventivo del passo 2, che fai nella
-[prova 4](04-analizza-il-codice.md): ora «Descrivi con Mark» è acceso. In fondo, **«Apri il grafo»**
-([prova 2](02-guarda-il-grafo.md)) e **«Apri il report»**. Per adesso premi **«Apri il grafo»**.
+Ora «Descrivi con Mark» è acceso. In fondo ci sono **«Apri il grafo»** ([prova 2](02-guarda-il-grafo.md)) e **«Apri il
+report»**.
+
+Il preventivo del passo 2, che fai nella [prova 4](04-analizza-il-codice.md), si vede riaprendo la finestra: **«Chiudi»**,
+poi tasto destro su `esempio` → **«Ambiente di sviluppo…»**. Sotto «Descrivi con Mark» c'è una tabella che dice «non
+ancora calcolato»: i numeri si calcolano a comando, perché il calcolo rilegge tutti i file del grafo della cartella. Premi
+**«Ricalcola»**: in pochi secondi la tabella dice **56 simboli da descrivere in 15 file** e **34 richieste all'LLM** su 5
+livelli, e la riga «Descrizioni e triple calcolate il …» dice quando.
+
+![La tabella dopo «Ricalcola»: 56 simboli da descrivere in 15 file, 34 richieste all'LLM su 5 livelli](assets/schermate/tabella-descrizione.png)
+
+Per adesso premi **«Apri il grafo»**.
 
 Da questo momento Mark ha gli strumenti del grafo: MdExplorer li accende da solo dopo «Analizza il codice». Con Claude
 Code valgono anche nella conversazione già aperta; con GitHub Copilot e opencode, da una conversazione nuova.

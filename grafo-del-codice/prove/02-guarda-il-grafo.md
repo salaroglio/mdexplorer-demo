@@ -19,20 +19,21 @@ documento markdown, dice gli stessi fatti in numeri.
 
 1. Tasto destro su `esempio` → **«Grafo del codice»** (oppure «Apri il grafo» dalla finestra della prova 1). La pagina
    si apre sulla **mappa**: una scatola per sottocartella (`Assistente`, `Tickets`, `Notifiche`, `Conoscenza`,
-   `Metriche`) più «File di questa cartella», con quanti file e simboli ha ciascuna. Una freccia somma tutte le relazioni
-   fra due parti, chiamate, tipi usati, implementazioni; più è spessa, più relazioni. In alto chi usa, in basso chi è
-   usato: `Assistente` usa le altre.
+   `Metriche`) più «File di questa cartella», con quanti file e simboli ha ciascuna. All'inizio le parti sono in fila,
+   senza frecce: fai clic su **`Assistente`**, e la mappa disegna le sue relazioni con le altre parti. Una freccia somma
+   tutte le relazioni fra due parti, chiamate, tipi usati, implementazioni; più è spessa, più relazioni. In alto chi usa,
+   in basso chi è usato: `Assistente` usa le altre quattro, e la usa solo «File di questa cartella», cioè `Program.cs`.
 
-   ![La mappa: le parti del programma con le relazioni sommate](assets/schermate/grafo-mappa.png)
+   ![La mappa dopo il clic su Assistente: le sue relazioni con le altre parti](assets/schermate/grafo-mappa.png)
 
    La prima volta si apre anche la finestra di **Mark**, con quattro domande pronte («A che cosa serve?», «Da dove si
    entra?»…). Le provi nella [prova 3](03-chiedi-a-mark.md); per ora chiudila. Su un programma grande la mappa è il
-   modo di non perdersi: un clic su una parte ci entra, il percorso in alto riporta su.
+   modo di non perdersi: un doppio clic su una parte ci entra, il percorso in alto riporta su.
 2. Premi **«Mostra i file»** in alto. La vista diventa quella per file, e «Mappa» riporta alla mappa.
 
    ![La pagina del grafo: i quindici file in scaletta e le relazioni fra loro](assets/schermate/grafo-file.png)
 
-3. Leggi l'intestazione: **15 file, 0 simboli mostrati, 42 relazioni**. All'inizio il grafo è **per file**: ogni riquadro è
+3. Leggi l'intestazione: **15 file, 0 simboli mostrati, 48 relazioni**. All'inizio il grafo è **per file**: ogni riquadro è
    un sorgente, colorato per cartella (`Assistente`, `Tickets`, `Notifiche`…), uno per riga, e una relazione fra due file
    riassume le relazioni fra i loro simboli.
 4. Guarda la **legenda** in basso. Le relazioni hanno un colore: *chiama*, *usa il tipo*, *eredita da*, *implementa*,
@@ -45,7 +46,8 @@ documento markdown, dice gli stessi fatti in numeri.
    `ServizioAssistente`, con accanto il numero dei simboli che si aprirebbero.
 6. Fai clic sulla classe e poi su **«Segui le chiamate (4)»** (o sul **+** accanto): compaiono il costruttore e i metodi `Gestisci`, `Conferma`,
    `Scala`. Ancora: clic su `Gestisci` → **«Segui le chiamate (5)»**. Sotto `Gestisci` compaiono, rientrati, i metodi
-   che chiama: `Aggiungi` e `Proponi`, anche se stanno in altri file, uno per riga.
+   che chiama: `Aggiungi` e `Proponi`, anche se stanno in altri file, uno per riga. `Aggiungi` compare due volte:
+   sull'interfaccia `IArchivioTicket` e sulla classe che la implementa.
 
    ![La cascata: Gestisci con le sue chiamate e la scheda con la descrizione](assets/schermate/grafo-cascata.png)
 

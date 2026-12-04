@@ -489,12 +489,12 @@ Mark ha trovato anche un punto delicato: il ticket viene archiviato prima della 
 </div>
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #188038; border-radius:10px; padding:12px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12)">
-<b>La forma la controlla il programma</b><br>Una riga sbagliata si scarta e si conta; una richiesta fallita ferma chi dipende da lei. Nella nostra esecuzione: <b>71 voci in 33 richieste, 0 scartate</b>.
+<b>La forma la controlla il programma</b><br>Una riga sbagliata si scarta e si conta; una richiesta fallita ferma chi dipende da lei. Nella nostra esecuzione: <b>71 voci in 34 richieste, 0 scartate</b>.
 </div>
 
 </div>
 
-<img src="../prove/assets/schermate/analisi-con-mark.png" alt="La finestra Ambiente di sviluppo alla fine: descrizione con Mark completata, 71 simboli in 33 richieste, 0 righe scartate" width="340" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #d6deea">
+<img src="../prove/assets/schermate/analisi-con-mark.png" alt="La finestra Ambiente di sviluppo alla fine: descrizione con Mark completata, 71 simboli in 34 richieste, 0 righe scartate" width="340" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #d6deea">
 
 </div>
 
@@ -502,7 +502,7 @@ Note:
 Il grafo sa chi chiama chi, non a che cosa serve. Qui entra l'AI, nel posto giusto: è il secondo passo della finestra,
 dopo «Analizza il codice». Mark descrive dalle foglie in su, così chi chiama una funzione la trova già descritta. Il
 programma prende le descrizioni solo se hanno la forma giusta, e ricorda chi le ha scritte, con quale modello, per quale
-firma e quale corpo. Nella prova: 56 simboli e 15 file, cioè 71 voci, in 33 richieste su 5 livelli, nessuna riga
+firma e quale corpo. Nella prova: 56 simboli e 15 file, cioè 71 voci, in 34 richieste su 5 livelli, nessuna riga
 scartata. Il modello per descrivere si sceglie a parte: con Claude Code il predefinito è haiku.
 
 ---

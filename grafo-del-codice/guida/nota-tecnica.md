@@ -84,7 +84,7 @@ progetto così grande è l'unica che supera i tre secondi. Il programma d'esempi
 analizza in meno di un secondo.
 
 «Descrivi con Mark» è l'unico passo che consuma il tuo abbonamento AI: una richiesta all'LLM per ogni gruppo di simboli dello
-stesso file allo stesso livello, solo per quello che manca o è cambiato. Per i quindici file d'esempio sono 33 richieste,
+stesso file allo stesso livello, solo per quello che manca o è cambiato. Per i quindici file d'esempio sono 34 richieste,
 un paio di minuti. Su PlantUML sarebbero 13.429 richieste su 49 livelli, più 3.229 getter, setter e costanti che
 MdExplorer descrive da solo senza chiedere niente: per questo la finestra mostra il conto prima di partire, e per questo
 il modello per descrivere si sceglie a parte (con Claude Code il predefinito è `haiku`, il più leggero). Le domande nel

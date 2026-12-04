@@ -28,11 +28,11 @@ se una non va bene la fai correggere a Mark parlandogli.
    | Riga | Nella nostra esecuzione |
    |---|---|
    | **Da descrivere** | 56 simboli in 15 file, tutti nuovi |
-   | **Richieste all'LLM** | 33 da fare, su 5 livelli, dalle foglie verso l'alto |
+   | **Richieste all'LLM** | 34 da eseguire, su 5 livelli, dalle foglie verso l'alto |
    | **Database del grafo** | quanto occupa su disco, per tutti i progetti |
    | **Questa cartella** | quanto pesa nel database e quanto pesano i suoi file del grafo in `.mde-code` |
 
-   Una **richiesta** è un gruppo di simboli dello stesso file allo stesso livello: 33 richieste per 56 simboli.
+   Una **richiesta** è un gruppo di simboli dello stesso file allo stesso livello: 34 richieste per 56 simboli.
    I numeri si calcolano a comando: se la tabella dice «non ancora calcolato», premi **«Ricalcola»**. La riga
    «Descrizioni e triple calcolate il …» dice quando sono stati calcolati.
 3. Sotto «Descrivi con Mark» c'è **«Modello per descrivere»**. Il motore è quello del progetto; il modello puoi
@@ -42,12 +42,12 @@ se una non va bene la fai correggere a Mark parlandogli.
    riga «Richieste all'LLM» conta le risposte, e in basso a destra il riquadro **«Costruzione della conoscenza»** mostra
    lo stesso avanzamento, con «Ferma».
 
-   ![Durante l'esecuzione: 13 risposte su 33, e il riquadro Costruzione della conoscenza](assets/schermate/descrizione-in-corso.png)
+   ![Durante l'esecuzione: 10 risposte su 34, e il riquadro Costruzione della conoscenza](assets/schermate/descrizione-in-corso.png)
 
-5. Aspetta la riga finale: **«Descrizione con Mark completata: 71 simboli in 33 richieste (0 righe scartate)»**. Sono i 56
+5. Aspetta la riga finale: **«Descrizione con Mark completata: 71 simboli in 34 richieste (0 righe scartate)»**. Sono i 56
    simboli più i 15 file: anche ogni file riceve la sua frase. Ora la tabella dice «0 simboli in 0 file» da descrivere.
 
-   ![La finestra alla fine: descrizione con Mark completata, 71 simboli in 33 richieste, 0 righe scartate](assets/schermate/analisi-con-mark.png)
+   ![La finestra alla fine: descrizione con Mark completata, 71 simboli in 34 richieste, 0 righe scartate](assets/schermate/analisi-con-mark.png)
 
 6. Apri il grafo e premi **«Scopo dei file»**: sotto ogni file c'è ora una frase che dice a che cosa serve. Un clic su
    un metodo mostra la sua descrizione nella scheda.
@@ -57,9 +57,9 @@ se una non va bene la fai correggere a Mark parlandogli.
 Il registro della finestra comincia così:
 
 ```text
-Motore Claude Code (haiku): 56 simboli in 33 richieste su 5 livelli, dalle foglie verso l'alto (0 metodi banali descritti da MdExplorer)
-1/33 livello 0 · grafo-del-codice/esempio/Assistente/IMotoreRisposte.cs: 1 simboli da analizzare
-2/33 livello 0 · grafo-del-codice/esempio/Assistente/MotoreRisposteDiProva.cs: 2 simboli da analizzare
+Motore Claude Code (haiku): 56 simboli in 34 richieste su 5 livelli, dalle foglie verso l'alto (0 metodi banali descritti da MdExplorer)
+1/34 livello 0 · grafo-del-codice/esempio/Assistente/IMotoreRisposte.cs: 1 simboli da analizzare
+2/34 livello 0 · grafo-del-codice/esempio/Assistente/MotoreRisposteDiProva.cs: 1 simboli da analizzare
 …
 ```
 
@@ -159,7 +159,7 @@ cambiano la firma o il corpo del metodo.
 
 ## Quanto costa e quando rifarlo
 
-- Una richiesta all'LLM per gruppo di simboli. Per il programma d'esempio, 33 richieste; con il modello leggero, pochi
+- Una richiesta all'LLM per gruppo di simboli. Per il programma d'esempio, 34 richieste; con il modello leggero, pochi
   centesimi. Prima di partire la tabella ti dice quante sono: su un progetto di mille file, una scelta da fare con
   calma, cartella per cartella.
 - Si rifà quando la tabella mostra qualcosa «da descrivere»: un simbolo nuovo, o con la firma o il corpo cambiati.
