@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectName>Alpina.Priorita</ProjectName>
+    <RootNamespace>Alpina.Priorita</RootNamespace>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>HELPDESK_REGISTRO;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <LanguageStandard_C>stdc17</LanguageStandard_C>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="src\Classificatore.cpp" />
+    <ClCompile Include="src\RegoleBase.cpp" />
+    <ClCompile Include="src\ArchivioTicket.cpp" />
+    <ClCompile Include="src\registro.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="include\Ticket.h" />
+    <ClInclude Include="include\RegolaPriorita.h" />
+    <ClInclude Include="include\Classificatore.h" />
+    <ClInclude Include="include\ArchivioTicket.h" />
+    <ClInclude Include="include\Utilita.h" />
+    <ClInclude Include="include\registro.h" />
+  </ItemGroup>
+</Project>

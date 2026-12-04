@@ -60,7 +60,7 @@ S --> K : conta
 ## Perché è fatto così
 
 - **Due interfacce con due implementazioni**: `IMotoreRisposte` e `INotifica`. Quando `ServizioAssistente` chiama
-  `_motore.Proponi(...)`, il grafo non sa quale delle due implementazioni risponderà: segna l'arco verso ciascuna come
+  `_motore.Proponi(...)`, il grafo non sa quale delle due implementazioni risponderà: segna la relazione verso ciascuna come
   **inferito**. È il modo onesto di dire «dipende da chi lo costruisce».
 - **Una costante con un significato**: `SogliaFiducia` in `ServizioAssistente`. Chiedere a Mark «cosa succede se la
   alzo?» è una domanda d'impatto.
@@ -68,6 +68,6 @@ S --> K : conta
   a quel metodo attraversa tutto il programma.
 
 Il codice è volutamente senza framework e senza pacchetti: ogni simbolo che vedi nel grafo è scritto qui, tranne
-quelli del runtime .NET (`Console`, `Dictionary`, `Math`…), che il grafo segna come **esterni**.
+quelli del runtime .NET (`Console`, `Dictionary`, `Math`…), che il grafo segna come **simboli esterni**.
 
 [Torna alla sezione](../README.md)

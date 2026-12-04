@@ -50,9 +50,9 @@ tue mani, su una gara d'appalto: cinque persone, cinque agenti, una sintesi e la
 MdExplorer legge anche il **codice**: segni una cartella come ambiente di sviluppo e il programma diventa un grafo di classi,
 metodi e relazioni, con la riga e con quanto è sicura ogni relazione. Lo guardi, lo leggi in un report e lo interroghi con
 Mark, che risponde con fatti e cita le righe; Mark scrive anche a che cosa serve ogni file e ogni metodo, e lo corregge
-quando glielo chiedi. [Nove prove](grafo-del-codice/README.md) su due piccoli programmi scritti apposta, in C# e in
-Visual Basic, sul database in PL/SQL e sulle pagine web in Web Forms che il secondo usa: dal pulsante della pagina alle
-tabelle vere, e Mark che verifica il grafo sul sorgente.
+quando glielo chiedi. [Dieci prove](grafo-del-codice/README.md) su piccoli programmi scritti apposta, in C#, in
+Visual Basic e in C/C++, sul database in PL/SQL e sulle pagine web in Web Forms: dal pulsante della pagina alle tabelle
+vere, Mark che verifica il grafo sul sorgente, e il C++ letto da un compilatore vero.
 
 ## Il caso di studio
 

@@ -61,13 +61,13 @@ Torna alla pagina del grafo della [prova 2](02-guarda-il-grafo.md), con la casca
 
 ![Il menu del tasto destro su Gestisci](assets/schermate/menu-simbolo.png)
 
-Scegli **«Chiedi a MarkAgent di «Gestisci»»**. Non scrivi niente: la pagina dice a Mark quale simbolo, con il file, la
+Scegli **«Chiedi a MarkAgent su «Gestisci»»**. Non scrivi niente: la pagina dice a Mark quale simbolo, con il file, la
 riga, la firma e la descrizione che ha già, e gli chiede di spiegarlo usando il grafo e il sorgente. La risposta arriva
 nella finestra di Mark, nella stessa conversazione del tab:
 
 ![La finestra di Mark con la spiegazione di Gestisci](assets/schermate/mark-spiega.png)
 
-Nel nostro giro la risposta aveva tutti e tre gli ingredienti. **Il fatto**: «Solo `Program.Main` (`Program.cs:25`), con
+Nella nostra prova la risposta aveva tutti e tre gli ingredienti. **Il fatto**: «Solo `Program.Main` (`Program.cs:25`), con
 relazione certa»; le chiamate con la riga, `Aggiungi` alla 31, `Proponi` alla 32, `Scala` alla 40. **La fiducia**:
 «certa; dedotta verso `MotoreRisposteDiProva` e `MotoreRisposteParoleChiave`… quale implementazione giri davvero lo
 decide `Main`». **Il limite**: «la notifica potrebbe usare la rete, ma dipende dall'implementazione di `INotifica`, che
@@ -75,9 +75,9 @@ non ho aperto». E in più i punti delicati che nessuno aveva chiesto: il ticket
 proposta, quindi se `Proponi` solleva un'eccezione resta in archivio senza stato coerente. Lo userai nella
 [prova 4](04-analizza-il-codice.md).
 
-Lo stesso tasto destro funziona su un **file** («Chiedi a MarkAgent di spiegare «…» e i suoi legami») e su un **arco**
-(«Chiedi a MarkAgent: che cosa vuol dire «A → B»?»: utile sugli archi dedotti, quando non è chiaro perché due file sono
-collegati).
+Lo stesso tasto destro funziona su un **file** («Chiedi a MarkAgent di spiegare «…» e le sue relazioni») e su una **relazione**
+(«Chiedi a MarkAgent: che cosa significa «A → B»?»: utile sulle relazioni dedotte, quando non è chiaro perché fra due
+file c'è una relazione).
 
 ![Il menu del tasto destro su un file](assets/schermate/menu-file.png)
 
@@ -90,7 +90,7 @@ collegati).
 | «Cosa si rompe se cambio la firma di INotifica.Invia?» | `code_impact` a tre salti all'indietro |
 | «Fammi una panoramica del programma» | `code_overview`: quanti simboli, i più connessi, i file più grossi |
 | «Quale metodo calcola la quota di ticket chiusi al primo contatto?» | `code_find_symbol` sul testo: funziona davvero dopo la [prova 4](04-analizza-il-codice.md) |
-| «A che punto è la descrizione del programma d'esempio?» | `code_inventory`: file e simboli letti, quanti descritti, il giro in corso o l'ultimo |
+| «A che punto è la descrizione del programma d'esempio?» | `code_inventory`: file e simboli letti, quanti descritti, l'esecuzione in corso o l'ultima |
 | «La descrizione di CatalogoFaq.Cerca è troppo vaga: riscrivila» | `code_set_description`: lo provi nella [prova 4](04-analizza-il-codice.md) |
 
 L'elenco completo, con un esempio per ciascuno, è in [Le domande che Mark sa fare](../guida/le-domande-di-mark.md).
@@ -99,7 +99,7 @@ L'elenco completo, con un esempio per ciascuno, è in [Le domande che Mark sa fa
 
 - **Mark legge i file invece di usare il grafo**: con Copilot o opencode, la conversazione è cominciata prima che la
   cartella fosse segnata. «Nuova sessione chat» e riprova.
-- **«Il progetto non ha un grafo»**: l'analisi della prova 1 non è stata fatta, o il database di MdExplorer non è
+- **«Il progetto non ha un grafo»**: l'analisi della prova 1 non è stata fatta, o il database del grafo non è
   partito (serve Java 21: vedi la [nota tecnica](../guida/nota-tecnica.md)).
 - **Un nome ambiguo**: se chiedi di `Invia` e ce ne sono tre, Mark ti propone gli id fra cui scegliere. È il grafo che
   non indovina al posto tuo.

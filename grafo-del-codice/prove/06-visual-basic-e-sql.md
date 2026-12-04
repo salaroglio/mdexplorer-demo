@@ -7,12 +7,12 @@ title: "Prova 6: Visual Basic e l'SQL nel codice"
 ## TL;DR
 
 MdExplorer legge anche il **Visual Basic .NET**, con il suo file di progetto, e riconosce l'**SQL scritto nelle stringhe**:
-il metodo che scrive una query viene collegato alle tabelle che legge e scrive e alle procedure che chiama. Così «chi scrive
+il metodo che scrive una query è in relazione con le tabelle che legge e scrive e con le procedure che chiama. Così «chi scrive
 su questa tabella?» ha una risposta nel grafo, anche quando la query è costruita a pezzi.
 
 - Segni la cartella `esempio-vb` come nella prova 1, con il linguaggio **Visual Basic .NET**.
 - Nel grafo compaiono le tabelle `TICKET`, `OPERATORE`, `STORICO_RAPPORTI` e la procedura `PKG_RAPPORTI.CHIUDI_SETTIMANA`, con le relazioni `reads`, `writes` e `calls`.
-- Dove il nome della tabella arriva da una variabile il grafo non indovina: c'è un nodo `?`, e lo dice.
+- Dove il nome della tabella arriva da una variabile il grafo non indovina: c'è un simbolo esterno `?`, e lo dice.
 
 ## Cosa fare
 
@@ -23,10 +23,10 @@ su questa tabella?» ha una risposta nel grafo, anche quando la query è costrui
 
    ![La finestra Ambiente di sviluppo: Visual Basic .NET, 2 file, pronto; Solo su richiesta](assets/schermate/ambiente-di-sviluppo-vb.png)
 
-3. Premi **«Estrai la struttura»**. In un paio di secondi la finestra dice **«Struttura estratta»**: 2 file, 2 script
-   caricati nel database, 0 falliti.
+3. Premi **«Analizza il codice»**. In un paio di secondi la finestra dice **«Analisi del codice completata»**: 2 file,
+   2 file del grafo caricati nel database, 0 falliti.
 
-   ![Struttura estratta: 2 file nel perimetro, 2 riparsati, 2 script caricati, 0 falliti](assets/schermate/struttura-estratta-vb.png)
+   ![Analisi del codice completata: 2 file nell'ambito, 2 rianalizzati, 2 file del grafo caricati, 0 falliti](assets/schermate/struttura-estratta-vb.png)
 
 4. Apri il tab **«Mark Agent»** e fai le domande qui sotto. Se la conversazione era già aperta prima del passo 3 e usi
    Copilot o opencode, premi **«Nuova sessione chat»**. Le schermate di questa pagina sono di Claude Code con Sonnet, con
@@ -47,9 +47,9 @@ Il programma ha due file `.vb`. Il grafo ha due classi, `RapportoSettimanale` e 
 | 14 | l'evento `RapportoPronto` e il campo `_rapporto` | `calls` | `Avvio.QuandoPronto` | dedotta |
 | 32 | `RapportoSettimanale.Archivia` | `writes` | `?` | ambigua |
 
-Tabelle e procedure sono **nodi esterni**: il grafo ne conosce il nome, non la struttura, perché lo schema del database
+Tabelle e procedure sono **simboli esterni**: il grafo ne conosce il nome, non la struttura, perché lo schema del database
 non è fra i file analizzati. Le relazioni con l'SQL sono **dedotte**: vengono dal testo della stringa, non da un
-interprete SQL. La pagina «Grafo del codice» disegna i simboli del programma, non i nodi esterni: le tabelle le trovi
+interprete SQL. La pagina «Grafo del codice» disegna i simboli del programma, non i simboli esterni: le tabelle le trovi
 chiedendo a Mark.
 
 ## Domanda 1: chi scrive su una tabella
@@ -62,12 +62,12 @@ Il grafo ha la risposta senza aprire il codice: `Prepara` scrive su `STORICO_RAP
 ![Mark risponde: Prepara scrive su STORICO_RAPPORTI e legge TICKET e OPERATORE, con file, riga e fiducia; Archivia cancella dalla tabella che riceve](assets/schermate/mark-sql.png)
 
 Mark cita file, riga e fiducia di ogni relazione, e trova da solo anche `Archivia`, aprendo il sorgente. Guarda però il
-punto 2: dice che il grafo *non ha* la scrittura di `Archivia`, e non è vero, la ha verso il nodo `?`. Se ne accorge da
+punto 2: dice che il grafo *non ha* la scrittura di `Archivia`, e non è vero, la ha verso il simbolo esterno `?`. Se ne accorge da
 solo alla domanda 1 della [prova 7](07-mark-controlla-il-grafo.md), quando legge com'è fatto il grafo: è la ragione per cui
 quella prova esiste.
 
 C'è un dettaglio da notare. La query parte da `Prepara` ma la esegue `Conta`, e l'`INSERT` lo esegue `Esegui`. Il grafo
-collega l'SQL a **dove è scritto**, non a dove viene eseguito: è la domanda che conta in un'analisi («quale funzione
+mette in relazione l'SQL con **dove è scritto**, non con dove viene eseguito: è la domanda che conta in un'analisi («quale funzione
 tocca questa tabella?»), e funziona anche quando la query passa per una variabile o un parametro.
 
 ## Domanda 2: la tabella che il grafo non sa
@@ -83,7 +83,7 @@ la risposta giusta dice che oggi è `STORICO_RAPPORTI` perché lo decide il chia
 
 > Che cosa succede quando il rapporto è pronto?
 
-Nel codice nessuno chiama `QuandoPronto`: il legame è la parola `Handles` sulla sua dichiarazione. Il grafo lo rende una
+Nel codice nessuno chiama `QuandoPronto`: c'è solo la parola `Handles` sulla sua dichiarazione. Il grafo la rende una
 relazione: `Prepara` solleva `RapportoPronto` (certa), l'evento porta a `QuandoPronto` (dedotta). Anche il campo
 `WithEvents` `_rapporto` porta allo stesso gestore: in un form o in una pagina è il **controllo** (il pulsante, la
 griglia), ed è la strada per seguire «clic sul pulsante → gestore → logica».
@@ -96,9 +96,9 @@ Mark segue la catena fino in fondo, e nota anche l'ordine: il gestore stampa pri
 
 - L'SQL che sta **fuori dal codice**: in un file XML, in una configurazione, in una tabella del database.
 - **Viste e sinonimi**: `OPERATORE` può essere una vista sopra altre tabelle; il grafo vede il nome scritto.
-- Lo **schema**: `OPERATORE` e `GEST.OPERATORE` sono due nodi diversi, finché il database non è nel grafo (prova 8).
+- Lo **schema**: `OPERATORE` e `GEST.OPERATORE` sono due simboli esterni diversi, finché il database non è nel grafo (prova 8).
 - Le letture di un campo dentro un metodo, come per il C#: `OperatoriAttivi` usa la costante `SqlOperatoriAttivi`, ma
-  l'arco va dalla costante alla tabella, non dal metodo.
+  la relazione va dalla costante alla tabella, non dal metodo.
 
 ## Il prossimo passo
 

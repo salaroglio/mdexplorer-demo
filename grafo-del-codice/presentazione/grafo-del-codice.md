@@ -82,7 +82,7 @@ più grande: è dare all'AI una mappa fatta da un programma, che non indovina.
 <div class="fragment fade-in" style="background:#fff; border-radius:16px; padding:22px 26px; box-shadow:0 8px 24px rgba(15,27,45,.12); width:270px">
 <div style="font-size:.5em; color:#5f6368; font-weight:800; letter-spacing:.08em">IL GRAFO</div>
 <div style="font-size:1.35em; font-weight:800; color:#188038; margin:6px 0">RICORDA</div>
-<div style="font-size:.6em; line-height:1.3">script in Turtle nel progetto, su Git;<br>un indice in Fuseki</div>
+<div style="font-size:.6em; line-height:1.3">file del grafo in Turtle nel progetto, su Git;<br>un indice nel database del grafo (Fuseki)</div>
 </div>
 
 <div style="font-size:1.6em; color:#8a99ad; align-self:center">→</div>
@@ -103,7 +103,7 @@ più grande: è dare all'AI una mappa fatta da un programma, che non indovina.
 
 Note:
 Primo tempo: un parser legge il codice e scrive, per ogni file, un elenco di simboli e relazioni con la riga. Stesso
-codice, stesso risultato, sempre. Poi quei fatti stanno in file di testo nel progetto, e un database li indicizza.
+codice, stesso risultato, sempre. Poi quei fatti stanno in file di testo nel progetto, e il database del grafo li indicizza.
 Infine Mark, l'agente, interroga il grafo e ragiona sopra. L'AI non costruisce la mappa: la usa, e la arricchisce
 dove serve un giudizio, cioè nel dire a che cosa serve un pezzo di codice.
 
@@ -134,13 +134,13 @@ dove serve un giudizio, cioè nel dire a che cosa serve un pezzo di codice.
 
 <div class="fragment fade-up" style="margin-top:28px; font-size:.85em">
 
-Ogni arco porta la **riga** in cui sta. E sopra, scritte da Mark: **a che cosa serve** ogni file e ogni simbolo.
+Ogni relazione porta la **riga** in cui sta. E sopra, scritte da Mark: **a che cosa serve** ogni file e ogni simbolo.
 
 </div>
 
 Note:
 I nodi sono i simboli del linguaggio; le relazioni sono sette; e ogni relazione ha un grado di fiducia. È la parte
-più importante: il grafo dice se una cosa l'ha letta o l'ha dedotta. E ogni arco sa in quale riga sta, così si può
+più importante: il grafo dice se una cosa l'ha letta o l'ha dedotta. E ogni relazione sa in quale riga sta, così si può
 controllare. Sopra i fatti, le descrizioni: quelle le scrive Mark, e il grafo ricorda chi le ha scritte.
 
 ---
@@ -164,13 +164,13 @@ public void Gestisci(Ticket ticket)
 
 <div class="fragment fade-up" style="margin-top:18px; font-size:.8em">
 
-Il grafo **non sceglie**: segna due archi, tutti e due dedotti.
+Il grafo **non sceglie**: segna due relazioni, tutte e due dedotte.
 
 </div>
 
 Note:
 Il servizio chiama Proponi su un'interfaccia che ha due implementazioni. Quale parte davvero lo decide il costruttore,
-e il metodo non lo sa. Il grafo non sceglie: segna due archi, entrambi dedotti. Quando Mark risponde «quale motore
+e il metodo non lo sa. Il grafo non sceglie: segna due relazioni, entrambe dedotte. Quando Mark risponde «quale motore
 parta lo decide Main», sta leggendo esattamente questo.
 
 ---
@@ -193,9 +193,9 @@ parta lo decide Main», sta leggendo esattamente questo.
 <div style="flex:1; background:#fff; border-top:8px solid #8a99ad; border-radius:14px; padding:14px 22px; box-shadow:0 8px 24px rgba(15,27,45,.12)">
 <div style="font-size:.55em; color:#5f6368; font-weight:800; letter-spacing:.08em">SUL TUO COMPUTER</div>
 <div style="font-size:.56em; line-height:1.6; margin-top:6px">
-il grafo in <b>Fuseki</b>: un indice<br>
+il grafo nel <b>database del grafo</b>: un indice<br>
 il report: si riscrive<br>
-<b>si ricostruiscono dagli script</b>
+<b>si ricostruiscono dai file del grafo</b>
 </div>
 </div>
 
@@ -208,10 +208,10 @@ il report: si riscrive<br>
 </div>
 
 Note:
-Gli script sono la verità e vanno su Git: chi scarica il progetto ha il grafo pronto senza rianalizzare. Sono in Turtle,
-il formato standard dei grafi RDF: li legge MdExplorer, ma anche qualsiasi strumento di Apache Jena. Il database è un
-indice: si può cancellare. Sotto, una riga vera: la descrizione di TassoPrimoContatto, con chi l'ha scritta e
-l'impronta della firma.
+I file del grafo sono la verità e vanno su Git: chi scarica il progetto ha il grafo pronto senza rianalizzare. Sono in Turtle,
+il formato standard dei grafi RDF: li legge MdExplorer, ma anche qualsiasi strumento di Apache Jena. Il database del
+grafo è un indice: si può cancellare. Sotto, una riga vera: la descrizione di TassoPrimoContatto, con chi l'ha scritta e
+l'hash della firma.
 
 ---
 
@@ -234,7 +234,7 @@ l'impronta della firma.
 </div>
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #f29900; border-radius:10px; padding:12px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12)">
-<b>3 · «Estrai la struttura»</b><br>In un paio di secondi il programma è un grafo, senza AI, e Mark ha gli strumenti per leggerlo.
+<b>3 · «Analizza il codice»</b><br>In un paio di secondi il programma è un grafo, senza AI, e Mark ha gli strumenti per leggerlo.
 </div>
 
 </div>
@@ -343,7 +343,7 @@ l'interfaccia e una per ciascuna implementazione. La scheda a destra porta la de
 </div>
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #1a73e8; border-radius:10px; padding:12px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); margin-bottom:12px">
-<b>«Utilità dei file»</b><br>Le apre tutte insieme; la freccia sul box ne apre una.
+<b>«Scopo dei file»</b><br>Le apre tutte insieme; la freccia sul box ne apre una.
 </div>
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #188038; border-radius:10px; padding:12px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12)">
@@ -371,7 +371,7 @@ file o la panoramica del programma.
 
 Un documento markdown, riscritto a ogni analisi:
 
-- simboli e archi, per relazione e per fiducia
+- simboli e relazioni, per tipo e per fiducia
 - i **più connessi**: da chi dipende tutto
 - i file più grossi, **con la loro utilità**
 - chi è **senza descrizione**, chi è **da rivedere**
@@ -380,15 +380,15 @@ Un documento markdown, riscritto a ogni analisi:
 
 <div style="flex:1; display:grid; grid-template-columns:1fr 1fr; gap:12px; font-size:.55em">
 <div class="fragment fade-up" style="background:#fff; border-radius:12px; padding:12px; box-shadow:0 6px 18px rgba(15,27,45,.12)"><div style="font-size:2em; font-weight:800; color:#1a73e8">73</div>simboli in 15 file</div>
-<div class="fragment fade-up" style="background:#fff; border-radius:12px; padding:12px; box-shadow:0 6px 18px rgba(15,27,45,.12)"><div style="font-size:2em; font-weight:800; color:#7b61ff">152</div>archi, 9 dedotti, 0 ambigui</div>
-<div class="fragment fade-up" style="background:#fff; border-radius:12px; padding:12px; box-shadow:0 6px 18px rgba(15,27,45,.12)"><div style="font-size:2em; font-weight:800; color:#f29900">12</div>archi su <code>Ticket</code>, il più connesso</div>
+<div class="fragment fade-up" style="background:#fff; border-radius:12px; padding:12px; box-shadow:0 6px 18px rgba(15,27,45,.12)"><div style="font-size:2em; font-weight:800; color:#7b61ff">152</div>relazioni, 9 dedotte, 0 ambigue</div>
+<div class="fragment fade-up" style="background:#fff; border-radius:12px; padding:12px; box-shadow:0 6px 18px rgba(15,27,45,.12)"><div style="font-size:2em; font-weight:800; color:#f29900">12</div>relazioni su <code>Ticket</code>, il più connesso</div>
 <div class="fragment fade-up" style="background:#fff; border-radius:12px; padding:12px; box-shadow:0 6px 18px rgba(15,27,45,.12)"><div style="font-size:2em; font-weight:800; color:#188038">56 + 15</div>simboli descritti e file con l'utilità</div>
 </div>
 
 </div>
 
 Note:
-Il report è per le persone, o da incollare in una conversazione. Dice la salute del grafo: quanti archi sono incerti,
+Il report è per le persone, o da incollare in una conversazione. Dice la salute del grafo: quante relazioni sono incerte,
 quali simboli nessuno ha ancora descritto, quali descrizioni sono vecchie perché la firma è cambiata. I numeri sono
 quelli del programma d'esempio dopo la descrizione con Mark.
 
@@ -448,9 +448,9 @@ sbagliata avviene dopo che l'utente è d'accordo.
 <div style="display:flex; gap:28px; align-items:center; justify-content:center">
 
 <div style="display:flex; flex-direction:column; gap:14px; align-items:center">
-<img src="../prove/assets/schermate/menu-simbolo.png" alt="Il menu del tasto destro su Gestisci: Chiedi a MarkAgent, Rifai la descrizione con Mark, Nascondi, Segui le chiamate, Apri il sorgente" width="330" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #d6deea">
+<img src="../prove/assets/schermate/menu-simbolo.png" alt="Il menu del tasto destro su Gestisci: Chiedi a MarkAgent, Rigenera la descrizione con Mark, Nascondi, Segui le chiamate, Apri il sorgente" width="330" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #d6deea">
 <div class="fragment fade-up" style="width:330px; text-align:left; font-size:.52em; line-height:1.4; background:#fff; border-left:8px solid #f29900; border-radius:10px; padding:10px 14px; box-shadow:0 6px 18px rgba(15,27,45,.12)">
-Anche su un <b>file</b> («spiega il file e i suoi legami») e su un <b>arco</b> («che cosa vuol dire questo legame»).
+Anche su un <b>file</b> («spiega il file e le sue relazioni») e su una <b>relazione</b> («che cosa significa questa relazione»).
 </div>
 </div>
 
@@ -465,7 +465,7 @@ Anche su un <b>file</b> («spiega il file e i suoi legami») e su un <b>arco</b>
 </div>
 
 Note:
-Dal grafo si chiede a Mark senza scrivere niente: tasto destro su un simbolo, su un file o su un arco. La risposta
+Dal grafo si chiede a Mark senza scrivere niente: tasto destro su un simbolo, su un file o su una relazione. La risposta
 arriva nella finestra di Mark, nella stessa conversazione del tab. Una risposta buona ha tre ingredienti: il fatto con
 la riga, da controllare; la fiducia, perché il grafo distingue letto e dedotto; e il limite, detto. In questa risposta
 Mark ha trovato anche un punto delicato: il ticket viene archiviato prima della proposta.
@@ -489,20 +489,20 @@ Mark ha trovato anche un punto delicato: il ticket viene archiviato prima della 
 </div>
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #188038; border-radius:10px; padding:12px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12)">
-<b>La forma la controlla il programma</b><br>Una riga sbagliata si scarta e si conta; una domanda fallita ferma chi dipende da lei. Nel nostro giro: <b>71 voci in 33 domande, 0 scartate</b>.
+<b>La forma la controlla il programma</b><br>Una riga sbagliata si scarta e si conta; una richiesta fallita ferma chi dipende da lei. Nella nostra esecuzione: <b>71 voci in 33 richieste, 0 scartate</b>.
 </div>
 
 </div>
 
-<img src="../prove/assets/schermate/analisi-con-mark.png" alt="La finestra Ambiente di sviluppo alla fine: descrizione con Mark completata, 71 simboli in 33 domande, 0 righe scartate" width="340" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #d6deea">
+<img src="../prove/assets/schermate/analisi-con-mark.png" alt="La finestra Ambiente di sviluppo alla fine: descrizione con Mark completata, 71 simboli in 33 richieste, 0 righe scartate" width="340" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #d6deea">
 
 </div>
 
 Note:
 Il grafo sa chi chiama chi, non a che cosa serve. Qui entra l'AI, nel posto giusto: è il secondo passo della finestra,
-dopo «Estrai la struttura». Mark descrive dalle foglie in su, così chi chiama una funzione la trova già descritta. Il
+dopo «Analizza il codice». Mark descrive dalle foglie in su, così chi chiama una funzione la trova già descritta. Il
 programma prende le descrizioni solo se hanno la forma giusta, e ricorda chi le ha scritte, con quale modello, per quale
-firma e quale corpo. Nella prova: 56 simboli e 15 file, cioè 71 voci, in 33 domande su 5 livelli, nessuna riga
+firma e quale corpo. Nella prova: 56 simboli e 15 file, cioè 71 voci, in 33 richieste su 5 livelli, nessuna riga
 scartata. Il modello per descrivere si sceglie a parte: con Claude Code il predefinito è haiku.
 
 ---
@@ -526,7 +526,7 @@ scartata. Il modello per descrivere si sceglie a parte: con Claude Code il prede
 </div>
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #188038; border-radius:10px; padding:12px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12)">
-<b>Lo script <code>.doc.ttl</code> si aggiorna</b><br>e va su Git come il resto. Il prossimo giro di analisi non la riscrive.
+<b>Il file del grafo <code>.doc.ttl</code> si aggiorna</b><br>e va su Git come il resto. La prossima esecuzione di «Descrivi con Mark» non la riscrive.
 </div>
 
 </div>
@@ -535,8 +535,8 @@ scartata. Il modello per descrivere si sceglie a parte: con Claude Code il prede
 
 Note:
 Le descrizioni non sono scolpite. Se una è sbagliata o incompleta lo dici a Mark, che rilegge il codice e la corregge
-con lo strumento apposito. Non scrive lui il file: lo chiede a MdExplorer, che controlla la forma, aggiorna lo script
-e il grafo. Un limite onesto: il file ricorda un solo autore, l'ultimo che l'ha toccato.
+con lo strumento apposito. Non scrive lui il file: lo chiede a MdExplorer, che controlla la forma, aggiorna il file del
+grafo e il grafo. Un limite onesto: il file ricorda un solo autore, l'ultimo che l'ha toccato.
 
 ---
 
@@ -583,13 +583,13 @@ descrizione e dice chi l'ha scritta. Poi chiude il cerchio con la domanda sulla 
 
 <div class="fragment fade-up" style="margin-top:26px; background:#fdecea; border-radius:12px; padding:12px 18px; color:#8c1d18; font-size:.62em; display:inline-block">
 
-Un terzo degli archi è ambiguo: decidere che cosa è conoscenza e che cosa è rumore è il prossimo passo.
+Un terzo delle relazioni è ambiguo: decidere che cosa è conoscenza e che cosa è rumore è il prossimo passo.
 
 </div>
 
 Note:
-Non solo quindici file. PlantUML, tremilaseicento file Java, in poco più di tre minuti; le domande rispondono in
-decine di millisecondi e Mark in venti secondi. E un dato onesto: un terzo degli archi è ambiguo. Il prossimo lavoro
+Non solo quindici file. PlantUML, tremilaseicento file Java, in poco più di tre minuti; le query al grafo rispondono in
+decine di millisecondi e Mark in venti secondi. E un dato onesto: un terzo delle relazioni è ambiguo. Il prossimo lavoro
 è lì: capire quali relazioni valgono per la conoscenza e quali sono rumore.
 
 ---

@@ -56,9 +56,9 @@ T --> H : scrive
 ## Perché è fatto così
 
 - **Le forme che il pacchetto deve saper leggere**: una procedura con un blocco `BEGIN … EXCEPTION … END;` dentro, un
-  `IF … END IF;`, una chiamata a un package che non c'è (`PKG_NOTIFICHE.AVVISA`, resta un nodo esterno) e una a un package
+  `IF … END IF;`, una chiamata a un package che non c'è (`PKG_NOTIFICHE.AVVISA`, resta un simbolo esterno) e una a un package
   di Oracle (`DBMS_OUTPUT`, esclusa), un `UPDATE` con la tabella sulla riga e il `SET` sotto.
 - **Gli stessi nomi del Visual Basic**: `PKG_RAPPORTI.CHIUDI_SETTIMANA`, `TICKET`, `OPERATORE`, `STORICO_RAPPORTI`. Quando
-  questa cartella entra nel grafo, le frecce che dal Visual Basic andavano a quei nomi passano agli oggetti veri.
+  questa cartella entra nel grafo, le relazioni che dal Visual Basic andavano a quei nomi passano agli oggetti veri.
 
 [Torna alla sezione](../README.md)

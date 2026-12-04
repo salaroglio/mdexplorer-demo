@@ -5,6 +5,8 @@
 - Un agente, un lavoro, un prompt: ogni scheda in `.github/agents/` ha il suo «Prompt template» con i parametri, e niente più `skills[]`. L'account manager cerca solo i bandi; la sintesi è di un agente nuovo, `responsabile-offerta`, con il ruolo «Responsabile offerta» in `responsabilita.md`, che decide anche se partecipare.
 - Il workflow (`gara.workflow.json`) senza `skill` e `start`; la scheda tecnica ha un entry point facoltativo, `attenzione`. Il documento del workflow si chiama ora `gara.workflow.md`.
 - Prove 2-6, guide della posta e della copia di un agente, le due presentazioni: riscritte sul giro nuovo, con le schermate di un giro vero con Claude Code (avvio del workflow, passi da avviare, entry point e avvio automatico, «Impostazioni dei workflow», «Rilancia l'agente qui», la decisione con i pulsanti). La prova 3 si chiama ora «Avvia il workflow».
+- Grafo del codice: **prova 10, C e C++**, con un programma nuovo in `grafo-del-codice/esempio-cpp/` (il motore delle priorità dei ticket) letto da Clang, il compilatore scaricato dalla finestra «Ambiente di sviluppo», con le opzioni del progetto di Visual C++.
+- Grafo del codice: prove, guide e slide con le etichette e le parole di oggi («Analizza il codice», «Analisi del codice completata», «1 · Analisi del codice», «2 · Descrizione», «Richieste all'LLM», «Rigenera la descrizione con Mark», «Scopo dei file», «Motore del progetto»; relazione, file del grafo, database del grafo, ambito, simbolo esterno); i numeri della descrizione si calcolano con «Ricalcola»; la nota tecnica spiega lo stato del database del grafo, le due ricariche e «Compatta adesso».
 - Serve MdExplorer 2026.12.03.6 o più nuovo.
 
 ## 1.9.1 — 2026-11-14

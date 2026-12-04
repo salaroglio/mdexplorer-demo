@@ -55,9 +55,9 @@ SC --> K : chiama
 
 ## Perché è fatto così
 
-- **Due modi di agganciare un pulsante.** `btnCerca` ha `OnClick="btnCerca_Click"` nella pagina: lo collega il pacchetto
-  Web Forms. `btnStampa` non ha niente nella pagina: il suo gestore dice `Handles btnStampa.Click` nel Visual Basic, e lo
-  collega il Visual Basic attraverso il campo `WithEvents` del file `.designer`.
+- **Due modi di agganciare un pulsante.** `btnCerca` ha `OnClick="btnCerca_Click"` nella pagina: la relazione la scrive
+  il pacchetto Web Forms. `btnStampa` non ha niente nella pagina: il suo gestore dice `Handles btnStampa.Click` nel Visual Basic, e la
+  relazione la scrive il Visual Basic attraverso il campo `WithEvents` del file `.designer`.
 - **Una convenzione.** `Page_Load` non lo chiama nessuno nel codice: ASP.NET lo chiama per nome perché la pagina ha
   `AutoEventWireup="true"`.
 - **Il code-behind parla col database**: con l'SQL scritto nelle stringhe, come il programma della prova 6.

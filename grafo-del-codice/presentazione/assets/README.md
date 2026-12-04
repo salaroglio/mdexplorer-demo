@@ -18,9 +18,9 @@ toccare le slide. Le schermate dell'app, invece, stanno con le prove, in `../../
 
 | File | Cosa mostra | Misure | Dove è usato |
 |---|---|---|---|
-| `grafo-sfondo.svg` | un cielo di notte con una rete di file e simboli in basso e negli angoli; gli archi dedotti scorrono tratteggiati, e piccole luci corrono lungo gli archi come domande | 1280 × 720 | apertura e chiusura |
+| `grafo-sfondo.svg` | un cielo di notte con una rete di file e simboli in basso e negli angoli; le relazioni dedotte scorrono tratteggiate, e piccole luci corrono lungo le relazioni come query | 1280 × 720 | apertura e chiusura |
 | `grafo-sfondo-chiaro.svg` | la stessa rete, appena accennata in alto e in basso | 1280 × 720 | tutte le altre slide |
-| `codice-in-grafo.svg` | un file sorgente letto riga per riga che diventa un grafo: prima i nodi, poi gli archi colorati per relazione, i dedotti tratteggiati | 660 × 290 | copertina |
+| `codice-in-grafo.svg` | un file sorgente letto riga per riga che diventa un grafo: prima i nodi, poi le relazioni colorate per tipo, le dedotte tratteggiate | 660 × 290 | copertina |
 | `cascata.png` | ritaglio di `../../prove/assets/schermate/grafo-cascata.png`: `Gestisci` con le sue chiamate e la scheda con la descrizione | 1215 × 640 | «Il grafo, a cascata» |
 
 I colori sono quelli del resto della presentazione: blu per le chiamate, verde per *implementa*, ambra per i riferimenti
@@ -47,6 +47,6 @@ Gli SVG li scrive un programma Python, `grafo.py`, che sta in `docs-internal/pit
 sviluppo di MdExplorer, accanto a quello degli asset della città degli agenti. Serve solo a chi vuole ritoccarli: le
 slide usano i file SVG, non il programma. Le schermate sono l'app vera, catturate durante una prova del 13/10/2026
 sul programma d'esempio; quelle della finestra «Ambiente di sviluppo» sono state rifatte il 23/10/2026, quando la
-finestra ha preso i due passi «Estrai la struttura» e «Descrivi con Mark».
+finestra ha preso i due passi, oggi «Analizza il codice» e «Descrivi con Mark».
 
 [Torna alla sezione](../../README.md)

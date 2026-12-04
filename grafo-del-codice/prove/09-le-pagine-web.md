@@ -7,8 +7,8 @@ title: "Prova 9: le pagine web"
 ## TL;DR
 
 Anche le pagine ASP.NET Web Forms entrano nel grafo, con un **pacchetto di linguaggio** già nel progetto. Ogni pagina è
-collegata alla sua classe di code-behind in Visual Basic, ogni pulsante al metodo che gli risponde, la pagina al suo
-`Page_Load`. Con la [prova 8](08-il-codice-e-il-database.md) fatta prima, il percorso va dal pulsante fino alle tabelle.
+in relazione con la sua classe di code-behind in Visual Basic, ogni pulsante con il metodo che gli risponde, la pagina con
+il suo `Page_Load`. Con la [prova 8](08-il-codice-e-il-database.md) fatta prima, il percorso va dal pulsante fino alle tabelle.
 
 - Segni `esempio-web` con **due** linguaggi, che la finestra propone già: Visual Basic .NET per il code-behind, ASP.NET Web Forms per le pagine.
 - Il pulsante con `OnClick=` nella pagina e quello con `Handles` nel Visual Basic arrivano tutti e due al loro gestore, per due strade diverse.
@@ -28,23 +28,23 @@ riconoscere nelle direttive e negli attributi di ASP.NET.
 | `MasterPageFile="~/Site.master"`, `<%@ Register Src="~/Controlli/Filtro.ascx" %>` | la pagina `includes` la master page e il controllo utente |
 | `OnClientClick="return confirm(…)"` | il controllo, con il JavaScript che esegue nel browser |
 
-Un pulsante agganciato nel Visual Basic con `Handles btnStampa.Click` non ha niente nella pagina: lo collega il Visual
-Basic, dal campo `WithEvents` del file `.designer` al gestore.
+Un pulsante agganciato nel Visual Basic con `Handles btnStampa.Click` non ha niente nella pagina: la relazione la scrive il
+Visual Basic, dal campo `WithEvents` del file `.designer` al gestore.
 
 ## Cosa fare
 
 1. Fai la [prova 8](08-il-codice-e-il-database.md), se non l'hai già fatta: il database deve essere nel grafo.
 2. Tasto destro su `grafo-del-codice/esempio-web`, **«Segna come ambiente di sviluppo»**. La finestra trova due linguaggi,
    **Visual Basic .NET · 4 file** e **ASP.NET Web Forms · 3 file**, tutti e due spuntati. Lasciali così: senza il Visual
-   Basic le pagine non avrebbero una classe a cui collegarsi. Scegli **«Solo su richiesta»**.
+   Basic le pagine resterebbero senza la loro classe. Scegli **«Solo su richiesta»**.
 
    ![La finestra Ambiente di sviluppo: Visual Basic .NET 4 file e ASP.NET Web Forms 3 file, tutti e due spuntati](assets/schermate/ambiente-di-sviluppo-web.png)
 
-3. Premi **«Estrai la struttura»**: 7 file, 7 script caricati. E di nuovo la riga dell'SQL: il code-behind legge `TICKET`
-   e chiama `PKG_RAPPORTI.CHIUDI_SETTIMANA`, che il grafo ha già dalla prova 8, quindi le due frecce vanno subito agli
+3. Premi **«Analizza il codice»**: 7 file, 7 file del grafo caricati. E di nuovo la riga dell'SQL: il code-behind legge `TICKET`
+   e chiama `PKG_RAPPORTI.CHIUDI_SETTIMANA`, che il grafo ha già dalla prova 8, quindi le due relazioni vanno subito agli
    oggetti veri.
 
-   ![Struttura estratta: 7 file, 7 script caricati, 2 collegamenti dell'SQL del codice spostati sugli oggetti del database](assets/schermate/struttura-estratta-web.png)
+   ![Analisi del codice completata: 7 file, 7 file del grafo caricati, 2 relazioni dall'SQL del codice ricollegate agli oggetti del database](assets/schermate/struttura-estratta-web.png)
 
 ## La domanda
 
@@ -69,10 +69,10 @@ Le cose da notare nella risposta:
 
 - I gestori agganciati nel codice C# con `+=` li vede il C#, non il pacchetto.
 - Gli eventi dentro i template di una griglia (`OnRowCommand`, `CommandName`): il metodo dipende dal comando.
-- La navigazione fra pagine (`Response.Redirect("Dettaglio.aspx")`): le stringhe ci sono nel grafo, una regola le può collegare.
+- La navigazione fra pagine (`Response.Redirect("Dettaglio.aspx")`): le stringhe ci sono nel grafo, una regola ne può fare relazioni.
 - `SqlDataSource` e `ObjectDataSource` con la query o il metodo scritti nella pagina.
 
 Su un progetto vero la skill `webforms-pacchetto` fa contare a MarkAgent queste forme, correggere le regole con il tuo sì
 e scrivere una rilevazione per chi mantiene il pacchetto.
 
-[Torna alla sezione](../README.md)
+[Prova 10: C e C++](10-c-e-cpp.md) · [Torna alla sezione](../README.md)

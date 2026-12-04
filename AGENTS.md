@@ -34,5 +34,8 @@ Questo è il progetto demo di MdExplorer. Chi ti parla lo sta provando: aiutalo 
   solo con `code_language_try` e `code_language_propose`.
 - `grafo-del-codice/esempio-web/` sono le pagine web inventate di quel programma, in ASP.NET Web Forms con il code-behind in Visual Basic.
   Le pagine le legge il pacchetto `.mde-languages/webforms/` (skill `webforms-pacchetto`), il code-behind il Visual Basic; stesse regole.
+- `grafo-del-codice/esempio-cpp/` è il motore delle priorità dei ticket, in C++ con una parte in C, letto da Clang con le opzioni
+  del progetto `Alpina.Priorita.vcxproj`. Le stesse regole del programma C#: una chiamata a un metodo virtuale è certa verso la
+  classe base e dedotta verso le classi concrete, dillo.
 - `tour/` e `presentazione/` spiegano MdExplorer: non modificarli, a meno che non te lo chiedano.
 - `llm-wiki/` ha le sue regole, scritte in `llm-wiki/CLAUDE.md`.

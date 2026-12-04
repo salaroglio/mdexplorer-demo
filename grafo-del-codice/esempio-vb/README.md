@@ -60,8 +60,8 @@ R --> X : scrive\n(il nome arriva\nda chi chiama)
 
 - **L'SQL in quattro forme.** In `Prepara` la query è una concatenazione su tre righe (`"SELECT … FROM TICKET T" & " JOIN
   OPERATORE O …" & …`); l'`INSERT` e il blocco `BEGIN … END;` sono passati a un altro metodo, `Esegui`; la query degli
-  operatori sta in una **costante**; in `Archivia` il nome della tabella è un **parametro**. Il grafo collega l'SQL al
-  metodo che lo scrive, non a quello che lo esegue: `Esegui` e `Conta` non leggono né scrivono niente, per il grafo.
+  operatori sta in una **costante**; in `Archivia` il nome della tabella è un **parametro**. Nel grafo l'SQL è in relazione
+  con il metodo che lo scrive, non con quello che lo esegue: `Esegui` e `Conta` non leggono né scrivono niente, per il grafo.
 - **Un evento.** `RaiseEvent RapportoPronto` in `Prepara`, `Handles _rapporto.RapportoPronto` in `Avvio`: in VB il gestore
   si lega all'evento con una parola, e nel codice non c'è nessuna chiamata a `QuandoPronto`.
 - **Le forme del VB.** `_rapporto.OperatoriAttivi` senza parentesi è una chiamata; un `Module` è una classe con i membri
