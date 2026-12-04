@@ -21,7 +21,7 @@ cronologia è una sola, git.
 | dieci minuti | [La presentazione](presentazione/mdexplorer.md) | l'idea, in venti slide |
 | mezz'ora | [Il percorso: prova tu](tour/01-documenti-vivi.md) | dieci prove da fare |
 | un'ora | [Il caso di studio](caso-studio/README.md) | un progetto su cui far lavorare l'AI |
-| mezz'ora in più | [La città degli agenti](citta-degli-agenti/README.md) | gli agenti AI che abitano il progetto e si scrivono tra loro |
+| mezz'ora in più | [La città degli agenti](citta-degli-agenti/README.md) | gli agenti AI che abitano il progetto, e il workflow che li fa lavorare insieme |
 | mezz'ora, per chi sviluppa | [Il grafo del codice](grafo-del-codice/README.md) | il codice letto da MdExplorer e interrogato da Mark |
 
 ## Il percorso: prova tu
@@ -42,8 +42,8 @@ cronologia è una sola, git.
 ## La città degli agenti
 
 Gli agenti AI possono anche **abitare** il progetto: ognuno è l'assistente di una persona, prepara il lavoro e te lo
-consegna da verificare, e tu decidi se passarlo al passo dopo. [Sei prove](citta-degli-agenti/README.md) per vederlo con le
-tue mani, su una gara d'appalto: quattro persone, quattro agenti, una sintesi finale.
+consegna da verificare; i passi li porta un workflow che avvii tu. [Sei prove](citta-degli-agenti/README.md) per vederlo con le
+tue mani, su una gara d'appalto: cinque persone, cinque agenti, una sintesi e la tua decisione.
 
 ## Il grafo del codice
 

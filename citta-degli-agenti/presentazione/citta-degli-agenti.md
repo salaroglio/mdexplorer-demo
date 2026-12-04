@@ -25,9 +25,9 @@ reveal:
 Lui prepara. **Tu verifichi. Tu decidi.**
 
 Note:
-Aprire dicendo cosa si vedrà: una gara d'appalto vera nella forma, inventata nei nomi. Quattro persone, ognuna con un assistente
+Aprire dicendo cosa si vedrà: una gara d'appalto vera nella forma, inventata nei nomi. Cinque persone, ognuna con un assistente
 AI. Il messaggio da portare a casa è uno: gli assistenti preparano il lavoro, ma nessun lavoro passa al passo successivo
-senza un gesto di una persona. Chi viene dopo chi lo dice un piano scritto, il workflow, e lo esegue MdExplorer.
+senza un gesto di una persona. Chi viene dopo chi lo dice un piano scritto, il workflow: si avvia il workflow, e MdExplorer lo esegue.
 
 ---
 
@@ -115,45 +115,51 @@ alla persona di fidarsi: si chiede di controllare, e le schede sono scritte per 
 
 <!-- .slide: data-background-image="assets/citta-sfondo-chiaro.svg" -->
 
-## I quattro, in un colpo d'occhio
+## I cinque, in un colpo d'occhio
 
 <div style="display:flex; gap:22px; justify-content:center; align-items:flex-start; margin-top:4px">
 
-<div style="width:270px; text-align:center">
+<div style="width:215px; text-align:center">
 <img src="assets/agente-account.svg" alt="Account manager" width="120" style="margin:0">
 <div style="font-size:.7em; font-weight:800; color:#f29900; margin-top:4px">ACCOUNT MANAGER</div>
-<div style="font-size:.55em; line-height:1.3; margin-top:4px">cerca i bandi, avvia il giro, scrive la <b>sintesi</b></div>
+<div style="font-size:.55em; line-height:1.3; margin-top:4px">cerca i <b>bandi</b> e propone il giro</div>
 </div>
 
-<div style="width:270px; text-align:center">
+<div style="width:215px; text-align:center">
 <img src="assets/agente-tecnico.svg" alt="Responsabile tecnico" width="120" style="margin:0">
 <div style="font-size:.7em; font-weight:800; color:#1a73e8; margin-top:4px">TECNICO</div>
 <div style="font-size:.55em; line-height:1.3; margin-top:4px">la scheda di <b>fattibilità</b>: cosa copriamo e cosa no</div>
 </div>
 
-<div style="width:270px; text-align:center">
+<div style="width:215px; text-align:center">
 <img src="assets/agente-legale.svg" alt="Responsabile legale" width="120" style="margin:0">
 <div style="font-size:.7em; font-weight:800; color:#7b61ff; margin-top:4px">LEGALE</div>
 <div style="font-size:.55em; line-height:1.3; margin-top:4px">la scheda delle <b>clausole</b>: accettabili, da negoziare, critiche</div>
 </div>
 
-<div style="width:270px; text-align:center">
+<div style="width:215px; text-align:center">
 <img src="assets/agente-delivery.svg" alt="Responsabile delivery" width="120" style="margin:0">
 <div style="font-size:.7em; font-weight:800; color:#188038; margin-top:4px">DELIVERY</div>
 <div style="font-size:.55em; line-height:1.3; margin-top:4px">la scheda di <b>team e date</b>: i tempi reggono?</div>
+</div>
+
+<div style="width:215px; text-align:center">
+<img src="assets/agente-account.svg" alt="Responsabile dell'offerta" width="120" style="margin:0; filter:hue-rotate(160deg)">
+<div style="font-size:.7em; font-weight:800; color:#c62828; margin-top:4px">OFFERTA</div>
+<div style="font-size:.55em; line-height:1.3; margin-top:4px">la <b>sintesi</b> delle tre schede, e la decisione</div>
 </div>
 
 </div>
 
 <div style="margin-top:14px; font-size:.7em">
 
-Nel demo **le quattro parti le fai tu**, una dopo l'altra.
+Nel demo **le cinque parti le fai tu**, una dopo l'altra.
 
 </div>
 
 Note:
-Quattro assistenti, ognuno con un file di testo nel progetto che dice chi è e cosa può fare. In un'azienda vera sarebbero quattro
-persone su quattro computer. Nel demo le interpreti tutte tu, ed è il modo più rapido per vedere come passa il lavoro.
+Cinque assistenti, ognuno con un file di testo nel progetto che dice chi è e cosa può fare, e un lavoro solo: il suo prompt,
+con i suoi parametri. In un'azienda vera sarebbero cinque persone su cinque computer. Nel demo le interpreti tutte tu, ed è il modo più rapido per vedere come passa il lavoro.
 
 ---
 
@@ -188,6 +194,39 @@ Un agente è un file di testo, e un file si può modificare. Per questo nessun a
 questa finestra. Distinguere le due parti è importante: sopra c'è ciò che qualcuno ha scritto, sotto c'è ciò che l'app può
 garantire. Se dopo il tuo sì cambiano gli strumenti dell'agente o la sua carta d'identità (il blocco `a2a`), l'abilitazione
 decade e va rifatta.
+
+---
+
+<!-- .slide: data-background-image="assets/citta-sfondo-chiaro.svg" -->
+
+## Si comincia avviando il workflow
+
+<div style="display:flex; gap:34px; align-items:center; justify-content:center">
+
+<img src="assets/schermate/avvia-workflow.png" alt="La finestra «Avvia un workflow» con il valore iniziale proposto" width="640" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #d6deea">
+
+<div style="width:460px; text-align:left; font-size:.64em; line-height:1.4">
+
+<div class="fragment fade-up">
+
+1. Un clic sull'icona accanto al **documento del workflow**.
+2. Dai i **valori iniziali**: qui la pagina del portale, già proposta.
+3. Si apre un **giro**: il primo passo arriva **da avviare** a chi ne risponde.
+
+</div>
+
+<div class="fragment fade-up" style="margin-top:12px; background:#fff; border-left:8px solid #1a73e8; border-radius:10px; padding:12px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12)">
+L'incarico dell'agente è <b>il suo prompt</b>, con i parametri riempiti dal workflow: lo leggi prima di avviarlo.
+</div>
+
+</div>
+
+</div>
+
+Note:
+Non si lancia un agente: si avvia il processo. Il workflow dice quali valori servono per cominciare, e li propone già
+compilati. Da lì ogni passo va a chi risponde del suo agente, che lo avvia quando vuole. L'agente non riceve un messaggio
+scritto da qualcuno: riceve il suo prompt, quello scritto nella sua scheda, con i valori del giro al posto dei parametri.
 
 ---
 
@@ -238,7 +277,7 @@ Onestà: il sito è un file nel progetto, in azienda l'assistente lo leggerebbe 
 
 <div style="display:flex; flex-direction:column; align-items:center; gap:18px; margin-top:6px">
 
-<img src="assets/schermate/slide-da-avviare.png" alt="Le tre schede «da avviare» nella posta, con l'incarico del giro" width="900" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #d6deea">
+<img src="assets/schermate/posta-da-avviare-tre.png" alt="Le tre schede «da avviare» nella posta, e il giro con la ricerca approvata" width="820" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #d6deea">
 
 <div class="r-hstack" style="gap:16px; align-items:center; font-size:.62em">
 <div style="background:#fff; border-radius:12px; padding:10px 18px; box-shadow:0 6px 18px rgba(15,27,45,.12); font-weight:800; color:#f29900">il tuo pulsante</div>
@@ -260,6 +299,36 @@ partire le tre schede, e le mette «da avviare» nella posta di chi ne risponde.
 indicazioni. Il pulsante porta con sé tre valori scelti dall'account manager: il codice del bando, il documento di gara scaricato
 e la ricerca. Finiscono nell'incarico di ciascun responsabile: è così che ricevono il documento su cui lavorare. Se un agente ha
 più responsabili, chi preme il pulsante sceglie chi lo fa.
+
+---
+
+<!-- .slide: data-background-image="assets/citta-sfondo-chiaro.svg" -->
+
+## Chi avvia un passo può aggiungere qualcosa
+
+<div style="display:flex; gap:34px; align-items:center; justify-content:center">
+
+<img src="assets/schermate/avvio-passo-entry-point.png" alt="La finestra di avvio della scheda tecnica con l'entry point «attenzione» e la spunta dell'avvio automatico" width="620" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #d6deea">
+
+<div style="width:470px; text-align:left; font-size:.62em; line-height:1.4">
+
+<div class="fragment fade-up" style="background:#fff; border-left:8px solid #1a73e8; border-radius:10px; padding:12px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); margin-bottom:12px">
+<b>Un entry point</b><br>Un parametro che il workflow chiede a chi avvia: qui, su che cosa la scheda tecnica deve insistere.
+</div>
+
+<div class="fragment fade-up" style="background:#fff; border-left:8px solid #188038; border-radius:10px; padding:12px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12)">
+<b>D'ora in poi da soli</b><br>Chi risponde di un agente può scegliere che i suoi passi partano senza chiedere: è una scelta sua, sul suo computer.
+</div>
+
+</div>
+
+</div>
+
+Note:
+I parametri dell'agente li riempie il workflow: con le variabili del giro, con i documenti dei passi prima, con un testo fisso.
+Uno può restare a chi avvia il passo: è l'entry point. Obbligatorio, il passo non parte senza; facoltativo, si può lasciare
+vuoto. E chi si fida del suo agente può spuntare l'avvio automatico: i passi partono da soli, tranne quelli che aspettano un
+entry point obbligatorio.
 
 ---
 
@@ -442,6 +511,39 @@ scrive «da chiarire» e non la inventa.
 
 <!-- .slide: data-background-image="assets/citta-sfondo-chiaro.svg" -->
 
+## Non ti convince? Ci metti mano
+
+<div style="display:flex; gap:34px; align-items:center; justify-content:center">
+
+<img src="assets/schermate/copia-rilancia.png" alt="Nella copia dell'agente: la striscia con «Rilancia l'agente qui» e Mark che spiega che cosa fare" width="640" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #d6deea">
+
+<div style="width:460px; text-align:left; font-size:.62em; line-height:1.4">
+
+<div class="fragment fade-up">
+
+1. **Ci metto mano**: sei nella copia dell'agente, e Mark lavora lì con te.
+2. Correggi la scheda, o il **prompt dell'agente** che l'ha scritta.
+3. **Rilancia l'agente qui**: rifà lo stesso incarico, con la scheda ritoccata.
+
+</div>
+
+<div class="fragment fade-up" style="margin-top:12px; background:#fff; border-left:8px solid #188038; border-radius:10px; padding:12px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12)">
+La consegna da approvare resta <b>una</b>, aggiornata. Il tuo progetto non cambia finché non autorizzi.
+</div>
+
+</div>
+
+</div>
+
+Note:
+Rifiutare è l'eccezione. La strada normale è metterci mano: correggere tu, oppure correggere l'agente, perché se sbaglia per
+come è scritto sbaglierà anche al prossimo giro. Lo rilanci nella sua copia, con gli stessi valori del giro, e vedi subito se
+la correzione funziona.
+
+---
+
+<!-- .slide: data-background-image="assets/citta-sfondo-chiaro.svg" -->
+
 ## Approvare fa andare avanti il giro
 
 <div style="display:flex; flex-direction:column; align-items:center; gap:16px; margin-top:0">
@@ -451,16 +553,17 @@ scrive «da chiarire» e non la inventa.
 <div style="font-size:1.4em; color:#8a99ad">→</div>
 <div class="fragment fade-up" style="background:#fff; border-radius:12px; padding:12px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); width:240px"><b>2. Il registro del giro</b><br>scrive chi ha approvato, e quando</div>
 <div style="font-size:1.4em; color:#8a99ad">→</div>
-<div class="fragment fade-up" style="background:#fff; border-radius:12px; padding:12px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); width:240px"><b>3. Alla terza</b><br>la sintesi parte da sola</div>
+<div class="fragment fade-up" style="background:#fff; border-radius:12px; padding:12px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); width:240px"><b>3. Alla terza</b><br>la sintesi è da avviare, con le schede</div>
 </div>
 
-<img class="fragment fade-up" src="assets/schermate/slide-giro-approvata.png" alt="Dopo la prima approvazione: una riga verde, due in approvazione, la sintesi che aspetta" width="460" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #d6deea">
+<img class="fragment fade-up" src="assets/schermate/posta-sintesi-da-avviare.png" alt="La sintesi da avviare, con le tre schede approvate nell'incarico" width="640" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #d6deea">
 
 </div>
 
 Note:
 Un clic, e il giro va avanti. Nessuno passa il lavoro a mano e nessun agente ne avvisa un altro: la sintesi aspetta che le
-tre schede siano approvate, poi parte da sola sul computer dell'account manager, con i percorsi delle tre schede. Non scrive
+tre schede siano approvate, poi arriva da avviare al responsabile dell'offerta, con i percorsi delle tre schede (o parte da
+sola, se lui l'ha scelto). Non scrive
 una sintesi su un lavoro incompleto, perché non parte finché non è completo.
 
 ---
@@ -495,7 +598,7 @@ una sintesi su un lavoro incompleto, perché non parte finché non è completo.
 </div>
 
 Note:
-Con le tre schede approvate, la sintesi parte da sola: l'account manager scrive gli indicatori che interessano a lui. Prima
+Con le tre schede approvate, l'assistente del responsabile dell'offerta scrive gli indicatori che gli servono per decidere. Prima
 ci mette la tabella «I cinque criteri»: l'1 e il 5 come li aveva giudicati nella ricerca, il 2, il 3 e il 4 come li hanno
 chiusi le tre schede, ognuno con la scheda da cui viene. La parte più utile
 è «dove le schede si sommano»: un punto che compare in due schede con due nomi diversi, o due punti che da soli sembrano
@@ -585,7 +688,7 @@ a fine aprile; il legale segnala il recesso se il decreto ritarda. Ognuno ha una
 ✔ abiliti ogni agente<br>
 ✔ leggi e verifichi ogni scheda<br>
 ✔ approvi o rifiuti<br>
-✔ avvii i lavori e scegli chi li fa<br>
+✔ avvii il workflow e i passi dei tuoi agenti<br>
 ✔ decidi se partecipare
 </div>
 </div>
@@ -631,7 +734,7 @@ La sintesi (cambia nelle parole a ogni prova)
 Il sito dei bandi: è un file del progetto<br>
 Pentagroup, il committente e tutti i dati<br>
 Il capitolato: derivato da uno reale e riscritto<br>
-Le quattro persone: le interpreti tutte tu
+Le cinque persone: le interpreti tutte tu
 </div>
 </div>
 
@@ -654,13 +757,14 @@ succederebbe con i tuoi documenti.
 
 # Provalo con le tue mani
 
-Sei prove, circa un'ora: **abiliti, cerchi, avvii, verifichi, approvi, decidi.**
+Sei prove, circa un'ora: **abiliti, avvii il workflow, verifichi, approvi, decidi.**
 
 <div style="display:flex; justify-content:center; align-items:flex-end; gap:24px; margin-top:6px">
 <img src="assets/agente-account.svg" alt="" width="90" style="margin:0">
 <img src="assets/agente-tecnico.svg" alt="" width="90" style="margin:0">
 <img src="assets/agente-legale.svg" alt="" width="90" style="margin:0">
 <img src="assets/agente-delivery.svg" alt="" width="90" style="margin:0">
+<img src="assets/agente-account.svg" alt="" width="90" style="margin:0; filter:hue-rotate(160deg)">
 </div>
 
 Note:

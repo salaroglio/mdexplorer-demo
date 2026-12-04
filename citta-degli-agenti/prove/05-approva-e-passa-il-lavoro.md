@@ -7,43 +7,47 @@ title: Approva, e il giro va avanti
 ## TL;DR
 
 Approvare una scheda la porta nel ramo principale e la scrive nel registro del giro. Non devi passarla a nessuno: chi viene
-dopo lo dice il workflow, e MdExplorer lo fa partire. Dopo la terza approvazione la sintesi dell'account manager parte da
-sola, con i file delle tre schede.
+dopo lo dice il workflow. Dopo la terza approvazione la sintesi diventa **da avviare** nella posta del responsabile
+dell'offerta, con i file delle tre schede già nell'incarico.
 
 - Nella richiesta ci sono i tre gesti di sempre: **Autorizza**, **Ci metto mano**, **Rifiuta**.
-- Nel giro, nella sezione «Giri», la riga di ogni scheda approvata diventa verde, e il suo messaggio entra nel giro.
-- Nessun agente si scrive con un altro: la sintesi la fa partire il giro.
+- Nel giro la riga di ogni scheda approvata diventa verde, e il suo messaggio entra nel giro.
+- Nessun agente si scrive con un altro: la sintesi la chiede il giro, e la avvia chi ne risponde (o parte da sola, se l'ha scelto).
 
-## Approva la prima scheda
+## Approva le tre schede
 
 1. Nella posta, in **Da fare**, sotto il messaggio di `responsabile-tecnico`, clicca la riga rientrata **Da approvare: l'artefatto**.
-
-   ![La richiesta di approvazione della scheda tecnica](../presentazione/assets/schermate/posta-approva-scheda.png)
-
 2. Clicca **Autorizza**: la scheda entra nel ramo principale del repository.
+3. Ripeti con `responsabile-legale` e con `responsabile-delivery`.
 
-Ora clicca il giro nella sezione **Giri**: la riga «Scheda tecnica» è diventata **verde**, approvato, e il messaggio del
-responsabile tecnico è passato da «Da fare» dentro il giro. Le altre due schede sono ancora in approvazione, e la sintesi aspetta.
+Dopo ogni approvazione, nel giro la riga della scheda diventa **verde**, approvato, e il messaggio del responsabile passa da
+«Da fare» dentro il giro.
 
-![Dopo la prima approvazione: una riga verde, due ambra, la sintesi che aspetta](../presentazione/assets/schermate/posta-giro-approvata.png)
+## La sintesi è da avviare
 
-## Approva la seconda e la terza
+Dopo la terza, il giro dice «4 su 6 passi» e in **Da fare** compare una riga di `responsabile-offerta`, **Da avviare**:
+«Sintesi per decidere». Cliccala e leggi l'incarico: il prompt dell'agente con il codice del bando, la ricerca e **le tre
+schede approvate**, e sotto **I file che ricevi**, ognuna con il commit in cui è stata approvata.
 
-Ripeti con `responsabile-legale` e con `responsabile-delivery`. Dopo la terza, entro un minuto la riga «Sintesi per
-decidere» passa da «aspetta i passi prima di lui» a «sta lavorando»: l'account manager sta scrivendo la sintesi.
+![La sintesi da avviare: l'incarico con le tre schede approvate](../presentazione/assets/schermate/posta-sintesi-da-avviare.png)
+
+Clicca **Apri per avviare** e poi **Avvia**. Se nella finestra spunti «D'ora in poi avvia da soli i passi di
+responsabile-offerta», dal prossimo giro la sintesi partirà da sola appena le schede sono approvate.
 
 ## Cosa è successo, passo per passo
 
 | Tuo gesto | Cosa fa MdExplorer |
 |---|---|
 | **Autorizza** la prima e la seconda scheda | le porta nel ramo principale e scrive «approvato» nel registro del giro; la sintesi aspetta ancora |
-| **Autorizza** la terza | come sopra; ora il workflow dice che la sintesi può partire: MdExplorer manda l'incarico all'account manager, con i percorsi delle tre schede approvate |
+| **Autorizza** la terza | come sopra; ora il workflow dice che la sintesi può partire: MdExplorer la mette «da avviare» nella posta di chi risponde di `responsabile-offerta`, con i percorsi delle tre schede approvate |
+| **Avvia** la sintesi | l'agente parte sul computer del suo responsabile, con il suo prompt riempito |
 
-La sintesi parte **sul computer dell'account manager**: è lui che ha lanciato il giro, e la sintesi è del suo agente. Non
-c'è niente da avviare a mano: il workflow la dichiara «parte da sola» (si vede nel [diagramma](../gara/workflow.md)).
+Il collegamento fra le schede e la sintesi sta nel workflow: il parametro `schede` della sintesi riceve «le uscite `scheda`
+dei passi tecnica, contratto e delivery». Lo vedi nel [diagramma](../gara/gara.workflow.md) e in **Impostazioni dei
+workflow**, nella posta.
 
 Il registro del giro sta in git, su un ramo a parte (`mde/giri`): ogni gesto ci aggiunge una riga, con chi l'ha fatto e
-quando. In azienda è lì che i computer delle quattro persone leggono a che punto è il giro.
+quando. In azienda è lì che i computer delle cinque persone leggono a che punto è il giro.
 
 ## Se rifiuti una scheda
 
@@ -53,8 +57,7 @@ responsabile non preme **Fai ripartire**; quando la nuova versione è approvata,
 ## E se non succede niente
 
 - **Dopo la terza approvazione la sintesi resta «aspetta i passi prima di lui».** Controlla che le tre righe siano verdi:
-  se una è ancora ambra, quella scheda non è approvata. La posta si rilegge da sola; per forzarla, la freccia circolare in
-  alto a destra.
-- **Una riga dice «non riuscito».** Passaci sopra con il mouse: il motivo è nel suggerimento.
+  se una è ancora ambra, quella scheda non è approvata. Per rileggere la posta, la freccia circolare in alto a destra.
+- **Una riga dice «non riuscito».** Il motivo è in cima al giro, in rosso, con che cosa fare.
 
-[Prova 6: la sintesi e la tua decisione](06-la-sintesi-e-la-tua-decisione.md) · [Prova 4](04-avvia-il-giro.md) · [Indice della sezione](../README.md)
+[Prova 6: la sintesi e la decisione](06-la-sintesi-e-la-tua-decisione.md) · [Prova 4](04-avvia-il-giro.md) · [Indice della sezione](../README.md)

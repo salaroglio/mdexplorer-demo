@@ -3,9 +3,9 @@ id: demo
 kind: project
 title: "La demo di MdExplorer"
 description: "Un progetto da esplorare: caso studio, grafo del codice, wiki e la città degli agenti che prepara una gara."
-version: 1.9.1
+version: 2.0.0
 requires:
-  mde: 2026.11.11.5
+  mde: 2026.12.03.6
 languages:
   it: { structure: main }
   en: { structure: en }
@@ -13,4 +13,4 @@ slides:
   it: .mde-template/demo/presentazione.md
   en: .mde-template/demo/presentation.md
 workflows:
-  - citta-degli-agenti/gara/workflow.md
+  - citta-degli-agenti/gara/gara.workflow.md

@@ -6,9 +6,9 @@ title: La sintesi e la tua decisione
 
 ## TL;DR
 
-Con le tre schede approvate, la sintesi parte da sola: l'account manager scrive i cinque indicatori che interessano a lui e
-aggiorna il registro dei bandi. È una **quarta richiesta**, e la approvi tu come le altre. La decisione di partecipare,
-invece, non è di nessun agente: è tua.
+Avviata la sintesi, l'agente del responsabile dell'offerta scrive i cinque indicatori che gli servono e aggiorna il
+registro dei bandi. È una **quarta richiesta**, e la approvi tu come le altre. Poi il giro ti chiede la decisione: un passo
+che non è di nessun agente, ma tuo, e si chiude con un pulsante.
 
 - La sintesi mette insieme le tre schede e dice dove si sommano o si contraddicono.
 - La tabella **I cinque criteri** chiude il filtro della ricerca: l'1 e il 5 li aveva giudicati l'account manager, il 2, il 3 e il
@@ -18,13 +18,13 @@ invece, non è di nessun agente: è tua.
 
 ## Leggi la sintesi
 
-1. Dopo l'approvazione della terza scheda, aspetta un paio di minuti: `account-manager` ti scrive un messaggio con la
-   raccomandazione e i cinque indicatori. Nel giro, la riga «Sintesi per decidere» dice «in approvazione».
-2. Sotto quel messaggio c'è la riga **Da approvare: l'artefatto**: è la richiesta di `account-manager`, con due file,
+1. Un paio di minuti dopo averla avviata, `responsabile-offerta` ti scrive un messaggio con la raccomandazione e i cinque
+   indicatori. Nel giro, la riga «Sintesi per decidere» dice «in approvazione».
+2. Sotto quel messaggio c'è la riga **Da approvare: l'artefatto**: è la richiesta di `responsabile-offerta`, con due file,
    `schede/sintesi.md` e `registro-bandi.md`.
 3. Come nella prova 4: sul file `sintesi.md` clicca **Apri**, leggi, poi **Torna**.
 
-   ![Il messaggio con la raccomandazione, la sintesi da approvare e il giro quasi finito](../presentazione/assets/schermate/posta-giro-sintesi.png)
+   ![Il messaggio con la raccomandazione e la sintesi da approvare](../presentazione/assets/schermate/posta-sintesi.png)
 
 ## I cinque indicatori
 
@@ -51,23 +51,31 @@ alla frase originale. Se un punto non regge, ti sei appena guadagnato la ragione
 
 ## Approva, o no
 
-Approva la sintesi con **Autorizza**: è l'ultimo passo del giro, e tutte le sue righe ora sono verdi. Il registro dei bandi
-ora contiene la gara, «in valutazione».
+Approva la sintesi con **Autorizza**. Il registro dei bandi ora contiene la gara, «in valutazione».
 
-Se non sei d'accordo, la strada normale è correggerla tu: entri nella copia dell'agente dal selettore del ramo («Worktree»),
-sistemi la sintesi, torni al tuo lavoro e la approvi. **Rifiuta** è l'eccezione: ti chiede il motivo e chiude lì. La sintesi
-è l'ultimo passo del giro, quindi nessuno la aspetta: dopo il rifiuto **Fai ripartire** la fa riscrivere con il tuo motivo.
+Se non sei d'accordo, la strada normale è **Ci metto mano**: nella copia dell'agente correggi la sintesi, o la sua scheda e
+poi **Rilancia l'agente qui**, torni al tuo lavoro e la approvi. **Rifiuta** è l'eccezione: ti chiede il motivo, e **Fai
+ripartire** la fa riscrivere con il tuo motivo.
 
 ## La decisione è tua
 
-Gli agenti hanno **preparato**: hanno letto un capitolato lungo, applicato i criteri della tua azienda,
-incrociato le competenze e scritto cosa serve decidere. Ma non hanno deciso, e non potevano: la raccomandazione è una
-riga di una sintesi, non un impegno. Se vuoi partecipare lo stesso, la scelta è dell'account manager, cioè tua, e la
-sintesi ti ha dato la lista delle condizioni da ottenere: i punti da chiarire con il committente.
+Approvata la sintesi, in **Da fare** arriva un messaggio del workflow: **Tocca a te: «Decidi se partecipare»** (ruolo
+Responsabile offerta), con la sintesi da leggere e due pulsanti, **Partecipiamo** e **Non partecipiamo**. Non c'è una casella
+di testo: il passo si chiude con uno dei due.
+
+![Il passo della persona: la sintesi da leggere e i due esiti](../presentazione/assets/schermate/posta-decisione.png)
+
+Gli agenti hanno **preparato**: hanno letto un capitolato lungo, applicato i criteri della tua azienda, incrociato le
+competenze e scritto cosa serve decidere. Ma non hanno deciso, e non potevano: la raccomandazione è una riga di una
+sintesi, non un impegno. Se vuoi partecipare lo stesso, la sintesi ti ha dato la lista delle condizioni da ottenere: i
+punti da chiarire con il committente. Premi il pulsante che scegli: il giro dice «concluso: 6 su 6 passi», e nei valori del
+workflow trovi tutto quello che ha portato, dal portale alla ricerca.
+
+![Il giro concluso: i valori del workflow e i sei passi approvati](../presentazione/assets/schermate/posta-giro-concluso.png)
 
 ## Metti in ordine
 
-Il giro è concluso: nella sezione «Giri» dice «concluso: 5 su 5 passi». Selezionalo e premi **Archivia il giro**: esce dalla
+Il giro è concluso: nella sezione «Giri» dice «concluso: 6 su 6 passi». Selezionalo e premi **Archivia il giro**: esce dalla
 posta con tutti i suoi messaggi. Lo ritrovi in **Archivio**, nella barra in alto, con «Riporta in posta». Il registro del giro
 non cambia: archiviare riguarda solo la tua posta.
 
@@ -76,7 +84,7 @@ non cambia: archiviare riguarda solo la tua posta.
 ## Dopo la prova
 
 Il demo ha creato un ramo e dei file nel tuo clone: per leggere la sintesi nella tua cartella, scarica gli aggiornamenti
-con il pull dalla barra git. Se vuoi ripartire da zero, riapri il demo con «Crea progetto demo».
+con il pull dalla barra git. Per un altro giro, avvia di nuovo il workflow: ogni giro ha i suoi valori e il suo registro. Se vuoi ripartire da zero, riapri il demo con «Crea progetto demo».
 
 ## E se non succede niente
 

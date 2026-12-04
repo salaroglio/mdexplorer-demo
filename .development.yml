@@ -20,4 +20,4 @@ harness:
 agentCity:
   ownershipDoc: citta-degli-agenti/gara/responsabilita.md
   workflowDocs:
-  - citta-degli-agenti/gara/workflow.md
+  - citta-degli-agenti/gara/gara.workflow.md

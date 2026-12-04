@@ -42,7 +42,7 @@ Tutto ciò che vedi è un file markdown dentro un repository git.
 
 - **Alpina Servizi** (inventata) prova un assistente AI per il suo help desk: requisiti, architettura, piano, verbale.
   Nei documenti sono nascoste **tre incongruenze**: chiedi a MarkAgent di trovarle
-- **La città degli agenti**: quattro persone, quattro agenti, una gara d'appalto. Gli agenti preparano, tu decidi
+- **La città degli agenti**: cinque persone, cinque agenti, una gara d'appalto. Avvii il workflow, gli agenti preparano, tu decidi
 
 ---
 

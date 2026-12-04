@@ -8,11 +8,11 @@ title: Chi risponde di quale agente
 ## TL;DR
 
 Ogni agente della gara lavora per una persona: gira solo sul computer di quella persona, ed è lei a valutare ciò che l'agente
-scrive. Questa tabella dice chi. All'inizio ha i quattro **ruoli** ma nessuna persona: finché un agente non ha un
+scrive. Questa tabella dice chi. All'inizio ha i cinque **ruoli** ma nessuna persona: finché un agente non ha un
 responsabile, non parte.
 
-- I ruoli sono quelli che il workflow nomina: chi decide se partecipare è l'«Account manager», chiunque lo sia.
-- In questo demo i ruoli li prendi tutti tu, con un clic: MdExplorer scrive il tuo nome e la tua email nelle quattro righe.
+- I ruoli sono quelli che il workflow nomina: chi decide se partecipare è il «Responsabile offerta», chiunque lo sia.
+- In questo demo i ruoli li prendi tutti tu, con un clic: MdExplorer scrive il tuo nome e la tua email nelle cinque righe.
 - La persona si riconosce dall'email git; più persone con lo stesso ruolo sono un team.
 
 ## La tabella
@@ -23,14 +23,15 @@ responsabile, non parte.
 | Responsabile tecnico | | | responsabile-tecnico |
 | Responsabile legale | | | responsabile-legale |
 | Responsabile delivery | | | responsabile-delivery |
+| Responsabile offerta | | | responsabile-offerta |
 
 ## Come si riempie
 
 1. Apri **Città degli agenti** (le due persone nella barra degli strumenti).
 2. In alto leggi chi sei per questo progetto: è la tua email git.
-3. Clicca **Sono tutti miei**: MdExplorer scrive il tuo nome e la tua email nelle quattro righe.
+3. Clicca **Sono tutti miei**: MdExplorer scrive il tuo nome e la tua email nelle cinque righe.
 
-Da quel momento i quattro agenti rispondono a te e puoi abilitarli.
+Da quel momento i cinque agenti rispondono a te e puoi abilitarli.
 
 ## Perché esiste
 
@@ -43,7 +44,7 @@ applica tre regole:
 | Di un collega | lavora sul computer del collega, mai sul tuo |
 | Di nessuno | non parte, e te lo dice |
 
-## Con quattro persone vere
+## Con cinque persone vere
 
 Ognuno dichiara suo il proprio agente dal proprio computer, e la tabella diventa così (i nomi sono inventati):
 
@@ -53,6 +54,7 @@ Ognuno dichiara suo il proprio agente dal proprio computer, e la tabella diventa
 | Responsabile tecnico  | Marco Bianchi | marco.bianchi@pentagroup.it | responsabile-tecnico  |
 | Responsabile legale   | Sara Verdi    | sara.verdi@pentagroup.it    | responsabile-legale   |
 | Responsabile delivery | Luca Neri     | luca.neri@pentagroup.it     | responsabile-delivery |
+| Responsabile offerta  | Elena Russo   | elena.russo@pentagroup.it   | responsabile-offerta  |
 ```
 
 ## Più persone per lo stesso agente

@@ -2,135 +2,143 @@
 title: Avvia il giro e leggi le schede
 ---
 
-# Prova 4: avvia il giro e leggi le schede
+# Prova 4: avvia il giro sul bando e leggi le schede
 
 ## TL;DR
 
-Approvata la ricerca, premi il pulsante «Avvia il giro» sotto il messaggio dell'account manager. Da lì i passaggi li fa
-MdExplorer, seguendo il [workflow della gara](../gara/workflow.md): ogni responsabile trova nella posta la sua scheda «da
-avviare», la avvia, e il suo agente legge lo stesso capitolato con i **suoi** occhi. Tu segui il giro dal messaggio da cui
-l'hai avviato, e leggi ogni scheda prima di approvarla.
+Approvata la ricerca, premi «Avvia il giro su NC-2027-014» sotto il messaggio dell'account manager. Il pulsante porta nel
+giro tre valori (il codice del bando, il documento di gara, la ricerca) e il [workflow della gara](../gara/gara.workflow.md)
+mette le tre schede **da avviare** nella posta di chi ne risponde. Ogni responsabile la avvia quando vuole; il tecnico può
+dire su che cosa la scheda deve insistere.
 
-- Il pulsante non sveglia l'account manager: apre il giro, e le tre schede compaiono «da avviare».
-- Nella sezione «Giri» della posta il giro è una voce, con una riga per ogni passo che cambia stato da sola.
-- Le tre schede arrivano in circa 3-5 minuti; una scheda si legge con **Apri**, prima di approvarla.
+- Ogni scheda è un agente con un lavoro solo: il suo incarico è il suo prompt, riempito con i valori del giro.
+- Il valore che il workflow chiede a chi avvia il passo è un **entry point**: qui `attenzione`, facoltativo, per il tecnico.
+- Chi risponde di un agente può scegliere che i suoi passi, d'ora in poi, partano da soli.
 
 ## Premi «Avvia il giro»
 
-1. Clicca il fumetto e, nell'elenco, il messaggio di `account-manager` della prova 3.
+1. Nella posta clicca il messaggio di `account-manager` della prova 3.
 2. Sotto il testo c'è **Che cosa puoi rispondere a account-manager**, con il pulsante **Avvia il giro su NC-2027-014** e la
-   sua descrizione: il responsabile tecnico, il legale e il delivery ricevono ciascuno l'incarico di scrivere la propria
-   scheda **sul documento di gara scaricato**, con la ricerca per il criterio che spetta a ciascuno, e la avviano quando
-   vogliono. I percorsi del documento e della ricerca li ha messi l'agente nel pulsante.
+   sua descrizione: il documento di gara e la ricerca su cui lavoreranno i responsabili. I percorsi li ha messi l'agente nel
+   pulsante.
 3. Premilo.
 
-Se il pulsante è chiuso e c'è scritto «Prima decidi sull'artefatto», non hai ancora approvato la ricerca: è il passo
-finale della prova 3. Se un agente avesse più responsabili (un team), sotto il pulsante comparirebbe «Chi lo fa?» con
-l'elenco delle persone: si sceglie lì, prima di avviare il giro.
+Se il pulsante è chiuso e c'è scritto «Prima decidi sull'artefatto», non hai ancora approvato la ricerca: è il passo finale
+della prova 3. Se un agente avesse più responsabili (un team), sotto il pulsante comparirebbe «Chi lo fa?» con l'elenco
+delle persone: si sceglie lì.
 
-Nell'elenco compaiono subito tre righe nuove, **Da avviare**: una per scheda, con l'incarico che il workflow ha scritto per
-quel responsabile: il bando, il **documento di gara** e la **ricerca**, con il criterio che gli tocca (per esempio «il
-criterio 2, competenza, tocca a te»). Lo chiede «il giro del workflow»: nessun agente ha scritto agli altri.
+In **Da fare** compaiono subito tre righe **Da avviare**, una per scheda: «Scheda tecnica», «Scheda contrattuale», «Scheda di
+delivery». Nel giro, i tre passi «aspettano che il responsabile li avvii». Nessun agente ha scritto agli altri: lo chiede
+«il giro del workflow».
 
-![Le tre schede «da avviare», con l'incarico del giro](../presentazione/assets/schermate/posta-da-avviare.png)
+![Le tre schede da avviare, e il giro con la ricerca approvata](../presentazione/assets/schermate/posta-da-avviare-tre.png)
 
-## Avvia le tre schede
+## Avvia la scheda tecnica, con un punto su cui insistere
 
-Per ogni riga **Da avviare**:
+Clicca la riga di `responsabile-tecnico` e poi **Apri per avviare**. La finestra ha l'incarico (il prompt della scheda
+tecnica, con il codice del bando, il documento di gara, la ricerca e il criterio 2 già scritti) e, sotto, un riquadro in
+più: **Da indicare per avviare il passo**, con il campo `attenzione` — «Un punto su cui la scheda tecnica deve insistere».
 
-1. Cliccala: leggi l'incarico.
-2. **Apri per avviare** apre la finestra di lancio dell'agente con l'incarico dentro. Puoi aggiungere le tue indicazioni
-   («guarda prima il capitolo 6») e scegliere motore e modello; poi **Avvia**.
-3. Se compare «Prima di avviare…: c'è lavoro non salvato», è per i due file che hai cambiato nelle prove 1 e 2
-   (`.development.yml` e `responsabilita.md`): non servono all'agente, quindi scegli **Avvia senza salvare**.
+È un **entry point**: un parametro del prompt dell'agente che il workflow non riempie da sé, ma chiede a chi avvia il passo.
+Questo è facoltativo; uno obbligatorio terrebbe spento **Avvia** finché non lo scrivi. Scrivi, per esempio:
+
+> la continuità di servizio (RPO e RTO) e la qualificazione ACN
+
+![La finestra di avvio della scheda tecnica, con l'entry point «attenzione» e la spunta dell'avvio automatico](../presentazione/assets/schermate/avvio-passo-entry-point.png)
+
+Clicca **Avvia**. Il valore entra nel prompt al posto di `<attenzione>`: nella scheda che arriverà, quei due punti avranno
+il loro spazio.
+
+## Avvia le altre due, una per sempre
+
+1. Riga di `responsabile-legale`, **Apri per avviare**, **Avvia**.
+2. Riga di `responsabile-delivery`, **Apri per avviare**. Questa volta spunta **D'ora in poi avvia da soli i passi di
+   responsabile-delivery**, poi **Avvia**.
+
+La spunta è una scelta tua, non del workflow: resta sul tuo computer, e dal prossimo giro la scheda di delivery partirà da
+sola appena è pronta. Un passo con un entry point obbligatorio ancora da dare, però, aspetta comunque te.
 
 Se una scheda non vuoi farla, **Non lo avvio** ti chiede il perché: il passo si chiude, e chi segue il giro legge il motivo.
 In un team c'è anche **Passa a un collega**, per darla a chi risponde dello stesso agente.
 
 ## Segui il giro
 
-Nella posta, la sezione **Giri** ha una voce nuova: «Gara: dal bando alla sintesi · NC-2027-014», con quanti passi sono
-conclusi. Sotto, una riga per ogni passo, con il suo titolo e chi ne risponde; cliccando il giro, a destra vedi i passi e i
-messaggi del giro. Le tre schede «da avviare» stanno invece in **Da fare**: aspettano te.
+Clicca il giro nella sezione **Giri**. A destra trovi i **valori del workflow** (il portale dato all'avvio; il codice, il
+documento di gara e la ricerca portati dal pulsante), i sei passi con il loro stato e i messaggi del giro.
+
+![Il giro: la ricerca approvata e le tre schede al lavoro](../presentazione/assets/schermate/posta-giro-lavorano.png)
 
 | Riga | Che cosa vuol dire | Sfondo |
 |---|---|---|
-| aspetta che il responsabile lo avvii | la scheda è «da avviare» nella posta di chi ne risponde | ambra |
-| sta lavorando | l'agente sta scrivendo la scheda | azzurro |
-| in approvazione | la scheda c'è: aspetta la decisione del suo responsabile | ambra |
-| approvato | la scheda è nel progetto | verde |
-| rifiutato, fermo | il responsabile l'ha rifiutata: non riparte da sola | rosso |
-| aspetta i passi prima di lui | la sintesi: parte quando le tre schede sono approvate | grigio |
+| aspetta che il responsabile lo avvii | il passo è «da avviare» nella posta di chi ne risponde | ambra |
+| sta lavorando | l'agente sta scrivendo | azzurro |
+| in approvazione | il lavoro c'è: aspetta la decisione del suo responsabile | ambra |
+| approvato | il lavoro è nel progetto | verde |
+| rifiutato, fermo | il responsabile l'ha rifiutato: non riparte da solo | rosso |
+| aspetta i passi prima di lui | la sintesi: diventa «da avviare» quando le tre schede sono approvate | grigio |
 
-![Il giro nella sezione Giri: una riga per ogni passo con il suo stato, e a destra il dettaglio](../presentazione/assets/schermate/posta-giro-lavorano.png)
+Le righe cambiano da sole. È quello che vede **chi ha avviato il giro**: in azienda gli dice a che punto è ciascun
+collega, anche se i colleghi lavorano su altri computer.
 
-Le righe cambiano da sole, e quando una cambia lampeggia per qualche secondo. È quello che vede **chi ha avviato il giro**:
-qui l'account manager. Nel demo le quattro persone sei tu; in azienda queste righe gli dicono a che punto è ciascun
-collega, senza chiederglielo, anche se i colleghi lavorano su altri computer.
-
-Ci vogliono circa **3-5 minuti**. Ogni responsabile ti scrive un messaggio `[ESITO]` di poche righe, per esempio:
+In **3-5 minuti** ogni responsabile ti scrive un messaggio `[ESITO]` di poche righe, per esempio:
 
 ```text
-[ESITO]
-Indicatori: 2 coperti, 7 parziali, 0 non coperti, 1 da chiarire; 4 rischi alti.
-Rischio più grave: il data lakehouse non ha ancora la qualifica ACN (§3.3).
+[ESITO] NC-2027-014, criterio 2 soddisfatto a condizioni: 8 coperti / 5 parziali / 4 non coperti / 12 da chiarire,
+4 rischi alti. Rischio più grave: RPO 30 minuti contro ≤ 15 richiesti (§6.6); data lakehouse non ancora qualificato ACN (§3.3).
 citta-degli-agenti/gara/schede/tecnica.md
 ```
 
-Sotto ognuno di questi messaggi c'è la sua riga «Da approvare: l'artefatto».
+Sotto ognuno c'è la sua riga «Da approvare: l'artefatto».
 
 ## Leggi una scheda prima di approvarla
 
-Prendi il messaggio di `responsabile-delivery`: è quello con il calcolo più facile da controllare.
+Prendi quella di `responsabile-delivery`: è quella con il calcolo più facile da controllare.
 
 1. Clicca la riga «Da approvare: l'artefatto» sotto il suo messaggio.
-2. Sul file `citta-degli-agenti/gara/schede/delivery.md` clicca **Apri**: lo leggi impaginato, com'è nella consegna dell'agente.
+2. Sul file `citta-degli-agenti/gara/schede/delivery.md` clicca **Apri**: lo leggi impaginato, com'è nella copia dell'agente.
 3. **Torna** riporta alla richiesta. Non approvare ancora: lo fai nella prova 5.
 
 Cosa guardare, in ordine:
 
-- **«Da verificare da te»**, in fondo. L'agente ti dice dove è meno sicuro: controlla lì per primo.
-- **Ogni affermazione cita la sezione del capitolato** (per esempio «§7.4.7»). Aprila nel [documento di gara](../gara/documenti-di-gara/README.md) scaricato dall'account manager
-  e controlla che dica quello che la scheda dice.
-- **Il calcolo delle date.** La scheda delivery scrive il calcolo accanto al risultato: «9 mesi dalla firma» contro
-  «attivazione entro il 01/01/2028». Rifallo a mano.
+- **«Da verificare da te»**, in fondo: l'agente ti dice dove è meno sicuro.
+- **Ogni affermazione cita la sezione del capitolato** (per esempio «§7.4.7»). Aprila nel
+  [documento di gara](../gara/documenti-di-gara/README.md) e controlla che dica quello che la scheda dice.
+- **Il calcolo delle date**: «9 mesi dalla firma» contro «attivazione entro il 01/01/2028». Rifallo a mano.
 
 ## Se una scheda non ti convince
 
-La strada normale è **correggerla tu**: dal selettore del ramo scegli «Worktree» e l'agente, e lavori nella sua copia come dopo
-un cambio di ramo. Sistemi la scheda, torni al tuo lavoro (l'app ti chiede di committare e pubblicare) e poi la approvi.
+La strada normale è **metterci mano**. Nella richiesta premi **Ci metto mano**: il progetto passa sul ramo dell'agente, sei
+nella sua copia di lavoro, e una barra in alto lo dice. Mark ti spiega che cosa puoi fare:
+
+- **correggere tu** la scheda, come un documento qualsiasi;
+- **correggere la scheda dell'agente** (il suo `.agent.md`, con Mark se vuoi) e premere **Rilancia l'agente qui**: l'agente rifà
+  lo stesso incarico, con la scheda ritoccata e i valori del giro, nella stessa copia;
+- **Torna al mio lavoro**: la consegna da approvare resta una, aggiornata.
+
+![Nella copia dell'agente: la barra con «Rilancia l'agente qui» e Mark che spiega che cosa fare](../presentazione/assets/schermate/copia-rilancia.png)
+
 È spiegato in [Lavorare nella copia di un agente](../guida/lavorare-nella-copia-di-un-agente.md).
 
-**Rifiuta** è l'eccezione, per quando la scheda è così sbagliata che conviene rifarla. Ti chiede il motivo, e poi **ferma**:
-
-- la scheda resta nella posta come «Rifiutato: il lavoro è fermo», e la sua riga nel giro diventa rossa;
-- **niente riparte da solo**: se l'errore viene dalla scheda dell'agente (il file `.agent.md`), hai il tempo di correggerla;
-- quando sei pronto premi **Fai ripartire**: l'agente riceve lo stesso incarico, più il tuo motivo. Il workflow della gara
-  non mette un limite alle volte.
+**Rifiuta** è l'eccezione, per quando conviene rifare da capo. Ti chiede il motivo e poi **ferma**: la riga del giro diventa
+rossa, niente riparte da solo, e quando sei pronto **Fai ripartire** manda all'agente lo stesso incarico, più il tuo motivo.
 
 ![Un lavoro rifiutato e fermo, con il motivo e il pulsante Fai ripartire](../presentazione/assets/schermate/posta-fermo.png)
 
 ## Cosa è successo
 
-- Il pulsante ha aperto un **giro**: MdExplorer ha letto nel workflow che «Avvia il giro» fa partire le tre schede, e le ha
-  messe «da avviare» nella posta di chi ne risponde. Se la ricerca avesse trovato due bandi, ci sarebbero stati due
-  pulsanti, e ogni pulsante avrebbe aperto il suo giro.
-- I tre agenti hanno letto **lo stesso capitolato** ma ognuno ha letto **il suo capitolo del profilo di Pentagroup**: il
-  tecnico quello tecnico, il legale quello dei contratti, il delivery quello delle persone. Per questo le tre schede
-  dicono cose diverse.
-- Hanno lavorato ciascuno nella **sua copia** del progetto, in parallelo, e consegnato un file diverso: per questo le
-  richieste sono tre e non una.
-- Nessuna scheda è nel progetto: sono rami da approvare. Il lavoro è tuo finché non lo approvi.
+- Il pulsante ha portato tre **valori** nel giro; il workflow li ha dati ai parametri delle schede **con lo stesso nome**
+  (`codice`, `capitolato`, `ricerca`), senza che nessuno li collegasse a mano. Il criterio è un testo fisso del workflow,
+  `attenzione` un entry point: lo vedi in **Impostazioni dei workflow**, nella posta.
+- I tre agenti hanno letto **lo stesso capitolato** ma ognuno **il suo capitolo del profilo di Pentagroup**: per questo le
+  tre schede dicono cose diverse.
+- Hanno lavorato ciascuno nella **sua copia** del progetto, in parallelo: per questo le richieste sono tre e non una.
 
 ## E se non succede niente
 
 - **Dopo il pulsante non compare nessun «Da avviare».** Controlla che in «Impostazioni Progetto» la città abbia il
-  documento del workflow (`citta-degli-agenti/gara/workflow.md`): senza, il pulsante sveglia l'account manager e basta.
-- **Dopo cinque minuti una riga dice ancora «sta lavorando».** Aspetta: il robot nella barra in alto gira finché
-  qualcuno lavora.
-- **Un responsabile dice di non trovare i documenti.** Non inventa la scheda: te lo scrive. Controlla di aver aperto
-  la cartella giusta.
+  documento del workflow (`citta-degli-agenti/gara/gara.workflow.md`).
+- **Dopo cinque minuti una riga dice ancora «sta lavorando».** Aspetta: il robot nella barra in alto gira finché qualcuno lavora.
 - **Il numero degli indicatori è diverso dal mio.** Normale: un modello non dà due volte le stesse parole. Cambiano le
   parole e qualche conteggio; i divari veri (RPO, qualifica ACN, date) no.
 
-[Prova 5: approva, e il giro va avanti](05-approva-e-passa-il-lavoro.md) · [Prova 3](03-l-account-manager-cerca-il-bando.md) · [Indice della sezione](../README.md)
+[Prova 5: approva, e il giro va avanti](05-approva-e-passa-il-lavoro.md) · [Prova 3](03-avvia-il-workflow.md) · [Indice della sezione](../README.md)

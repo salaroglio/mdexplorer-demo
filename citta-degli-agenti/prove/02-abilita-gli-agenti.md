@@ -17,30 +17,31 @@ MdExplorer questo gesto si chiama «Concedi trust».
 ## Apri il registro
 
 Clicca l'icona delle due persone, «Città degli agenti». Si apre l'elenco degli agenti scoperti nel progetto. Per
-questo caso interessano quattro righe, tutte «Non fidato»:
+questo caso interessano cinque righe, tutte «Non fidato»:
 
 | Agente | Cosa fa, in una frase |
 |---|---|
-| `account-manager` | cerca i bandi, avvia il giro, scrive la sintesi |
+| `account-manager` | cerca i bandi nuovi e propone il giro su quelli compatibili |
 | `responsabile-tecnico` | scrive la scheda di fattibilità tecnica |
 | `responsabile-legale` | scrive la scheda contrattuale |
 | `responsabile-delivery` | scrive la scheda di team e piano |
+| `responsabile-offerta` | mette insieme le tre schede e scrive la sintesi per decidere |
 
 Sotto il nome di ognuno leggi, in arancione, **«Senza responsabile: non parte»**.
 
 ## Prima di tutto: di chi sono
 
 Ogni agente lavora per una persona: gira solo sul suo computer, ed è lei a valutare ciò che l'agente scrive. In un'azienda vera i
-quattro agenti sarebbero di quattro persone diverse, e ognuna abiliterebbe il suo dal proprio computer. Qui le parti le fai
+cinque agenti sarebbero di cinque persone diverse, e ognuna abiliterebbe il suo dal proprio computer. Qui le parti le fai
 tutte tu.
 
-![Il registro: quattro agenti senza responsabile e il pulsante «Sono tutti miei»](../presentazione/assets/schermate/registro-responsabili.png)
+![Il registro: gli agenti senza responsabile e il pulsante «Sono tutti miei»](../presentazione/assets/schermate/registro-responsabili.png)
 
 1. In cima al registro leggi chi sei per questo progetto: è la tua **email git**.
-2. Sotto, una riga arancione dice che quattro agenti non hanno un responsabile. Clicca **Sono tutti miei**.
+2. Sotto, una riga arancione dice che cinque agenti non hanno un responsabile. Clicca **Sono tutti miei**.
 3. Ora sotto ogni nome leggi, in verde, **«Risponde a te: lavora su questo computer»**, e compare il pulsante «Concedi trust».
 
-Che cosa è successo: MdExplorer ha scritto quattro righe, con il tuo nome, nel documento
+Che cosa è successo: MdExplorer ha scritto cinque righe, con il tuo nome, nel documento
 [Chi risponde di quale agente](../gara/responsabilita.md). È un file del progetto, e lo vedi aprirsi dietro la finestra. Finché un
 agente non compare lì non parte e non si può abilitare; se fosse di un collega, lavorerebbe sul computer del collega e non sul tuo.
 
@@ -49,7 +50,8 @@ agente non compare lì non parte e non si può abilitare; se fosse di un collega
 
 ## Che cosa mostra ogni riga
 
-Ogni riga mostra il ruolo, un riassunto di due o tre righe e gli strumenti dichiarati. Gli strumenti che cambiano le
+Ogni riga mostra il ruolo, un riassunto di due o tre righe, il **lavoro** dell'agente e gli strumenti dichiarati. Ogni agente
+fa un lavoro solo: per questo la sintesi, che prima era un secondo lavoro dell'account manager, ha un agente suo. Gli strumenti che cambiano le
 cose (`edit`, `shell`) sono **in rosso**. Gli altri agenti che vedi nell'elenco non fanno parte di questa prova.
 
 ## Leggi la finestra di un agente
@@ -70,7 +72,6 @@ strumenti dichiarati, gli unici che l'app fa rispettare:
 | Crea e modifica file nel progetto | **sì**, in rosso: *le consegne passano dalla tua approvazione* |
 | Esegue comandi sul computer | **no** |
 | Può scrivere agli altri agenti e a te | sì |
-| Quando approvi il suo lavoro puoi passarlo a | `account-manager` |
 
 Sotto, una nota dice che l'app limita comandi e scrittura di file, ma che altri strumenti del motore (per esempio la
 rete) dipendono dal motore scelto.
@@ -87,7 +88,7 @@ risultato. La finestra lo scriverebbe in rosso.
 
 ## Abilitali
 
-Clicca **Mi fido** e ripeti per gli altri tre agenti. Quando hai finito la riga di ognuno dice «Fidato» e il pulsante
+Clicca **Mi fido** e ripeti per gli altri quattro agenti. Quando hai finito la riga di ognuno dice «Fidato» e il pulsante
 diventa «Revoca trust».
 
 ## Cambia una parola e guarda cosa succede
@@ -104,7 +105,7 @@ Rimetti la parola com'era e abilitalo di nuovo prima di proseguire. Se la riga d
 
 ## E se non succede niente
 
-- **Non vedi i quattro agenti.** Aspetta qualche secondo che il progetto finisca di indicizzare e premi **Aggiorna**.
+- **Non vedi i cinque agenti.** Aspetta qualche secondo che il progetto finisca di indicizzare e premi **Aggiorna**.
 - **«Concedi trust» non risponde.** Chiudi e riapri il registro.
 
-[Prova 3: l'account manager cerca il bando](03-l-account-manager-cerca-il-bando.md) · [Prova 1](01-accendi-la-citta.md) · [Indice della sezione](../README.md)
+[Prova 3: avvia il workflow](03-avvia-il-workflow.md) · [Prova 1](01-accendi-la-citta.md) · [Indice della sezione](../README.md)

@@ -11,7 +11,7 @@ cambiare un'illustrazione o una schermata basta sostituire il file, senza toccar
 da rispettare.
 
 - Quattro personaggi SVG animati (uno per agente) e due sfondi.
-- Nove schermate vere dell'app, catturate durante una prova del caso, in `schermate/`.
+- Schermate vere dell'app, catturate durante le prove del caso, in `schermate/` (l'ultimo giro: 04/12/2026).
 - Le animazioni stanno **dentro** ogni SVG; le schermate sono immagini ferme.
 
 ## I personaggi
@@ -53,6 +53,7 @@ saranno diversi, ma il percorso è lo stesso.
 | `schermate/posta-risposta-chiusa.png` | lo stesso pulsante chiuso, prima dell'approvazione | prova 3 |
 | `schermate/posta-stati.png` | le righe di stato sotto il messaggio (posta di prima delle sezioni) | (non più usata) |
 | `schermate/posta-giro-righe.png`, `posta-da-avviare.png`, `posta-giro-lavorano.png`, `posta-approva-scheda.png`, `posta-giro-approvata.png`, `posta-giro-sintesi.png`, `posta-giro-concluso.png`, `posta-archivio.png` | la posta in tre sezioni (Da fare, Giri, Messaggi) lungo la gara, dal pulsante all'archivio (07/10) | prove 4-6; guida della posta |
+| `schermate/albero-gara.png`, `avvia-workflow.png`, `posta-da-avviare.png`, `avvio-passo.png`, `giro-avviato.png`, `posta-approva-ricerca.png`, `posta-da-avviare-tre.png`, `avvio-passo-entry-point.png`, `posta-giro-lavorano.png`, `impostazioni-workflow.png`, `copia-rilancia.png`, `posta-sintesi-da-avviare.png`, `posta-sintesi.png`, `posta-decisione.png`, `posta-giro-concluso.png`, `posta-risposta-chiusa.png` | il giro vero del 04/12/2026 con il workflow al centro: avvio del workflow, passi da avviare, entry point e avvio automatico, impostazioni del workflow, rilancio nella copia, decisione con i pulsanti | prove 3-6; guide della posta e della copia; slide |
 | `schermate/guida-*.png` | ritagli delle stesse schermate | guida passo per passo, parti 2 e 3 |
 | `schermate/slide-*.png` | ritagli delle stesse schermate | presentazione «Un assistente per ogni persona» |
 | `schermate/posta-rifiuto.png` | il rifiuto con il motivo | (di scorta) |

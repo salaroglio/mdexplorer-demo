@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## 2.0.0 — 2026-12-04
+- La città degli agenti con **il workflow al centro**. Il giro della gara comincia avviando il workflow (l'icona accanto a `citta-degli-agenti/gara/gara.workflow.md`, o «Avvia un workflow» nella posta), con il valore iniziale `portale`; ogni passo arriva «da avviare» a chi risponde del suo agente.
+- Un agente, un lavoro, un prompt: ogni scheda in `.github/agents/` ha il suo «Prompt template» con i parametri, e niente più `skills[]`. L'account manager cerca solo i bandi; la sintesi è di un agente nuovo, `responsabile-offerta`, con il ruolo «Responsabile offerta» in `responsabilita.md`, che decide anche se partecipare.
+- Il workflow (`gara.workflow.json`) senza `skill` e `start`; la scheda tecnica ha un entry point facoltativo, `attenzione`. Il documento del workflow si chiama ora `gara.workflow.md`.
+- Prove 2-6, guide della posta e della copia di un agente, le due presentazioni: riscritte sul giro nuovo, con le schermate di un giro vero con Claude Code (avvio del workflow, passi da avviare, entry point e avvio automatico, «Impostazioni dei workflow», «Rilancia l'agente qui», la decisione con i pulsanti). La prova 3 si chiama ora «Avvia il workflow».
+- Serve MdExplorer 2026.12.03.6 o più nuovo.
+
 ## 1.9.1 — 2026-11-14
 - Prova 8, «Test scritti in italiano»: il test del sito segue il sito nuovo di MdExplorer (www.mdexplorer.net, riscritto a novembre 2026). Controlla il titolo e un testo della pagina iniziale italiana, e il passaggio dalla pagina iniziale al grafo del codice.
 

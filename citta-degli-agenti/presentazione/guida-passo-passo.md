@@ -17,7 +17,7 @@ reveal:
 
 # La gara, passo per passo
 
-Parte 1: **l'account manager cerca il bando**
+Parte 1: **avvii il workflow, e l'account manager cerca il bando**
 
 Note:
 Questa presentazione è una guida operativa: dice cosa fare, dove cliccare e cosa aspettarsi. Si legge con MdExplorer aperto
@@ -55,8 +55,8 @@ accanto. La parte 1 arriva fino al messaggio dell'account manager; le parti succ
 
 <div style="flex:1; background:#fff; border-top:8px solid #5f6368; border-radius:14px; padding:16px 20px; box-shadow:0 8px 24px rgba(15,27,45,.12)">
 <div style="font-size:1.3em; font-weight:800; color:#5f6368">3</div>
-<div style="font-size:.7em; font-weight:700; margin-top:4px">I quattro agenti sono abilitati</div>
-<div style="font-size:.55em; line-height:1.35; margin-top:6px">Nel registro, ciascuno dei quattro «risponde a te» e ha il segno verde «Fidato».</div>
+<div style="font-size:.7em; font-weight:700; margin-top:4px">I cinque agenti sono abilitati</div>
+<div style="font-size:.55em; line-height:1.35; margin-top:6px">Nel registro, ciascuno dei cinque «risponde a te» e ha il segno verde «Fidato».</div>
 <div style="font-size:.58em; margin-top:10px; font-weight:700">
 
 [Come lo verifico →](../guida/verifica-3-agenti-abilitati.md)
@@ -84,7 +84,7 @@ Dalla pagina si torna alla guida con il link in fondo o con la freccia indietro 
 
 <div style="display:flex; gap:28px; align-items:center; justify-content:center">
 
-<img src="assets/schermate/registro-responsabili.png" alt="Il registro degli agenti: quattro agenti senza responsabile e il pulsante Sono tutti miei" width="540" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #dfe3ea">
+<img src="assets/schermate/registro-responsabili.png" alt="Il registro degli agenti: cinque agenti senza responsabile e il pulsante Sono tutti miei" width="540" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #dfe3ea">
 
 <div style="width:540px; text-align:left; font-size:.6em; line-height:1.4">
 
@@ -93,7 +93,7 @@ Dalla pagina si torna alla guida con il link in fondo o con la freccia indietro 
 </div>
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #1a73e8; border-radius:10px; padding:10px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); margin-bottom:12px">
-<b>1. Sono tutti miei</b><br>Apri il registro (le due persone nella barra) e clicca il pulsante in alto: i quattro agenti rispondono a te.
+<b>1. Sono tutti miei</b><br>Apri il registro (le due persone nella barra) e clicca il pulsante in alto: i cinque agenti rispondono a te.
 </div>
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #1a73e8; border-radius:10px; padding:10px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); margin-bottom:12px">
@@ -105,9 +105,9 @@ Dalla pagina si torna alla guida con il link in fondo o con la freccia indietro 
 </div>
 
 Note:
-In un'azienda vera i quattro agenti sarebbero di quattro persone, e ognuna farebbe questo gesto dal proprio computer sul proprio
+In un'azienda vera i cinque agenti sarebbero di cinque persone, e ognuna farebbe questo gesto dal proprio computer sul proprio
 agente. Qui le parti le fa una persona sola. In cima al registro c'è scritto chi sei per il progetto: è l'email git.
-Il gesto scrive quattro righe nel documento «Chi risponde di quale agente», che si apre dietro la finestra.
+Il gesto scrive cinque righe nel documento «Chi risponde di quale agente», che si apre dietro la finestra.
 
 ---
 
@@ -180,20 +180,21 @@ bandi: così chi guarda sa cosa c'è dentro e potrà giudicare il risultato. Dir
 
 <!-- .slide: data-background-image="assets/citta-sfondo-chiaro.svg" -->
 
-## Gesto 1: trova il robot
+## Gesto 1: avvia il workflow
 
 <div style="display:flex; gap:44px; align-items:center; justify-content:center; margin-top:4px">
 
-<img src="assets/schermate/albero-agenti.png" alt="La cartella agents con l'icona del robot accanto a ogni agente" height="430" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #d6deea">
+<img src="assets/schermate/albero-gara.png" alt="La cartella della gara: accanto a gara.workflow.md l'icona per avviare il workflow" height="430" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #d6deea">
 
 <div style="width:520px; text-align:left; font-size:.68em; line-height:1.45">
 
-1. Nel pannello di sinistra apri **`.github`**
-2. poi **`agents`**
-3. sulla riga di **`account-manager.agent.md`** clicca il **robot**
+1. Nel pannello di sinistra apri **`citta-degli-agenti`**
+2. poi **`gara`**
+3. accanto a **`gara.workflow.md`** clicca l'icona **▶** rotonda
+4. nella finestra il valore iniziale, **`portale`**, è già compilato: clicca **Avvia**
 
 <div class="fragment fade-up" style="margin-top:14px; font-size:.85em; color:#5f6368">
-Non vedi il robot? Il pannello è stretto: <b>allargalo</b> trascinando il bordo.
+Non vedi l'icona? Il pannello è stretto: <b>allargalo</b> trascinando il bordo.
 </div>
 
 </div>
@@ -201,30 +202,28 @@ Non vedi il robot? Il pannello è stretto: <b>allargalo</b> trascinando il bordo
 </div>
 
 Note:
-Ogni agente è un file, e il robot accanto al file è il modo per lanciarlo. Se il pannello è stretto l'icona è tagliata: è la
-cosa su cui ci si blocca più spesso.
+Non si lancia un agente: si avvia il workflow, cioè il processo. La finestra di avvio chiede i valori iniziali, qui la pagina
+del portale, e la propone già compilata. Si apre un giro, e il primo passo va nella posta di chi ne risponde. La stessa finestra
+si apre da «Avvia un workflow», in alto nella posta degli agenti.
 
 ---
 
 <!-- .slide: data-background-image="assets/citta-sfondo-chiaro.svg" -->
 
-## Gesto 2: dì cosa vuoi e lancia
+## Gesto 2: avvia la ricerca
 
 <div style="display:flex; gap:40px; align-items:center; justify-content:center; margin-top:0">
 
-<img src="assets/schermate/lancio.png" alt="La finestra Lancia agente con il prompt scritto" height="560" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #d6deea">
+<img src="assets/schermate/avvio-passo.png" alt="La finestra di avvio del passo con l'incarico composto dal prompt dell'agente" width="600" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #d6deea">
 
-<div style="width:480px; text-align:left; font-size:.66em; line-height:1.45">
+<div style="width:460px; text-align:left; font-size:.66em; line-height:1.45">
 
-1. Scrivi:
-
-<div style="background:#fff; border-left:8px solid #f29900; border-radius:10px; padding:10px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); margin:6px 0 12px 0"><b>Controlla il portale dei bandi.</b></div>
-
-2. **Non toccare il resto**: motore, modello e la spunta restano come sono.
-3. Clicca **Lancia ora**.
+1. Apri la posta (il **fumetto** nella barra): in **Da fare** c'è «Cerca i bandi», **Da avviare**.
+2. Leggi l'incarico: è il **prompt** dell'agente, con il portale al posto di `<portale>`.
+3. **Apri per avviare**, poi **Avvia**.
 
 <div class="fragment fade-up" style="margin-top:12px; font-size:.85em; color:#5f6368">
-La spunta «posto di lavoro isolato» vuol dire: lavora in una copia, non nella tua cartella.
+Se chiede di salvare il lavoro non salvato: <b>Committa, pubblica e avvia</b>. Resta nel tuo repository locale.
 </div>
 
 </div>
@@ -232,8 +231,8 @@ La spunta «posto di lavoro isolato» vuol dire: lavora in una copia, non nella 
 </div>
 
 Note:
-Una frase in italiano, non un comando. Le opzioni sotto servono a chi vuole cambiare motore: per la demo si lasciano così.
-La finestra si chiude e compare «Agente avviato in background».
+L'incarico non lo scrive nessuno a mano: è il prompt della scheda dell'agente con i valori del giro. Motore e modello si
+lasciano come sono. La finestra si chiude e nel giro il passo dice «sta lavorando».
 
 ---
 
@@ -504,7 +503,7 @@ agente avesse più responsabili, sotto il pulsante comparirebbe «Chi lo fa?»: 
 
 <div style="display:flex; gap:28px; align-items:center; justify-content:center">
 
-<img src="assets/schermate/guida-avvia-scheda.png" alt="La finestra di lancio con l'incarico del giro, le indicazioni, il motore e il modello" width="520" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #dfe3ea">
+<img src="assets/schermate/avvio-passo-entry-point.png" alt="La finestra di avvio della scheda tecnica, con l'entry point «attenzione» e la spunta dell'avvio automatico" width="560" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #dfe3ea">
 
 <div style="width:440px; text-align:left; font-size:.6em; line-height:1.4">
 
@@ -513,11 +512,11 @@ agente avesse più responsabili, sotto il pulsante comparirebbe «Chi lo fa?»: 
 </div>
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #1a73e8; border-radius:10px; padding:10px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); margin-bottom:12px">
-<b>2. «Apri per avviare»</b><br>Si apre la finestra di lancio con l'incarico dentro. Puoi aggiungere le tue indicazioni e scegliere motore e modello.
+<b>2. «Apri per avviare»</b><br>Per la scheda tecnica scrivi l'<b>entry point</b> «attenzione»: per esempio <i>la continuità di servizio e la qualificazione ACN</i>.
 </div>
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #1a73e8; border-radius:10px; padding:10px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); margin-bottom:12px">
-<b>3. «Avvia»</b><br>Se chiede di salvare <code>.development.yml</code> e <code>responsabilita.md</code>: «Avvia senza salvare».
+<b>3. «Avvia»</b><br>Sulla scheda di delivery prova la spunta «D'ora in poi avvia da soli i passi di responsabile-delivery».
 </div>
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #5f6368; border-radius:10px; padding:10px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); margin-bottom:12px">
@@ -529,9 +528,9 @@ agente avesse più responsabili, sotto il pulsante comparirebbe «Chi lo fa?»: 
 </div>
 
 Note:
-Ogni scheda la avvia chi ne risponde: nel demo sei tu tre volte. I due file che la finestra propone di salvare li hai cambiati
-nelle prove 1 e 2 e non servono all'agente: per questo «Avvia senza salvare». In un team c'è anche «Passa a un collega», per dare
-la scheda a chi risponde dello stesso agente.
+Ogni scheda la avvia chi ne risponde: nel demo sei tu tre volte. L'entry point è un parametro del prompt che il workflow
+chiede a chi avvia il passo; questo è facoltativo, uno obbligatorio terrebbe spento «Avvia». La spunta dell'avvio automatico è
+una scelta di chi risponde dell'agente, sul suo computer. In un team c'è anche «Passa a un collega».
 
 ---
 
@@ -554,7 +553,7 @@ la scheda a chi risponde dello stesso agente.
 </div>
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #5f6368; border-radius:10px; padding:10px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); margin-bottom:12px">
-<b>La sintesi aspetta</b><br>«Aspetta i passi prima di lui»: parte da sola quando le tre schede sono approvate.
+<b>La sintesi aspetta</b><br>«Aspetta i passi prima di lui»: diventa da avviare quando le tre schede sono approvate.
 </div>
 
 </div>
@@ -802,16 +801,16 @@ legge e fa partire i passi delle sue persone. Un agente non può passare il lavo
 
 <!-- .slide: data-background-image="assets/citta-sfondo-chiaro.svg" -->
 
-## Dopo la terza: la sintesi parte da sola
+## Dopo la terza: avvia la sintesi
 
 <div style="display:flex; gap:28px; align-items:center; justify-content:center">
 
-<img src="assets/schermate/guida-sintesi.png" alt="Il messaggio con la raccomandazione, la sintesi da approvare e le righe del giro: tre verdi e la sintesi in approvazione" width="720" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #dfe3ea">
+<img src="assets/schermate/posta-sintesi-da-avviare.png" alt="La sintesi da avviare: l'incarico con le tre schede approvate" width="720" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #dfe3ea">
 
 <div style="width:440px; text-align:left; font-size:.6em; line-height:1.4">
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #1a73e8; border-radius:10px; padding:10px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); margin-bottom:12px">
-<b>Nessuno la avvia</b><br>Il workflow dice che parte quando le tre schede sono approvate, sul computer dell'account manager.
+<b>Da avviare</b><br>Arriva al responsabile dell'offerta, con le tre schede nell'incarico: «Apri per avviare», «Avvia».
 </div>
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #188038; border-radius:10px; padding:10px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); margin-bottom:12px">
@@ -827,8 +826,8 @@ legge e fa partire i passi delle sue persone. Un agente non può passare il lavo
 </div>
 
 Note:
-Un paio di minuti dopo la terza approvazione. L'incarico che l'account manager riceve elenca i file delle tre schede approvate:
-la sintesi usa solo quelle. La raccomandazione può essere «andare», «andare a condizioni» o «non andare», e cambia da una prova
+Subito dopo la terza approvazione. L'incarico che l'assistente del responsabile dell'offerta riceve elenca i file delle tre
+schede approvate, ognuna con il suo commit: la sintesi usa solo quelle. La raccomandazione può essere «andare», «andare a condizioni» o «non andare», e cambia da una prova
 all'altra.
 
 ---
@@ -949,7 +948,7 @@ gesto con cui ogni collega riceve le schede approvate dagli altri.
 
 Note:
 Ora la sintesi è un documento del progetto come gli altri: a sinistra le quattro schede, a destra i cinque indicatori
-dell'account manager. Da qui si può esportare, presentare o mandare ai colleghi.
+del responsabile dell'offerta. Da qui si può esportare, presentare o mandare ai colleghi.
 
 ---
 
@@ -1004,10 +1003,10 @@ scritto cosa c'è da decidere
 <div style="flex:1; border-radius:10px; padding:10px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); background:#fff; border-top:8px solid #f29900; padding:16px 22px">
 <div style="font-size:.55em; color:#f29900; font-weight:800; letter-spacing:.08em">TU HAI</div>
 <div style="font-size:.62em; line-height:1.55; margin-top:6px">
-premuto «Avvia il giro» e avviato le schede<br>
+avviato il workflow, premuto «Avvia il giro» e avviato i passi<br>
 letto e verificato a campione<br>
-approvato quattro volte<br>
-<b>e ora decidi se partecipare</b>
+approvato cinque volte<br>
+<b>e ora decidi se partecipare</b>, con un pulsante
 </div>
 </div>
 
@@ -1015,12 +1014,13 @@ approvato quattro volte<br>
 
 <div class="fragment fade-up" style="margin-top:22px; font-size:.72em">
 
-«Non andare» è una **raccomandazione**. Se vuoi partecipare lo stesso, hai già l'elenco delle condizioni da ottenere.
+Nella posta: **Tocca a te: «Decidi se partecipare»**, con **Partecipiamo** e **Non partecipiamo**. «Non andare» è una
+**raccomandazione**: se vuoi partecipare lo stesso, hai già l'elenco delle condizioni da ottenere.
 
 </div>
 
 Note:
-La raccomandazione è una riga di una sintesi, non un impegno. Chi decide è l'account manager, cioè la persona. I «punti da
+La raccomandazione è una riga di una sintesi, non un impegno. Chi decide è il responsabile dell'offerta, cioè la persona: il giro gli chiede la decisione come un passo suo, che si chiude con un pulsante e resta nel registro. I «punti da
 chiarire con il committente» sono la lista con cui presentarsi all'incontro tecnico.
 
 ---
@@ -1034,8 +1034,8 @@ chiarire con il committente» sono la lista con cui presentarsi all'incontro tec
 <div style="flex:1; background:#fff; border-top:8px solid #f29900; border-radius:14px; padding:14px 18px; box-shadow:0 8px 24px rgba(15,27,45,.12)">
 <div style="font-size:.5em; color:#f29900; font-weight:800; letter-spacing:.08em">PARTE 1 · CERCA</div>
 <div style="font-size:.56em; line-height:1.6; margin-top:6px">
-<b>1.</b> trova il robot<br>
-<b>2.</b> scrivi cosa vuoi e lancia<br>
+<b>1.</b> avvia il workflow<br>
+<b>2.</b> avvia la ricerca<br>
 <b>3.</b> Apri il documento della ricerca<br>
 <span style="color:#5f6368">poi controlla tu: due minuti</span>
 </div>
@@ -1045,7 +1045,7 @@ chiarire con il committente» sono la lista con cui presentarsi all'incontro tec
 <div style="font-size:.5em; color:#1a73e8; font-weight:800; letter-spacing:.08em">PARTE 2 · AVVIA E LEGGI</div>
 <div style="font-size:.56em; line-height:1.6; margin-top:6px">
 <b>4.</b> premi «Avvia il giro»<br>
-<b>5.</b> avvia le tre schede<br>
+<b>5.</b> avvia le tre schede (una con l'entry point)<br>
 <b>6.</b> Apri una scheda<br>
 <span style="color:#5f6368">qualche minuto di attesa, col robot giallo nella barra</span>
 </div>
@@ -1055,7 +1055,7 @@ chiarire con il committente» sono la lista con cui presentarsi all'incontro tec
 <div style="font-size:.5em; color:#188038; font-weight:800; letter-spacing:.08em">PARTE 3 · APPROVA E DECIDI</div>
 <div style="font-size:.56em; line-height:1.6; margin-top:6px">
 <b>7.</b> Autorizza le tre schede<br>
-<b>8.</b> Autorizza la sintesi (parte da sola)<br>
+<b>8.</b> avvia e Autorizza la sintesi<br>
 <b>9.</b> Scarica tutto
 </div>
 </div>
@@ -1081,6 +1081,7 @@ e Autorizza sono gli stessi per la ricerca, per le schede e per la sintesi.
 <img src="assets/agente-tecnico.svg" alt="" width="100" style="margin:0">
 <img src="assets/agente-legale.svg" alt="" width="100" style="margin:0">
 <img src="assets/agente-delivery.svg" alt="" width="100" style="margin:0">
+<img src="assets/agente-account.svg" alt="" width="100" style="margin:0; filter:hue-rotate(160deg)">
 </div>
 
 # Il giro è finito

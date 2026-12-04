@@ -42,7 +42,7 @@ Guarda la barra degli strumenti, in alto. Con la città accesa le ultime quattro
 
 4. Nella stessa sezione controlla due campi, che il demo ha già compilati:
    - **Documento delle responsabilità**: `citta-degli-agenti/gara/responsabilita.md`;
-   - **Documento del workflow (percorso relativo)**: `citta-degli-agenti/gara/workflow.md`. È il piano del giro: senza,
+   - **Documento del workflow (percorso relativo)**: `citta-degli-agenti/gara/gara.workflow.md`. È il piano del giro: senza,
      «Avvia il giro» sveglia l'account manager e basta, invece di far partire le tre schede.
 5. Clicca **Chiudi** e riapri il progetto cliccando sulla sua scheda.
 

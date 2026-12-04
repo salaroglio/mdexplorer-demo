@@ -13,6 +13,30 @@ solo le decisioni che ti aspettano, non i messaggi da leggere.
 - **Da fare**: ciò che aspetta una tua decisione (da avviare, da approvare, pulsanti a cui non hai risposto).
 - **Giri**: un giro del workflow è una voce sola, con i suoi passi e i suoi messaggi; **Messaggi**: il resto, da leggere.
 - Un giro concluso si archivia in un gesto, con tutti i suoi messaggi; «Archivia i letti» toglie i messaggi già letti.
+- In alto, **Avvia un workflow** apre un giro con i suoi valori iniziali, e **Impostazioni dei workflow** dice da dove ogni
+  agente riceve i suoi parametri.
+
+## Avviare un workflow
+
+Un giro comincia avviando il workflow: dal pulsante **Avvia un workflow** in alto, o dall'icona accanto al documento del
+workflow nell'albero (`gara.workflow.md`). La finestra dice quali passi partono per primi e chiede i **valori iniziali** del
+workflow, già compilati con quelli che il workflow propone; **Ricorda questi valori nel workflow** li salva come proposta per
+la volta dopo.
+
+![La finestra di avvio del workflow, con il valore iniziale proposto](../presentazione/assets/schermate/avvia-workflow.png)
+
+Avviato il workflow, i primi passi arrivano «Da avviare» a chi risponde dei loro agenti. Lanciare un agente a mano, fuori
+dalla posta, non apre nessun giro.
+
+## Le impostazioni dei workflow
+
+**Impostazioni dei workflow** mostra, per ogni workflow del progetto, le **variabili** (le iniziali, e quelle che porta un
+pulsante o che calcola un agente) e, per ogni passo, **da dove ogni parametro del prompt dell'agente riceve il valore**: la
+variabile con lo stesso nome, un'altra variabile, il documento di un passo precedente, un testo fisso, oppure un **entry
+point**, che il responsabile scrive quando avvia il passo (obbligatorio o facoltativo). Ogni scelta si salva nel
+`*.workflow.json`, che poi salvi in git come ogni altro file.
+
+![Le impostazioni del workflow della gara: i parametri della scheda tecnica e da dove arrivano](../presentazione/assets/schermate/impostazioni-workflow.png)
 
 ## Le tre sezioni
 
@@ -21,7 +45,7 @@ solo le decisioni che ti aspettano, non i messaggi da leggere.
 | Sezione | Che cosa c'è | Perché lì |
 |---|---|---|
 | **Da fare** (ambra) | «da avviare», «da approvare» (anche un lavoro fermo dopo un rifiuto), le richieste dei colleghi, e i messaggi con pulsanti a cui non hai ancora risposto | aspettano una tua decisione: finché non decidi, il lavoro di qualcuno è fermo |
-| **Giri** (azzurro) | una voce per giro del workflow, per esempio «Gara · NC-2027-014 · 3 su 5 passi»; quelli in corso prima, con le righe dei passi sotto | il giro va avanti da solo: lo segui, non lo devi spingere |
+| **Giri** (azzurro) | una voce per giro del workflow, per esempio «Gara: dal bando alla decisione · 3 su 6 passi»; quelli in corso prima, con le righe dei passi sotto | il giro va avanti da solo: lo segui, non lo devi spingere |
 | **Messaggi** | ciò che gli agenti ti hanno scritto fuori da un giro | da leggere |
 
 Un messaggio scritto durante un giro sta **dentro il giro**, non in «Messaggi». Fa eccezione finché aspetta una tua
@@ -33,7 +57,7 @@ decisione (per esempio il suo artefatto è da approvare): allora resta in «Da f
 |---|---|---|
 | il robot | un messaggio di un agente | lo leggi, apri gli artefatti, rispondi con i suoi pulsanti |
 | la lista con la spunta, in arancione, rientrata sotto un messaggio | l'artefatto di quel lavoro, **da approvare** | apri i file, poi **Autorizza**, **Ci metto mano** o **Rifiuta** |
-| il fermaglio con l'orologio, «Da avviare» | un passo di un giro che è **tuo**: l'incarico che il workflow ha scritto per il tuo agente | **Apri per avviare**, **Non lo avvio** (con il motivo), o **Passa a un collega** del team |
+| il fermaglio con l'orologio, «Da avviare» | un passo di un giro che è **tuo**: l'incarico, cioè il prompt del tuo agente riempito dal workflow | **Apri per avviare** (con gli entry point da scrivere e la scelta «d'ora in poi avvia da soli i passi di …»), **Non lo avvio** (con il motivo), o **Passa a un collega** del team |
 | lo schema ad albero, in «Giri» | un **giro** del workflow: titolo, bando, passi conclusi su totale | a destra i passi con chi ne risponde e lo stato, e i messaggi del giro (un clic li apre); a giro concluso, **Archivia il giro** |
 | una riga colorata, rientrata sotto un giro | un **passo** del giro, con chi ne risponde | niente: la riga cambia stato da sola; «senza messaggio» se l'agente ha consegnato senza scriverti |
 | il nodo, in viola | la **richiesta di un collega**: il suo agente chiede il lavoro del tuo | **Autorizza** o **Rifiuta**: il tuo agente parte solo se accetti |
@@ -80,7 +104,7 @@ Il rifiuto è l'eccezione: di solito un artefatto che non convince si corregge n
 
 ## Seguire un giro
 
-![Un giro selezionato: i passi con chi ne risponde e lo stato, e i messaggi del giro](../presentazione/assets/schermate/posta-giro-approvata.png)
+![Un giro selezionato: i valori del workflow, i passi con chi ne risponde e lo stato](../presentazione/assets/schermate/posta-giro-lavorano.png)
 
 Seleziona il giro nella sezione «Giri»: a destra trovi **i passi**, ciascuno con chi ne risponde e lo stato, e **i messaggi del
 giro**, cioè quelli che gli agenti ti hanno scritto lungo il giro. Un clic su un messaggio lo apre; in alto c'è il ritorno al giro.

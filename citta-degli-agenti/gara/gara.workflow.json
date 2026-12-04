@@ -1,8 +1,14 @@
 {
   "mde_workflow": 4,
   "title": "Gara: dal bando alla decisione",
-  "description": "Dal bando trovato sul portale alla decisione dell'account manager se partecipare.",
+  "description": "Dal bando trovato sul portale alla decisione del responsabile dell'offerta se partecipare.",
   "variables": {
+    "portale": {
+      "description": "la pagina del portale del committente con le procedure pubblicate",
+      "from": "launch",
+      "type": "file",
+      "default": "citta-degli-agenti/gara/portale-nordica/bandi.md"
+    },
     "codice": {
       "description": "il codice del bando su cui si fa il giro, scelto con «Avvia il giro»",
       "from": "ricerca.avvia-giro"
@@ -20,37 +26,35 @@
     {
       "id": "ricerca",
       "agent": "account-manager",
-      "skill": "cerca-bandi",
       "title": "Cerca i bandi",
       "trigger": {
         "launch": true
-      },
-      "start": "manual"
+      }
     },
     {
       "id": "tecnica",
       "agent": "responsabile-tecnico",
-      "skill": "scheda-tecnica",
       "title": "Scheda tecnica",
       "trigger": {
         "reply": "avvia-giro",
         "to": "ricerca"
       },
-      "start": "ask-owner",
       "inputs": {
-        "criterio": "2 — competenza"
+        "criterio": "2 — competenza",
+        "attenzione": {
+          "ask": "optional",
+          "label": "Un punto su cui la scheda tecnica deve insistere (facoltativo)"
+        }
       }
     },
     {
       "id": "contratto",
       "agent": "responsabile-legale",
-      "skill": "scheda-contrattuale",
       "title": "Scheda contrattuale",
       "trigger": {
         "reply": "avvia-giro",
         "to": "ricerca"
       },
-      "start": "ask-owner",
       "inputs": {
         "criterio": "4 — rischio contrattuale"
       }
@@ -58,21 +62,18 @@
     {
       "id": "delivery",
       "agent": "responsabile-delivery",
-      "skill": "scheda-delivery",
       "title": "Scheda di delivery",
       "trigger": {
         "reply": "avvia-giro",
         "to": "ricerca"
       },
-      "start": "ask-owner",
       "inputs": {
         "criterio": "3 — tempi di consegna"
       }
     },
     {
       "id": "sintesi",
-      "agent": "account-manager",
-      "skill": "sintesi-gara",
+      "agent": "responsabile-offerta",
       "title": "Sintesi per decidere",
       "trigger": {
         "after": [
@@ -82,7 +83,6 @@
         ],
         "wait": "all"
       },
-      "start": "auto",
       "inputs": {
         "schede": {
           "from": [
@@ -95,7 +95,7 @@
     },
     {
       "id": "decisione",
-      "person": "Account manager",
+      "person": "Responsabile offerta",
       "title": "Decidi se partecipare",
       "trigger": {
         "after": [

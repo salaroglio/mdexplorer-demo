@@ -8,9 +8,11 @@ title: Lavorare nella copia di un agente
 
 Ogni agente lavora in una copia sua del progetto, non nella tua cartella. Se quello che ha scritto non ti convince, entri nella
 sua copia e lo sistemi tu: per l'app è come un cambio di ramo, con l'albero dei file, la ricerca e i documenti della copia.
-Quando torni al tuo lavoro, l'app ti chiede di autorizzare il salvataggio di ciò che hai cambiato.
+Se il problema è nella scheda dell'agente, la correggi lì e lo **rilanci nella copia**. Quando torni al tuo lavoro, l'app
+ti chiede di autorizzare il salvataggio di ciò che hai cambiato.
 
-- Si entra dal selettore del ramo, voce **Worktree**, scegliendo l'agente.
+- Si entra con **Ci metto mano** dalla richiesta di approvazione, o dal selettore del ramo, voce **Worktree**.
+- **Rilancia l'agente qui** fa rifare all'agente lo stesso incarico, con la scheda della copia.
 - Mentre sei dentro, l'agente aspetta: nessuno tocca quella copia.
 - Per uscire, **Torna al mio lavoro**: se hai cambiato qualcosa, autorizzi commit e pubblicazione in un gesto.
 
@@ -21,6 +23,11 @@ l'eccezione; la strada normale è **correggere e approvare**. Puoi anche cambiar
 richiede: nella copia puoi fare tutto quello che faresti nella tua cartella.
 
 ## Entrare
+
+Dalla posta: nella richiesta di approvazione premi **Ci metto mano**. Il progetto passa subito sul ramo dell'agente, e Mark
+ti scrive che cosa puoi fare lì.
+
+Dal selettore del ramo:
 
 1. In alto a destra clicca l'etichetta del ramo (di solito `[main]`).
 2. Scegli **Worktree**, poi l'agente.
@@ -46,6 +53,22 @@ Apri i file dall'albero e modificali come sempre. L'agente intanto è **in coda*
 sia uscito. È il motivo per cui la copia è al sicuro mentre ci lavori.
 
 Se chiudi o ricarichi la finestra mentre sei dentro, alla riapertura l'app ti riporta nella stessa copia.
+
+Mark lavora nella copia con te: se gli chiedi di correggere un documento o la scheda dell'agente, scrive lì, non nel tuo
+progetto.
+
+## Rilanciare l'agente nella copia
+
+Se il documento è sbagliato perché la **scheda** dell'agente gli chiede la cosa sbagliata, correggere il documento non basta:
+al prossimo giro sbaglierebbe di nuovo. Correggi la scheda (il suo `.agent.md`, nella copia), poi premi **Rilancia l'agente
+qui** nella striscia in alto.
+
+![Nella copia dell'agente: la striscia con «Rilancia l'agente qui» e «Torna al mio lavoro»](../presentazione/assets/schermate/copia-rilancia.png)
+
+La finestra dice **che cosa rifà**: il passo, la scheda usata, i valori del giro. L'agente rifà **lo stesso incarico**, con la
+scheda com'è adesso nella copia; se hai cambiato i suoi strumenti o la sua interfaccia, la finestra te lo mostra e ti chiede
+di fidarti per questo rilancio. Alla fine il lavoro è salvato e pubblicato sul ramo dell'agente: la consegna da approvare
+resta una, aggiornata. Guardala nel tab **Differenze**, poi torna al tuo lavoro e autorizza.
 
 ## Uscire
 

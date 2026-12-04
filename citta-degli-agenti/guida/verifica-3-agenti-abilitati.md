@@ -1,22 +1,22 @@
 ---
-title: Verifica 3 - i quattro agenti sono abilitati
+title: Verifica 3 - i cinque agenti sono abilitati
 ---
 
-# Verifica 3: i quattro agenti sono abilitati
+# Verifica 3: i cinque agenti sono abilitati
 
 ## TL;DR
 
 Un agente parte solo se ha un responsabile e se quel responsabile lo ha abilitato. Questa pagina dice come controllare nel
-registro che i quattro agenti della gara siano tuoi e «Fidato» e, se non lo sono, come sistemarli.
+registro che i cinque agenti della gara siano tuoi e «Fidato» e, se non lo sono, come sistemarli.
 Se la scheda di un agente cambia dopo il tuo sì, l'abilitazione decade e va rifatta.
 
 - Il registro si apre dall'icona delle **due persone**.
 - Sotto ogni nome deve esserci **«Risponde a te»**, e in alto a destra il segno verde **Fidato**.
 - `a2a-ping` può restare «Non fidato»: in questo caso non serve.
 
-## Il controllo: quattro «Fidato»
+## Il controllo: cinque «Fidato»
 
-Clicca l'icona delle due persone, «Città degli agenti». Scorri l'elenco: questi quattro devono avere **Fidato**, in verde, in
+Clicca l'icona delle due persone, «Città degli agenti». Scorri l'elenco: questi cinque devono avere **Fidato**, in verde, in
 alto a destra della loro scheda.
 
 | Agente | Di chi è l'assistente |
@@ -25,6 +25,7 @@ alto a destra della loro scheda.
 | `responsabile-tecnico` | del responsabile tecnico |
 | `responsabile-legale` | del responsabile legale e commerciale |
 | `responsabile-delivery` | del responsabile delivery |
+| `responsabile-offerta` | del responsabile dell'offerta |
 
 ![Il registro con gli agenti abilitati](../presentazione/assets/schermate/registro-fidati.png)
 
@@ -58,7 +59,7 @@ uno solo: il programma che scarica il documento di gara. Ciò che scrivono resta
 
 La sua scheda è cambiata dopo il tuo sì: per esempio dopo un aggiornamento del demo. Rileggi la finestra e abilitalo di nuovo.
 
-## Se non vedi i quattro agenti
+## Se non vedi i cinque agenti
 
 - Aspetta qualche secondo che il progetto finisca di indicizzare, poi clicca **Aggiorna**.
 - Se un agente compare sotto «Esclusi», la sua scheda ha un errore: il motivo è scritto lì accanto.
