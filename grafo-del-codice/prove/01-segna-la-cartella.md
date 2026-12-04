@@ -46,11 +46,12 @@ In un paio di secondi la finestra mostra **«Analisi del codice completata»**:
 Ora «Descrivi con Mark» è acceso. In fondo ci sono **«Apri il grafo»** ([prova 2](02-guarda-il-grafo.md)) e **«Apri il
 report»**.
 
-Il preventivo del passo 2, che fai nella [prova 4](04-analizza-il-codice.md), si vede riaprendo la finestra: **«Chiudi»**,
-poi tasto destro su `esempio` → **«Ambiente di sviluppo…»**. Sotto «Descrivi con Mark» c'è una tabella che dice «non
-ancora calcolato»: i numeri si calcolano a comando, perché il calcolo rilegge tutti i file del grafo della cartella. Premi
-**«Ricalcola»**: in pochi secondi la tabella dice **56 simboli da descrivere in 15 file** e **34 richieste all'LLM** su 5
-livelli, e la riga «Descrizioni e triple calcolate il …» dice quando.
+Sotto «Descrivi con Mark» c'è il preventivo del passo 2, che fai nella [prova 4](04-analizza-il-codice.md): una tabella che
+dice «non ancora calcolato». I numeri si calcolano a comando, perché il calcolo rilegge tutti i file del grafo della
+cartella. Premi **«Ricalcola»**: in pochi secondi la tabella dice **56 simboli da descrivere in 15 file** e **34
+richieste all'LLM** su 5 livelli, e la riga «Descrizioni e triple calcolate il …» dice quando. Se la tabella non c'è,
+chiudi la finestra e riaprila (tasto destro su `esempio` → **«Ambiente di sviluppo…»**): con le versioni di MdExplorer
+precedenti alla 2026.12.04.2 compare solo così.
 
 ![La tabella dopo «Ricalcola»: 56 simboli da descrivere in 15 file, 34 richieste all'LLM su 5 livelli](assets/schermate/tabella-descrizione.png)
 
