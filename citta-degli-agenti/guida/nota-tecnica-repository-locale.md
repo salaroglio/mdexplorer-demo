@@ -55,7 +55,7 @@ GH --> WORK : 1. primo scaricamento
 WORK --> LOC : 2. copia completa,\nsul tuo disco
 LOC --> AG : 3. ogni agente parte da qui
 AG --> LOC : 4. consegna la scheda\nsu un ramo suo
-WORK ..> LOC : 5. Autorizza:\nla scheda entra nel ramo principale
+WORK ..> LOC : 5. Autorizza:\nla scheda entra nel ramo del giro
 LOC --> WORK : 6. Scarica tutto
 
 legend right
@@ -88,7 +88,7 @@ su cui si scrive; `upstream` è l'originale, da cui si prendono gli aggiornament
 |---|---|
 | Leggere e modificare i documenti | la cartella del progetto |
 | Un agente consegna una scheda | un ramo nuovo su `origin` (locale) |
-| **Autorizza** | il ramo principale di `origin` (locale) |
+| **Autorizza** | il ramo del giro su `origin` (locale); a fine giro, «Porta la struttura» o «Fondi» portano in `main` |
 | Il registro dei giri del workflow (chi ha avviato, consegnato, approvato) | il ramo `mde/giri` di `origin` (locale), con una copia nascosta nella cartella `.git` |
 | **Scarica tutto** | da `origin` (locale) alla cartella del progetto |
 | Commit e pubblicazione dalla barra git | `origin` (locale) |

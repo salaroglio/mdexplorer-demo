@@ -6,7 +6,7 @@ title: Approva, e il giro va avanti
 
 ## TL;DR
 
-Approvare una scheda la porta nel ramo principale e la scrive nel registro del giro. Non devi passarla a nessuno: chi viene
+Approvare una scheda la porta nel ramo del giro e la scrive nel registro del giro. Non devi passarla a nessuno: chi viene
 dopo lo dice il workflow. Dopo la terza approvazione la sintesi diventa **da avviare** nella posta del responsabile
 dell'offerta, con i file delle tre schede già nell'incarico.
 
@@ -17,7 +17,7 @@ dell'offerta, con i file delle tre schede già nell'incarico.
 ## Approva le tre schede
 
 1. Nella posta, in **Da fare**, sotto il messaggio di `responsabile-tecnico`, clicca la riga rientrata **Da approvare: l'artefatto**.
-2. Clicca **Autorizza**: la scheda entra nel ramo principale del repository.
+2. Clicca **Autorizza**: la scheda entra nel ramo del giro, e la copia del giro va avanti da sola.
 3. Ripeti con `responsabile-legale` e con `responsabile-delivery`.
 
 Dopo ogni approvazione, nel giro la riga della scheda diventa **verde**, approvato, e il messaggio del responsabile passa da
@@ -38,7 +38,7 @@ responsabile-offerta», dal prossimo giro la sintesi partirà da sola appena le 
 
 | Tuo gesto | Cosa fa MdExplorer |
 |---|---|
-| **Autorizza** la prima e la seconda scheda | le porta nel ramo principale e scrive «approvato» nel registro del giro; la sintesi aspetta ancora |
+| **Autorizza** la prima e la seconda scheda | le porta nel ramo del giro e scrive «approvato» nel registro del giro; la sintesi aspetta ancora |
 | **Autorizza** la terza | come sopra; ora il workflow dice che la sintesi può partire: MdExplorer la mette «da avviare» nella posta di chi risponde di `responsabile-offerta`, con i percorsi delle tre schede approvate |
 | **Avvia** la sintesi | l'agente parte sul computer del suo responsabile, con il suo prompt riempito |
 

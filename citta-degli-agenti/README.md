@@ -46,7 +46,8 @@ prima di cominciare.
 | 3 | [Avvia il workflow](prove/03-avvia-il-workflow.md) | avvii il workflow con il suo valore iniziale, avvii la ricerca e controlli ciò che propone | 6 min |
 | 4 | [Avvia il giro e leggi le schede](prove/04-avvia-il-giro.md) | premi «Avvia il giro», avvii le tre schede (una con un entry point, una con l'avvio automatico), segui il giro e le leggi | 12 min |
 | 5 | [Approva, e il giro va avanti](prove/05-approva-e-passa-il-lavoro.md) | approvi tre schede: dopo la terza la sintesi è da avviare, con le schede nell'incarico | 8 min |
-| 6 | [La sintesi e la tua decisione](prove/06-la-sintesi-e-la-tua-decisione.md) | leggi la sintesi, cerchi dove le schede si parlano, decidi con un pulsante | 8 min |
+| 6 | [La sintesi e la tua decisione](prove/06-la-sintesi-e-la-tua-decisione.md) | correggi una scheda a metà giro, leggi la sintesi, decidi dalla copia del giro | 10 min |
+| 7 | [Fine del giro](prove/07-fine-del-giro.md) | porti in `main` le schede corrette e tieni il ramo del giro come ramo del cliente | 4 min |
 
 ## Prima di cominciare
 

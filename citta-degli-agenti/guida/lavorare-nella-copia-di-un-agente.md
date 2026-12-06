@@ -94,6 +94,21 @@ Se il commit o la pubblicazione non riescono (per esempio manca la rete), resti 
 La tua correzione è sul ramo dell'agente, e la richiesta di approvazione nella posta la comprende: quando premi **Autorizza**
 entrano nel progetto sia il lavoro dell'agente sia la tua correzione. La richiesta resta una sola.
 
+## La copia del giro
+
+Un giro avviato con **Crea un ramo per il workflow** ha anche lui una copia: `.worktrees/giro-…`, sul ramo del giro. Funziona
+come quella di un agente, ma è tua:
+
+- ci entri all'avvio (casella **Entra nel giro**, già spuntata) o dalla posta, con **Entra nel giro** sulla riga del ramo del
+  giro o nel messaggio «Tocca a te»;
+- una striscia sotto la barra degli strumenti dice in quale giro sei, con **Torna al progetto**;
+- i passi che toccano a te si chiudono da lì: premi l'esito, MdExplorer ti mostra che cosa entra nel giro, autorizzi il commit e
+  la pubblicazione nel ramo del giro;
+- una scheda dell'agente corretta lì, e salvata nel ramo del giro, vale subito per gli agenti dei passi che partono dopo;
+- quando il giro finisce (prova 7), la copia si chiude da sola.
+
+Fuori dalla copia del giro, quello che scrivi il giro non lo vede. Puoi avere più giri aperti insieme: ognuno ha la sua copia.
+
 ## Da sapere
 
 - I posti di lavoro sono due. Mentre sei dentro una copia, agli agenti ne resta uno: lavorano uno alla volta.

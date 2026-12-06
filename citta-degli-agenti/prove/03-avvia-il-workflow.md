@@ -10,7 +10,8 @@ Un giro della gara non comincia lanciando un agente: comincia **avviando il work
 pagina del portale del committente) e MdExplorer apre il giro. Il primo passo, la ricerca dell'account manager, arriva nella
 tua posta **da avviare**: lo avvii tu, l'agente legge le procedure e propone il giro sul bando compatibile.
 
-- Il workflow si avvia dall'icona accanto al suo documento nell'albero, o da **Avvia un workflow** nella posta degli agenti.
+- Il workflow si avvia dall'icona accanto al suo documento nell'albero, o da **Avvia un workflow** nella posta degli agenti;
+  il giro lavora in un **ramo suo** e tu nella sua **copia**, così `main` resta com'è.
 - L'incarico dell'agente è **il suo prompt con i parametri riempiti** dal workflow: lo leggi prima di avviarlo.
 - L'agente consegna **due cose**: la ricerca, da approvare, e un messaggio con un pulsante, «Avvia il giro su …».
 
@@ -26,12 +27,29 @@ tua posta **da avviare**: lo avvii tu, l'agente legge le procedure e propone il 
    compilato con il valore che il workflow propone (`citta-degli-agenti/gara/portale-nordica/bandi.md`); con **Scegli il
    documento** ne indicheresti un altro.
 
-   ![La finestra di avvio del workflow, con il valore iniziale già proposto](../presentazione/assets/schermate/avvia-workflow.png)
+   Sotto, la sezione **Ramo**, con tre caselle già spuntate:
+
+   - **Crea un ramo per il workflow**: il giro lavora in un ramo suo, `workflow/…`, che nasce dal **ramo di partenza**
+     (`main`, quello su cui sei; con **Cambia** ne sceglieresti un altro). Il tuo `main` non cambia finché, alla fine, non
+     lo decidi tu (prova 7).
+   - **Entra nel giro**: dopo l'avvio la finestra di MdExplorer lavora nella **copia del giro**, una cartella a parte
+     (`.worktrees/giro-…`) sul ramo del giro.
+   - **Sposta le modifiche non salvate (3) nel ramo del workflow**: sono i file che hai cambiato nelle prove 1 e 2
+     (`responsabilita.md` e due file che MdExplorer scrive da sé). Entrano nel ramo del giro con un commit a tuo nome, così
+     gli agenti le vedono, ed escono dalla tua cartella.
+
+   ![La finestra di avvio del workflow: il valore iniziale già proposto, e il ramo del giro](../presentazione/assets/schermate/avvia-workflow.png)
 
 3. Clicca **Avvia**.
 
-Il giro è aperto. Puoi avviarlo anche dalla posta degli agenti (il fumetto nella barra degli strumenti), con il pulsante
-**Avvia un workflow** in alto: apre la stessa finestra.
+Il giro è aperto. Un avviso dice in quale ramo lavora e che ora sei nella sua copia; sotto la barra degli strumenti resta una
+striscia: **Stai lavorando nella copia del giro «Gara: dal bando alla decisione»**, con il pulsante **Torna al progetto**.
+Quello che scrivi qui entra nel giro; quello che scrivi fuori, il giro non lo vede.
+
+![La striscia della copia del giro, sotto la barra degli strumenti](../presentazione/assets/schermate/striscia-del-giro.png)
+
+Puoi avviarlo anche dalla posta degli agenti (il fumetto nella barra degli strumenti), con il pulsante **Avvia un workflow**
+in alto: apre la stessa finestra.
 
 ## Avvia il primo passo
 
@@ -52,13 +70,10 @@ hai dato all'avvio, più che cosa deve consegnare.
 
 2. Clicca **Avvia**.
 
-**Se compare una finestra «Prima di avviare account-manager: c'è lavoro non salvato»**, è giusto così. Accendendo la città
-e assegnandoti gli agenti hai modificato due file (`.development.yml` e `citta-degli-agenti/gara/responsabilita.md`), e
-l'agente lavora in una copia che parte da ciò che è **pubblicato**: quei due file non li vedrebbe. Scrivi un messaggio,
-per esempio «città accesa», e clicca **Committa, pubblica e avvia**. Va tutto nel tuo repository locale, non su quello
-pubblico del demo.
-
-![La finestra che compare prima di avviare un agente, con i file non salvati](../presentazione/assets/schermate/prima-di-avviare.png)
+L'agente parte dal ramo del giro, dove ci sono già le modifiche delle prove 1 e 2: le ha portate lì la casella «Sposta le
+modifiche non salvate». Se all'avvio l'avevi tolta, compare la finestra **Prima di avviare account-manager: c'è lavoro non
+salvato**: scrivi un messaggio, per esempio «città accesa», e clicca **Fai il commit, pubblica e avvia**. Va tutto nel tuo
+repository locale, non su quello pubblico del demo.
 
 Nel giro la riga «Cerca i bandi» diventa **sta lavorando**.
 
