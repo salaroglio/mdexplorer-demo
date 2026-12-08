@@ -7,7 +7,8 @@
 - Prove 2-6, guide della posta e della copia di un agente, le due presentazioni: riscritte sul giro nuovo, con le schermate di un giro vero con Claude Code (avvio del workflow, passi da avviare, entry point e avvio automatico, «Impostazioni dei workflow», «Rilancia l'agente qui», la decisione con i pulsanti). La prova 3 si chiama ora «Avvia il workflow».
 - Grafo del codice: **prova 10, C e C++**, con un programma nuovo in `grafo-del-codice/esempio-cpp/` (il motore delle priorità dei ticket) letto da Clang, il compilatore scaricato dalla finestra «Ambiente di sviluppo», con le opzioni del progetto di Visual C++.
 - Grafo del codice: prove, guide e slide con le etichette e le parole di oggi («Analizza il codice», «Analisi del codice completata», «1 · Analisi del codice», «2 · Descrizione», «Richieste all'LLM», «Rigenera la descrizione con Mark», «Scopo dei file», «Motore del progetto»; relazione, file del grafo, database del grafo, ambito, simbolo esterno); i numeri della descrizione si calcolano con «Ricalcola»; la nota tecnica spiega lo stato del database del grafo, le due ricariche e «Compatta adesso».
-- Serve MdExplorer 2026.12.03.6 o più nuovo.
+- Ogni giro lavora nel suo ramo e nella sua copia («Entra nel giro»); alla fine lo fondi, lo tieni come ramo di progetto o porti in `main` solo la struttura del workflow (prova 7).
+- Serve MdExplorer 2026.12.06.14 o più nuovo: i progetti creati con la 1.9.x hanno in `.development.yml` il percorso vecchio del workflow e vanno ricreati.
 
 ## 1.9.1 — 2026-11-14
 - Prova 8, «Test scritti in italiano»: il test del sito segue il sito nuovo di MdExplorer (www.mdexplorer.net, riscritto a novembre 2026). Controlla il titolo e un testo della pagina iniziale italiana, e il passaggio dalla pagina iniziale al grafo del codice.

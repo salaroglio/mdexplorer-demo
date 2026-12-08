@@ -757,7 +757,7 @@ succederebbe con i tuoi documenti.
 
 # Provalo con le tue mani
 
-Sei prove, circa un'ora: **abiliti, avvii il workflow, verifichi, approvi, decidi.**
+Sette prove, circa un'ora: **abiliti, avvii il workflow, verifichi, approvi, decidi, chiudi il giro.**
 
 <div style="display:flex; justify-content:center; align-items:flex-end; gap:24px; margin-top:6px">
 <img src="assets/agente-account.svg" alt="" width="90" style="margin:0">
@@ -768,5 +768,5 @@ Sei prove, circa un'ora: **abiliti, avvii il workflow, verifichi, approvi, decid
 </div>
 
 Note:
-Chiusura: rimandare alle sei prove nella stessa sezione. Ricordare che ogni prova consuma un po' dell'abbonamento al motore AI,
+Chiusura: rimandare alle sette prove nella stessa sezione. Ricordare che ogni prova consuma un po' dell'abbonamento al motore AI,
 che servono circa dieci chiamate in tutto e che il percorso più semplice parte da «Crea progetto demo».

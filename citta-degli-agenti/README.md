@@ -10,7 +10,7 @@ In MdExplorer gli agenti AI possono abitare un progetto, ognuno con un nome, un 
 sezione ti fa provare **come si lavora con loro**: ogni persona ha il suo agente, l'agente prepara, la persona verifica e
 approva; chi lavora dopo chi lo dice il workflow del progetto: lo avvii tu, e i passi li porta MdExplorer. Il caso è una gara d'appalto di un'azienda inventata, Pentagroup.
 
-- Sei prove, in ordine, circa un'ora in tutto (la maggior parte è attesa).
+- Sette prove, in ordine, circa un'ora in tutto (la maggior parte è attesa).
 - Gli agenti **scrivono schede**, ma nessuna scheda entra nel progetto senza la tua approvazione.
 - Serve un motore AI già configurato (GitHub Copilot, Claude Code, opencode o Codex) e la rete.
 

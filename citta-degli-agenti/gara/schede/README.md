@@ -10,7 +10,7 @@ Qui gli agenti scrivono le schede di valutazione del bando: una per responsabile
 la cartella contiene solo questa pagina. Una scheda compare qui dopo che la persona l'ha approvata e scaricata.
 
 - `tecnica.md`, `contrattuale.md` e `delivery.md` le scrivono gli agenti dei tre responsabili.
-- `sintesi.md` la scrive l'agente dell'account manager, quando le tre schede sono approvate.
+- `sintesi.md` la scrive l'agente del responsabile dell'offerta, quando le tre schede sono approvate.
 - La cartella esiste già apposta: un agente scrive un file in una cartella che c'è, non ne crea di nuove.
 
 ## Chi scrive che cosa
