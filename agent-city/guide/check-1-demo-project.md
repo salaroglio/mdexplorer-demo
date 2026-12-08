@@ -51,7 +51,7 @@ but the delivery will fail and a message in the mailbox will tell you so. Create
 ## Check 3: there is an AI engine
 
 1. Go to the recent projects page and click the gear on the project card.
-2. In the **AI & RAG** tab look at the agent environment: it must be Copilot, Claude Code or opencode.
+2. In the **AI & RAG** tab look at «Agent environment»: it must be Copilot, Claude Code or opencode.
 
 The round was tested with **Copilot**. With «None» the agents do not start and the app says the engine is missing.
 

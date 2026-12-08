@@ -3,13 +3,13 @@ id: demo
 kind: project
 title: "The MdExplorer demo"
 description: "A project to explore: case study, code graph, wiki and the agent city preparing a tender."
-version: 1.9.1
+version: 2.0.0
 requires:
-  mde: 2026.11.11.5
+  mde: 2026.12.06.14
 languages:
   it: { structure: main }
   en: { structure: en }
 slides:
   en: .mde-template/demo/presentation.md
 workflows:
-  - agent-city/tender/workflow.md
+  - agent-city/tender/tender.workflow.md

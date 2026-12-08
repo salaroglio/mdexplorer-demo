@@ -17,30 +17,31 @@ MdExplorer this gesture is called «Trust».
 ## Open the registry
 
 Click the two-people icon, «City of agents». The list of the agents found in the project opens. For
-this case four rows matter, all «Not trusted»:
+this case five rows matter, all «Not trusted»:
 
 | Agent | What it does, in one sentence |
 |---|---|
-| `account-manager` | finds the calls for tenders, starts the round, writes the synthesis |
+| `account-manager` | finds the new calls for tenders and proposes the round on the compatible ones |
 | `technical-lead` | writes the technical feasibility sheet |
 | `legal-lead` | writes the contract sheet |
 | `delivery-lead` | writes the team and plan sheet |
+| `offer-lead` | puts the three sheets together and writes the synthesis for the decision |
 
 Under each name you read, in orange, **«Nobody answers for it: it does not start»**.
 
 ## First of all: whose they are
 
 Each agent works for one person: it runs only on that person's computer, and it is that person who judges what the agent writes. In a real company the
-four agents would belong to four different people, and each one would enable their own from their own computer. Here you play
+five agents would belong to five different people, and each one would enable their own from their own computer. Here you play
 all the parts.
 
-![The registry: four agents with no owner and the «They are all mine» button](../presentation/assets/schermate/registro-responsabili.png)
+![The registry: the agents with no owner and the «They are all mine» button](../presentation/assets/schermate/registro-responsabili.png)
 
 1. At the top of the registry you read who you are for this project: it is your **git email**.
-2. Below, an orange line says that four agents have no owner. Click **They are all mine**.
+2. Below, an orange line says that five agents have no owner. Click **They are all mine**.
 3. Now under each name you read, in green, **«Answers to you: it works on this computer»**, and the «Trust» button appears.
 
-What happened: MdExplorer wrote four lines, with your name, in the document
+What happened: MdExplorer wrote five lines, with your name, in the document
 [Who answers for which agent](../tender/responsibilities.md). It is a project file, and you see it open behind the window. Until an
 agent appears there it does not start and cannot be enabled; if it belonged to a colleague, it would work on the colleague's computer and not on yours.
 
@@ -49,7 +50,8 @@ agent appears there it does not start and cannot be enabled; if it belonged to a
 
 ## What each row shows
 
-Each row shows the role, a summary of two or three lines and the declared tools. The tools that change
+Each row shows the role, a summary of two or three lines, the agent's **job** and the declared tools. Each agent
+does one job only: that is why the synthesis, which used to be a second job of the account manager, has an agent of its own. The tools that change
 things (`edit`, `shell`) are **in red**. The other agents you see in the list are not part of this trial.
 
 ## Read an agent's window
@@ -70,7 +72,6 @@ the declared tools, the only ones the app enforces:
 | Creates and edits files in the project | **yes**, in red: *its deliveries go through your approval* |
 | Runs commands on the computer | **no** |
 | Can write to other agents and to you | yes |
-| When you approve its work you can hand it over to | `account-manager` |
 
 Below, a note says that the app limits commands and file writing, but that other engine tools (for example
 the network) depend on the engine you chose.
@@ -87,7 +88,7 @@ result. The window would write it in red.
 
 ## Enable them
 
-Click **I trust it** and repeat for the other three agents. When you are done each row says «Trusted» and the button
+Click **I trust it** and repeat for the other four agents. When you are done each row says «Trusted» and the button
 becomes «Revoke trust».
 
 ## Change one word and see what happens
@@ -104,7 +105,7 @@ it is the same effect: it depends on who noticed first.
 
 ## And if nothing happens
 
-- **You do not see the four agents.** Wait a few seconds for the project to finish indexing and press **Refresh**.
+- **You do not see the five agents.** Wait a few seconds for the project to finish indexing and press **Refresh**.
 - **«Trust» does not respond.** Close and reopen the registry.
 
-[Trial 3: the account manager finds the call for tenders](03-the-account-manager-finds-the-tender.md) · [Trial 1](01-turn-on-the-city.md) · [Section index](../README.md)
+[Trial 3: start the workflow](03-start-the-workflow.md) · [Trial 1](01-turn-on-the-city.md) · [Section index](../README.md)

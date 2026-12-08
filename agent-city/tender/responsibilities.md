@@ -8,11 +8,11 @@ title: Who answers for which agent
 ## TL;DR
 
 Every agent of the tender works for a person: it runs only on that person's computer, and that person assesses what the agent
-writes. This table says who. At the start it has the four **roles** but no person: until an agent has an owner, it does
+writes. This table says who. At the start it has the five **roles** but no person: until an agent has an owner, it does
 not start.
 
-- The roles are the ones the workflow names: whoever decides whether to bid is the «Account manager», whoever that is.
-- In this demo you take all the roles, with one click: MdExplorer writes your name and email in the four lines.
+- The roles are the ones the workflow names: whoever decides whether to bid is the «Offer lead», whoever that is.
+- In this demo you take all the roles, with one click: MdExplorer writes your name and email in the five lines.
 - The person is recognised by their git email; several people with the same role are a team.
 
 ## The table
@@ -23,14 +23,15 @@ not start.
 | Technical lead | | | technical-lead |
 | Legal lead | | | legal-lead |
 | Delivery lead | | | delivery-lead |
+| Offer lead | | | offer-lead |
 
 ## How it gets filled in
 
 1. Open **City of agents** (the two people in the toolbar).
 2. At the top you read who you are for this project: it is your git email.
-3. Click **They are all mine**: MdExplorer writes your name and email in the four lines.
+3. Click **They are all mine**: MdExplorer writes your name and email in the five lines.
 
-From that moment the four agents answer to you and you can enable them.
+From that moment the five agents answer to you and you can enable them.
 
 ## Why it exists
 
@@ -43,7 +44,7 @@ MdExplorer applies three rules:
 | A colleague's | it works on the colleague's computer, never on yours |
 | Nobody's | it does not start, and it tells you |
 
-## With four real people
+## With five real people
 
 Each person declares their own agent from their own computer, and the table becomes this (the names are made up):
 
@@ -53,6 +54,7 @@ Each person declares their own agent from their own computer, and the table beco
 | Technical lead  | Marco Bianchi | marco.bianchi@pentagroup.it | technical-lead  |
 | Legal lead      | Sara Verdi    | sara.verdi@pentagroup.it    | legal-lead      |
 | Delivery lead   | Luca Neri     | luca.neri@pentagroup.it     | delivery-lead   |
+| Offer lead      | Elena Russo   | elena.russo@pentagroup.it   | offer-lead      |
 ```
 
 ## More people for the same agent

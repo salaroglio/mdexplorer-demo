@@ -1,78 +1,79 @@
 {
-  "mde_workflow": 3,
+  "mde_workflow": 4,
   "title": "Tender: from the call for tenders to the decision",
-  "description": "From the call for tenders found on the portal to the account manager's decision whether to bid.",
+  "description": "From the call for tenders found on the portal to the offer lead's decision whether to bid.",
   "variables": {
-    "code": "the code of the call for tenders the round is on, chosen with «Start the round»",
-    "specification": "the tender document the account manager downloaded from the portal for that call for tenders",
-    "search": "the account manager's search, with the question it leaves to each lead"
+    "portal": {
+      "description": "the page of the client's portal with the published procedures",
+      "from": "launch",
+      "type": "file",
+      "default": "agent-city/tender/nordica-portal/tenders.md"
+    },
+    "code": {
+      "description": "the code of the call for tenders the round is about, chosen with «Start the round»",
+      "from": "search.start-round"
+    },
+    "specification": {
+      "description": "the tender document the account manager downloaded from the portal for that call for tenders",
+      "from": "search.start-round"
+    },
+    "search": {
+      "description": "the account manager's search, with the question it leaves to each lead",
+      "from": "search.start-round"
+    }
   },
   "steps": [
     {
       "id": "search",
       "agent": "account-manager",
-      "skill": "find-tenders",
       "title": "Find the calls for tenders",
       "trigger": {
         "launch": true
-      },
-      "start": "manual"
+      }
     },
     {
       "id": "technical",
       "agent": "technical-lead",
-      "skill": "technical-sheet",
       "title": "Technical sheet",
       "trigger": {
         "reply": "start-round",
         "to": "search"
       },
-      "start": "ask-owner",
       "inputs": {
-        "code": "{code}",
-        "specification": "{specification}",
-        "search": "{search}",
-        "criterion": "2 — competence"
+        "criterion": "2 — competence",
+        "focus": {
+          "ask": "optional",
+          "label": "A point the technical sheet must insist on (optional)"
+        }
       }
     },
     {
       "id": "contract",
       "agent": "legal-lead",
-      "skill": "contract-sheet",
       "title": "Contract sheet",
       "trigger": {
         "reply": "start-round",
         "to": "search"
       },
-      "start": "ask-owner",
       "inputs": {
-        "code": "{code}",
-        "specification": "{specification}",
-        "search": "{search}",
         "criterion": "4 — contract risk"
       }
     },
     {
       "id": "delivery",
       "agent": "delivery-lead",
-      "skill": "delivery-sheet",
       "title": "Delivery sheet",
       "trigger": {
         "reply": "start-round",
         "to": "search"
       },
-      "start": "ask-owner",
       "inputs": {
-        "code": "{code}",
-        "specification": "{specification}",
-        "search": "{search}",
         "criterion": "3 — delivery timing"
       }
     },
     {
       "id": "synthesis",
-      "agent": "account-manager",
-      "skill": "tender-synthesis",
+      "agent": "offer-lead",
       "title": "Synthesis for the decision",
       "trigger": {
         "after": [
@@ -82,10 +83,7 @@
         ],
         "wait": "all"
       },
-      "start": "auto",
       "inputs": {
-        "code": "{code}",
-        "search": "{search}",
         "sheets": {
           "from": [
             "technical.sheet",
@@ -97,7 +95,7 @@
     },
     {
       "id": "decision",
-      "person": "Account manager",
+      "person": "Offer lead",
       "title": "Decide whether to bid",
       "trigger": {
         "after": [
@@ -116,7 +114,7 @@
           "label": "We bid"
         },
         {
-          "id": "pass",
+          "id": "do-not-bid",
           "label": "We do not bid"
         }
       ]

@@ -20,7 +20,8 @@ present. Agents read, write and verify. There is one format, markdown, and one h
 | ten minutes | [The presentation](presentation/mdexplorer.md) | the idea, in twenty slides |
 | half an hour | [The tour: try it yourself](tour/01-living-documents.md) | ten things to try |
 | an hour | [The case study](case-study/README.md) | a project for the AI to work on |
-| half an hour more | [The agent city](agent-city/README.md) | AI agents that live in the project and write to each other |
+| half an hour more | [The agent city](agent-city/README.md) | AI agents that live in the project, and the workflow that makes them work together |
+| half an hour, for developers | [The code graph](code-graph/README.md) | code read by MdExplorer and queried by Mark |
 
 ## The tour: try it yourself
 
@@ -40,9 +41,18 @@ present. Agents read, write and verify. There is one format, markdown, and one h
 ## The agent city
 
 AI agents can also **live** in the project: each one is a person's assistant, prepares the work and hands it to you to
-check, and you decide whether to pass it on to the next step. [Six trials](agent-city/README.md) to see it with your own
-hands, on a public tender: four people, four agents, one final synthesis; and a
+check; the steps are carried by a workflow you start. [Seven trials](agent-city/README.md) to see it with your own
+hands, on a public tender: five people, five agents, a synthesis and your decision; and a
 [presentation](agent-city/presentation/agent-city.md).
+
+## The code graph
+
+MdExplorer also reads **code**: you mark a folder as a development environment and the program becomes a graph of classes,
+methods and relations, with the line and with how sure each relation is. You look at it, read it in a report and query it with
+Mark, who answers with facts and cites the lines; Mark also writes what each file and each method is for, and fixes it
+when you ask. [Ten trials](code-graph/README.md) on small programs written on purpose, in C#, in
+Visual Basic and in C/C++, on the PL/SQL database and on the Web Forms pages: from the page button to the real tables,
+Mark checking the graph against the source, and the C++ read by a real compiler.
 
 ## The case study
 
@@ -89,6 +99,9 @@ left side
 ** case-study
 ***_ requirements, architecture, plan
 ***_ minutes and committee slides
+** code-graph
+***_ ten trials on the code
+***_ the help desk program
 ** llm-wiki
 ***_ a wiki maintained by the AI
 @endmindmap

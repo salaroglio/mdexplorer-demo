@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## 2.0.0 — 2026-12-08
+- The agent city with **the workflow at the centre**. The tender round starts by starting the workflow (the icon next to `agent-city/tender/tender.workflow.md`, or «Start a workflow» in the mailbox), with the starting value `portal`; each step reaches whoever answers for its agent, ready to start.
+- One agent, one job, one prompt: each card in `.github/agents/` has its own «Prompt template» with its parameters, and no more `skills[]`. The account manager only searches for calls for tenders; the synthesis belongs to a new agent, `offer-lead`, with the role «Offer lead» in `responsibilities.md`, who also decides whether to bid.
+- The workflow (`tender.workflow.json`, `mde_workflow: 4`) without `skill` and `start`; the technical sheet has an optional entry point, `focus`. The workflow document is now called `tender.workflow.md`.
+- Each round works in its own branch and its own copy («Enter the round»); at the end you merge it, keep it as a project branch, or bring only the workflow structure into `main`. Trials 2-6, the guides and the two presentations are rewritten on the new round; trial 3 is now «Start the workflow», trial 7 «End of the round» is new.
+- New section **code graph** (`code-graph/`), ten trials as in Italian: C#, Visual Basic and SQL, the PL/SQL database, the Web Forms pages, Mark checking the graph, C and C++ read by Clang. The example programs keep their Italian names and comments.
+- Requires MdExplorer 2026.12.06.14 or newer: projects created with 1.9.x keep the old workflow path in `.development.yml` and must be created again.
+
 ## 1.9.1 — 2026-11-14
 - Trial 8, "Tests written in plain language": the test of the site follows the new MdExplorer site (www.mdexplorer.net, rewritten in November 2026). It checks the title and a text of the English home page, and the way from the home page to the code graph.
 

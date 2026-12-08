@@ -55,7 +55,7 @@ GH --> WORK : 1. first download
 WORK --> LOC : 2. full copy,\non your disk
 LOC --> AG : 3. every agent starts from here
 AG --> LOC : 4. delivers the sheet\non a branch of its own
-WORK ..> LOC : 5. Approve:\nthe sheet enters the main branch
+WORK ..> LOC : 5. Approve:\nthe sheet enters the round branch
 LOC --> WORK : 6. Pull everything
 
 legend right
@@ -88,7 +88,7 @@ which you write to; `upstream` is the original, from which you take the updates.
 |---|---|
 | Reading and editing the documents | the project folder |
 | An agent delivers a sheet | a new branch on `origin` (local) |
-| **Approve** | the main branch of `origin` (local) |
+| **Approve** | the round branch on `origin` (local); at the end of the round, «Bring the structure» or «Merge» bring it into `main` |
 | The register of the workflow rounds (who started, delivered, approved) | the `mde/giri` branch of `origin` (local), with a hidden copy in the `.git` folder |
 | **Pull everything** | from `origin` (local) to the project folder |
 | Commit and publish from the git bar | `origin` (local) |

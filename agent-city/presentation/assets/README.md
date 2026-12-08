@@ -11,7 +11,7 @@ change an illustration or a screenshot you just replace the file, without touchi
 to keep.
 
 - Four animated SVG characters (one per agent) and two backgrounds.
-- Nine real screenshots of the app, captured during a trial of the case, in `schermate/`.
+- Real screenshots of the app, captured during the trials of the case, in `schermate/` (the last round: 04/12/2026).
 - The animations live **inside** each SVG; the screenshots are still images.
 
 ## The characters
@@ -53,6 +53,7 @@ will be different, but the path is the same.
 | `schermate/posta-risposta-chiusa.png` | the same button closed, before the approval | trial 3 |
 | `schermate/posta-stati.png` | the state lines under the message (mailbox from before the sections) | (no longer used) |
 | `schermate/posta-giro-righe.png`, `posta-da-avviare.png`, `posta-giro-lavorano.png`, `posta-approva-scheda.png`, `posta-giro-approvata.png`, `posta-giro-sintesi.png`, `posta-giro-concluso.png`, `posta-archivio.png` | the mailbox in three sections (To do, Rounds, Messages) through the tender, from the button to the archive (07/10) | trials 4-6; mailbox guide |
+| `schermate/albero-gara.png`, `avvia-workflow.png`, `posta-da-avviare.png`, `avvio-passo.png`, `giro-avviato.png`, `posta-approva-ricerca.png`, `posta-da-avviare-tre.png`, `avvio-passo-entry-point.png`, `posta-giro-lavorano.png`, `impostazioni-workflow.png`, `copia-rilancia.png`, `posta-sintesi-da-avviare.png`, `posta-sintesi.png`, `posta-decisione.png`, `posta-giro-concluso.png`, `posta-risposta-chiusa.png` | the real round of 04/12/2026 with the workflow at the centre: starting the workflow, steps to start, entry points and automatic start, workflow settings, relaunch in the copy, decision with the buttons | trials 3-6; mailbox and copy guides; slides |
 | `schermate/guida-*.png` | crops of the same screenshots | step-by-step guide, parts 2 and 3 |
 | `schermate/slide-*.png` | crops of the same screenshots | presentation «One assistant for every person» |
 | `schermate/posta-rifiuto.png` | the rejection with its reason | (spare) |

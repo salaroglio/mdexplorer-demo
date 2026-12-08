@@ -17,7 +17,7 @@ reveal:
 
 # The tender, step by step
 
-Part 1: **the account manager finds the call for tenders**
+Part 1: **you start the workflow, and the account manager finds the call for tenders**
 
 Note:
 This presentation is an operating guide: it says what to do, where to click and what to expect. Read it with MdExplorer open
@@ -55,8 +55,8 @@ beside it. Part 1 goes as far as the account manager's message; the later parts 
 
 <div style="flex:1; background:#fff; border-top:8px solid #5f6368; border-radius:14px; padding:16px 20px; box-shadow:0 8px 24px rgba(15,27,45,.12)">
 <div style="font-size:1.3em; font-weight:800; color:#5f6368">3</div>
-<div style="font-size:.7em; font-weight:700; margin-top:4px">The four agents are enabled</div>
-<div style="font-size:.55em; line-height:1.35; margin-top:6px">In the registry, each of the four «Answers to you» and has the green «Trusted» mark.</div>
+<div style="font-size:.7em; font-weight:700; margin-top:4px">The five agents are enabled</div>
+<div style="font-size:.55em; line-height:1.35; margin-top:6px">In the registry, each of the five «Answers to you» and has the green «Trusted» mark.</div>
 <div style="font-size:.58em; margin-top:10px; font-weight:700">
 
 [How do I check it →](../guide/check-3-agents-enabled.md)
@@ -84,7 +84,7 @@ From the page you come back to the guide with the link at the bottom or with MdE
 
 <div style="display:flex; gap:28px; align-items:center; justify-content:center">
 
-<img src="assets/schermate/registro-responsabili.png" alt="The agent registry: four agents with no owner and the They are all mine button" width="540" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #dfe3ea">
+<img src="assets/schermate/registro-responsabili.png" alt="The agent registry: five agents with no owner and the They are all mine button" width="540" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #dfe3ea">
 
 <div style="width:540px; text-align:left; font-size:.6em; line-height:1.4">
 
@@ -93,7 +93,7 @@ From the page you come back to the guide with the link at the bottom or with MdE
 </div>
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #1a73e8; border-radius:10px; padding:10px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); margin-bottom:12px">
-<b>1. They are all mine</b><br>Open the registry (the two people in the bar) and click the button at the top: the four agents answer to you.
+<b>1. They are all mine</b><br>Open the registry (the two people in the bar) and click the button at the top: the five agents answer to you.
 </div>
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #1a73e8; border-radius:10px; padding:10px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); margin-bottom:12px">
@@ -105,9 +105,9 @@ From the page you come back to the guide with the link at the bottom or with MdE
 </div>
 
 Note:
-In a real company the four agents would belong to four people, and each of them would make this gesture from their own computer
+In a real company the five agents would belong to five people, and each of them would make this gesture from their own computer
 on their own agent. Here one person plays all the parts. At the top of the registry it says who you are for the project: it is the git email.
-The gesture writes four rows in the document «Who answers for which agent», which opens behind the window.
+The gesture writes five rows in the document «Who answers for which agent», which opens behind the window.
 
 ---
 
@@ -180,20 +180,21 @@ site: this way the viewer knows what is inside and can judge the result. Say str
 
 <!-- .slide: data-background-image="assets/citta-sfondo-chiaro.svg" -->
 
-## Gesture 1: find the robot
+## Gesture 1: start the workflow
 
 <div style="display:flex; gap:44px; align-items:center; justify-content:center; margin-top:4px">
 
-<img src="assets/schermate/albero-agenti.png" alt="The agents folder with the robot icon next to each agent" height="430" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #d6deea">
+<img src="assets/schermate/albero-gara.png" alt="The tender folder: next to tender.workflow.md the icon to start the workflow" height="430" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #d6deea">
 
 <div style="width:520px; text-align:left; font-size:.68em; line-height:1.45">
 
-1. In the left panel open **`.github`**
-2. then **`agents`**
-3. on the row of **`account-manager.agent.md`** click the **robot**
+1. In the left panel open **`agent-city`**
+2. then **`tender`**
+3. next to **`tender.workflow.md`** click the round **▶** icon
+4. in the window the initial value, **`portal`**, is already filled in: click **Start**
 
 <div class="fragment fade-up" style="margin-top:14px; font-size:.85em; color:#5f6368">
-You don't see the robot? The panel is narrow: <b>widen it</b> by dragging its edge.
+You don't see the icon? The panel is narrow: <b>widen it</b> by dragging its edge.
 </div>
 
 </div>
@@ -201,30 +202,28 @@ You don't see the robot? The panel is narrow: <b>widen it</b> by dragging its ed
 </div>
 
 Note:
-Each agent is a file, and the robot next to the file is the way to launch it. If the panel is narrow the icon is cut off: it is
-the thing people get stuck on most often.
+You do not launch an agent: you start the workflow, that is the process. The start window asks for the initial values, here
+the portal page, and proposes it already filled in. A round opens, and the first step goes to the mailbox of whoever answers
+for it. The same window opens from «Start a workflow», at the top of the agents' mailbox.
 
 ---
 
 <!-- .slide: data-background-image="assets/citta-sfondo-chiaro.svg" -->
 
-## Gesture 2: say what you want and launch
+## Gesture 2: start the search
 
 <div style="display:flex; gap:40px; align-items:center; justify-content:center; margin-top:0">
 
-<img src="assets/schermate/lancio.png" alt="The Launch agent window with the prompt written in it" height="560" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #d6deea">
+<img src="assets/schermate/avvio-passo.png" alt="The window that starts the step, with the assignment made from the agent's prompt" width="600" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #d6deea">
 
-<div style="width:480px; text-align:left; font-size:.66em; line-height:1.45">
+<div style="width:460px; text-align:left; font-size:.66em; line-height:1.45">
 
-1. Write:
-
-<div style="background:#fff; border-left:8px solid #f29900; border-radius:10px; padding:10px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); margin:6px 0 12px 0"><b>Check the tender portal.</b></div>
-
-2. **Leave the rest as it is**: engine, model and the checkbox stay as they are.
-3. Click **Launch now**.
+1. Open the mailbox (the **speech bubble** in the bar): in **To do** there is «Find the calls for tenders», **To start**.
+2. Read the assignment: it is the agent's **prompt**, with the portal in place of `<portal>`.
+3. **Open to start**, then **Start**.
 
 <div class="fragment fade-up" style="margin-top:12px; font-size:.85em; color:#5f6368">
-The checkbox «Work in an isolated workplace» means: work in a copy, not in your folder.
+If it asks to save the unsaved work: <b>Commit, publish and start</b>. It stays in your local repository.
 </div>
 
 </div>
@@ -232,8 +231,8 @@ The checkbox «Work in an isolated workplace» means: work in a copy, not in you
 </div>
 
 Note:
-A sentence in plain English, not a command. The options below are for those who want to change engine: for the demo, leave them as they are.
-The window closes and «Agent "account-manager" started in background» appears.
+Nobody writes the assignment by hand: it is the prompt of the agent's card with the values of the round. Engine and model
+are left as they are. The window closes and in the round the step says «working».
 
 ---
 
@@ -504,7 +503,7 @@ agent had more than one owner, «Who does it?» would appear under the button: y
 
 <div style="display:flex; gap:28px; align-items:center; justify-content:center">
 
-<img src="assets/schermate/guida-avvia-scheda.png" alt="The launch window with the round's assignment, the instructions, the engine and the model" width="520" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #dfe3ea">
+<img src="assets/schermate/avvio-passo-entry-point.png" alt="The window that starts the technical sheet, with the «focus» entry point and the automatic start checkbox" width="560" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #dfe3ea">
 
 <div style="width:440px; text-align:left; font-size:.6em; line-height:1.4">
 
@@ -513,11 +512,11 @@ agent had more than one owner, «Who does it?» would appear under the button: y
 </div>
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #1a73e8; border-radius:10px; padding:10px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); margin-bottom:12px">
-<b>2. «Open to start»</b><br>The launch window opens with the assignment inside. You can add your own instructions and choose engine and model.
+<b>2. «Open to start»</b><br>For the technical sheet write the <b>entry point</b> «focus»: for example <i>service continuity and the ACN qualification</i>.
 </div>
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #1a73e8; border-radius:10px; padding:10px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); margin-bottom:12px">
-<b>3. «Start»</b><br>If it asks to save <code>.development.yml</code> and <code>responsibilities.md</code>: «Start without saving».
+<b>3. «Start»</b><br>On the delivery sheet try the checkbox «From now on start the steps of delivery-lead automatically».
 </div>
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #5f6368; border-radius:10px; padding:10px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); margin-bottom:12px">
@@ -529,9 +528,9 @@ agent had more than one owner, «Who does it?» would appear under the button: y
 </div>
 
 Note:
-Each sheet is started by whoever answers for it: in the demo that is you, three times. You changed the two files the window offers to save
-in trials 1 and 2 and the agent does not need them: that is why «Start without saving». In a team there is also «Pass to a colleague», to give
-the sheet to someone else who answers for the same agent.
+Each sheet is started by whoever answers for it: in the demo that is you, three times. The entry point is a parameter of the prompt that the
+workflow asks of whoever starts the step; this one is optional, a required one would keep «Start» off. The automatic start checkbox is
+a choice of whoever answers for the agent, on their computer. In a team there is also «Pass to a colleague».
 
 ---
 
@@ -554,7 +553,7 @@ the sheet to someone else who answers for the same agent.
 </div>
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #5f6368; border-radius:10px; padding:10px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); margin-bottom:12px">
-<b>The synthesis waits</b><br>«waits for the steps before it»: it starts by itself when the three sheets are approved.
+<b>The synthesis waits</b><br>«waits for the steps before it»: it becomes to start when the three sheets are approved.
 </div>
 
 </div>
@@ -802,16 +801,16 @@ reads it and starts the steps of its own people. An agent cannot pass the work t
 
 <!-- .slide: data-background-image="assets/citta-sfondo-chiaro.svg" -->
 
-## After the third: the synthesis starts by itself
+## After the third: start the synthesis
 
 <div style="display:flex; gap:28px; align-items:center; justify-content:center">
 
-<img src="assets/schermate/guida-sintesi.png" alt="The message with the recommendation, the synthesis to approve and the round's lines: three green and the synthesis awaiting approval" width="720" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #dfe3ea">
+<img src="assets/schermate/posta-sintesi-da-avviare.png" alt="The synthesis to start: the assignment with the three approved sheets" width="720" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #dfe3ea">
 
 <div style="width:440px; text-align:left; font-size:.6em; line-height:1.4">
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #1a73e8; border-radius:10px; padding:10px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); margin-bottom:12px">
-<b>Nobody starts it</b><br>The workflow says it starts when the three sheets are approved, on the account manager's computer.
+<b>To start</b><br>It reaches the offer lead, with the three sheets in the assignment: «Open to start», «Start».
 </div>
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #188038; border-radius:10px; padding:10px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); margin-bottom:12px">
@@ -827,8 +826,8 @@ reads it and starts the steps of its own people. An agent cannot pass the work t
 </div>
 
 Note:
-A couple of minutes after the third approval. The assignment the account manager receives lists the files of the three approved sheets:
-the synthesis uses only those. The recommendation can be «bid», «bid with conditions» or «do not bid», and it changes from one trial
+Right after the third approval. The assignment the offer lead's assistant receives lists the files of the three approved
+sheets, each with its commit: the synthesis uses only those. The recommendation can be «bid», «bid with conditions» or «do not bid», and it changes from one trial
 to the next.
 
 ---
@@ -948,7 +947,7 @@ gesture with which each colleague receives the sheets approved by the others.
 <img src="assets/schermate/sintesi-impaginata.png" alt="The synthesis open in MdExplorer with the five indicators" width="820" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #d6deea">
 
 Note:
-Now the synthesis is a project document like the others: on the left the four sheets, on the right the account manager's five
+Now the synthesis is a project document like the others: on the left the four sheets, on the right the offer lead's five
 indicators. From here you can export it, present it or send it to colleagues.
 
 ---
@@ -1004,10 +1003,10 @@ written what there is to decide
 <div style="flex:1; border-radius:10px; padding:10px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); background:#fff; border-top:8px solid #f29900; padding:16px 22px">
 <div style="font-size:.55em; color:#f29900; font-weight:800; letter-spacing:.08em">YOU HAVE</div>
 <div style="font-size:.62em; line-height:1.55; margin-top:6px">
-pressed «Start the round» and started the sheets<br>
+started the workflow, pressed «Start the round» and started the steps<br>
 read and spot-checked<br>
-approved four times<br>
-<b>and now you decide whether to bid</b>
+approved five times<br>
+<b>and now you decide whether to bid</b>, with a button
 </div>
 </div>
 
@@ -1015,12 +1014,13 @@ approved four times<br>
 
 <div class="fragment fade-up" style="margin-top:22px; font-size:.72em">
 
-«Do not bid» is a **recommendation**. If you want to bid anyway, you already have the list of conditions to obtain.
+In the mailbox: **Your turn: «Decide whether to bid»**, with **We bid** and **We do not bid**. «Do not bid» is a
+**recommendation**: if you want to bid anyway, you already have the list of conditions to obtain.
 
 </div>
 
 Note:
-The recommendation is a line of a synthesis, not a commitment. The one who decides is the account manager, that is, the person. The «points to
+The recommendation is a line of a synthesis, not a commitment. The one who decides is the offer lead, that is, the person: the round asks them for the decision as a step of their own, which closes with a button and stays in the register. The «points to
 clarify with the client» are the list to bring to the technical meeting.
 
 ---
@@ -1034,8 +1034,8 @@ clarify with the client» are the list to bring to the technical meeting.
 <div style="flex:1; background:#fff; border-top:8px solid #f29900; border-radius:14px; padding:14px 18px; box-shadow:0 8px 24px rgba(15,27,45,.12)">
 <div style="font-size:.5em; color:#f29900; font-weight:800; letter-spacing:.08em">PART 1 · FIND</div>
 <div style="font-size:.56em; line-height:1.6; margin-top:6px">
-<b>1.</b> find the robot<br>
-<b>2.</b> write what you want and launch<br>
+<b>1.</b> start the workflow<br>
+<b>2.</b> start the search<br>
 <b>3.</b> Open the search document<br>
 <span style="color:#5f6368">then check it yourself: two minutes</span>
 </div>
@@ -1045,7 +1045,7 @@ clarify with the client» are the list to bring to the technical meeting.
 <div style="font-size:.5em; color:#1a73e8; font-weight:800; letter-spacing:.08em">PART 2 · START AND READ</div>
 <div style="font-size:.56em; line-height:1.6; margin-top:6px">
 <b>4.</b> press «Start the round»<br>
-<b>5.</b> start the three sheets<br>
+<b>5.</b> start the three sheets (one with the entry point)<br>
 <b>6.</b> Open a sheet<br>
 <span style="color:#5f6368">a few minutes of waiting, with the yellow robot in the bar</span>
 </div>
@@ -1055,7 +1055,7 @@ clarify with the client» are the list to bring to the technical meeting.
 <div style="font-size:.5em; color:#188038; font-weight:800; letter-spacing:.08em">PART 3 · APPROVE AND DECIDE</div>
 <div style="font-size:.56em; line-height:1.6; margin-top:6px">
 <b>7.</b> Approve the three sheets<br>
-<b>8.</b> Approve the synthesis (it starts by itself)<br>
+<b>8.</b> start and Approve the synthesis<br>
 <b>9.</b> Pull everything
 </div>
 </div>
@@ -1081,6 +1081,7 @@ and Approve are the same for the search, for the sheets and for the synthesis.
 <img src="assets/agente-tecnico.svg" alt="" width="100" style="margin:0">
 <img src="assets/agente-legale.svg" alt="" width="100" style="margin:0">
 <img src="assets/agente-delivery.svg" alt="" width="100" style="margin:0">
+<img src="assets/agente-account.svg" alt="" width="100" style="margin:0; filter:hue-rotate(160deg)">
 </div>
 
 # The round is over

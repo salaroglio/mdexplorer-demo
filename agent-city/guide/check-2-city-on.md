@@ -42,7 +42,7 @@ Look at the toolbar, at the top. With the city on, the last four icons on the ri
 
 4. In the same section check two fields, which the demo has already filled in:
    - **Ownership document (relative path)**: `agent-city/tender/responsibilities.md`;
-   - **Workflow document (relative path)**: `agent-city/tender/workflow.md`. It is the plan of the round: without it,
+   - **Workflow documents (relative paths)**: `agent-city/tender/tender.workflow.md`. It is the plan of the round: without it,
      «Start the round» just wakes the account manager, instead of starting the three sheets.
 5. Click **Close** and reopen the project by clicking its card.
 

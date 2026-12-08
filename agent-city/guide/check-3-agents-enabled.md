@@ -1,22 +1,22 @@
 ---
-title: Check 3 - the four agents are enabled
+title: Check 3 - the five agents are enabled
 ---
 
-# Check 3: the four agents are enabled
+# Check 3: the five agents are enabled
 
 ## TL;DR
 
 An agent starts only if it has an owner and that owner has enabled it. This page tells you how to check in the registry that
-the four tender agents are yours and «Trusted» and, if they are not, how to fix them.
+the five tender agents are yours and «Trusted» and, if they are not, how to fix them.
 If an agent's card changes after your yes, the enabling expires and must be done again.
 
 - The registry opens from the **two people** icon.
 - Under each name there must be **«Answers to you»**, and at the top right the green **Trusted** mark.
 - `a2a-ping` can stay «Not trusted»: it is not needed in this case.
 
-## The check: four «Trusted»
+## The check: five «Trusted»
 
-Click the two people icon, «City of agents». Scroll the list: these four must have **Trusted**, in green, at the top right
+Click the two people icon, «City of agents». Scroll the list: these five must have **Trusted**, in green, at the top right
 of their card.
 
 | Agent | Whose assistant it is |
@@ -25,6 +25,7 @@ of their card.
 | `technical-lead` | the technical lead's |
 | `legal-lead` | the legal and commercial lead's |
 | `delivery-lead` | the delivery lead's |
+| `offer-lead` | the offer lead's |
 
 ![The registry with the enabled agents](../presentation/assets/schermate/registro-fidati.png)
 
@@ -58,7 +59,7 @@ the program that downloads the tender document. What they write stays in a separ
 
 Its card changed after your yes: for example after an update of the demo. Read the window again and enable it again.
 
-## If you don't see the four agents
+## If you don't see the five agents
 
 - Wait a few seconds for the project to finish indexing, then click **Refresh**.
 - If an agent appears under «Excluded», its card has an error: the reason is written next to it.

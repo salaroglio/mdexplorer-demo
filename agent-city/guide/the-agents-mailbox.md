@@ -13,6 +13,30 @@ only the decisions waiting for you, not the messages to read.
 - **To do**: what waits for a decision of yours (to start, to approve, buttons you have not answered).
 - **Rounds**: a workflow round is a single item, with its steps and its messages; **Messages**: the rest, to read.
 - A finished round is archived in one gesture, with all its messages; «Archive read» removes the messages already read.
+- At the top, **Start a workflow** opens a round with its initial values, and **Workflow settings** says where each
+  agent gets its parameters from.
+
+## Starting a workflow
+
+A round begins by starting the workflow: from the **Start a workflow** button at the top, or from the icon next to the
+workflow document in the tree (`tender.workflow.md`). The window says which steps start first and asks for the workflow's
+**initial values**, already filled in with the ones the workflow proposes; **Remember these values in the workflow** saves
+them as the proposal for next time.
+
+![The window that starts the workflow, with the proposed initial value](../presentation/assets/schermate/avvia-workflow.png)
+
+Once the workflow is started, the first steps arrive as «To start» to whoever answers for their agents. Launching an agent by
+hand, outside the mailbox, opens no round.
+
+## The workflow settings
+
+**Workflow settings** shows, for each workflow of the project, the **variables** (the initial ones, and the ones a button
+carries or an agent computes) and, for each step, **where each parameter of the agent's prompt gets its value from**: the
+variable with the same name, another variable, the document of an earlier step, a fixed text, or an **entry point**, which
+the owner writes when starting the step (required or optional). Each choice is saved in the `*.workflow.json`, which you then
+save in git like any other file.
+
+![The settings of the tender workflow: the parameters of the technical sheet and where they come from](../presentation/assets/schermate/impostazioni-workflow.png)
 
 ## The three sections
 
@@ -21,7 +45,7 @@ only the decisions waiting for you, not the messages to read.
 | Section | What is there | Why there |
 |---|---|---|
 | **To do** (amber) | «To start», «To approve» (also a work stopped after a rejection), colleagues' requests, and messages with buttons you have not answered yet | they wait for a decision of yours: until you decide, someone's work is stopped |
-| **Rounds** (light blue) | one item per workflow round, for example «Tender · NC-2027-014 · 3 of 5 steps»; the ones in progress first, with the step rows below | the round moves on by itself: you follow it, you do not have to push it |
+| **Rounds** (light blue) | one item per workflow round, for example «Tender: from the call for tenders to the decision · 3 of 6 steps»; the ones in progress first, with the step rows below | the round moves on by itself: you follow it, you do not have to push it |
 | **Messages** | what the agents wrote to you outside a round | to read |
 
 A message written during a round sits **inside the round**, not in «Messages». The exception is while it waits for a decision
@@ -33,7 +57,7 @@ of yours (for example its artifact is to approve): then it stays in «To do», a
 |---|---|---|
 | the robot | a message from an agent | you read it, open the artifacts, reply with its buttons |
 | the checklist, in orange, indented under a message | the artifact of that work, **to approve** | you open the files, then **Approve**, **Take it over** or **Reject** |
-| the paperclip with the clock, «To start» | a step of a round that is **yours**: the assignment the workflow wrote for your agent | **Open to start**, **Don't start it** (with the reason), or **Pass to a colleague** of the team |
+| the paperclip with the clock, «To start» | a step of a round that is **yours**: the assignment, that is your agent's prompt filled in by the workflow | **Open to start** (with the entry points to write and the choice «from now on start the steps of … by themselves»), **Don't start it** (with the reason), or **Pass to a colleague** of the team |
 | the tree diagram, in «Rounds» | a workflow **round**: title, call for tenders, finished steps out of total | on the right the steps with who answers for them and their state, and the round's messages (one click opens them); when the round is finished, **Archive the round** |
 | a coloured row, indented under a round | a **step** of the round, with who answers for it | nothing: the row changes state by itself; «no message» if the agent delivered without writing to you |
 | the node, in purple | a **colleague's request**: their agent asks for the work of yours | **Authorize** or **Reject**: your agent starts only if you accept |
@@ -81,7 +105,7 @@ Rejecting is the exception: usually an artifact that does not convince you is fi
 
 ## Following a round
 
-![A selected round: the steps with who answers for them and their state, and the round's messages](../presentation/assets/schermate/posta-giro-approvata.png)
+![A selected round: the workflow values, the steps with who answers for them and their state](../presentation/assets/schermate/posta-giro-lavorano.png)
 
 Select the round in the «Rounds» section: on the right you find **the steps**, each with who answers for it and its state, and
 **the round's messages**, that is the ones the agents wrote to you along the round. One click on a message opens it; at the

@@ -25,9 +25,9 @@ reveal:
 It prepares. **You check. You decide.**
 
 Note:
-Open by saying what people will see: a tender that is real in its form and invented in its names. Four people, each with an AI
+Open by saying what people will see: a tender that is real in its form and invented in its names. Five people, each with an AI
 assistant. There is one message to take home: the assistants prepare the work, but no work moves to the next step
-without an action by a person. Who comes after whom is set by a written plan, the workflow, and MdExplorer runs it.
+without an action by a person. Who comes after whom is set by a written plan, the workflow: you start the workflow, and MdExplorer runs it.
 
 ---
 
@@ -115,45 +115,51 @@ the person to trust: we ask them to check, and the sheets are written to make ch
 
 <!-- .slide: data-background-image="assets/citta-sfondo-chiaro.svg" -->
 
-## The four, at a glance
+## The five, at a glance
 
 <div style="display:flex; gap:22px; justify-content:center; align-items:flex-start; margin-top:4px">
 
-<div style="width:270px; text-align:center">
+<div style="width:215px; text-align:center">
 <img src="assets/agente-account.svg" alt="Account manager" width="120" style="margin:0">
 <div style="font-size:.7em; font-weight:800; color:#f29900; margin-top:4px">ACCOUNT MANAGER</div>
-<div style="font-size:.55em; line-height:1.3; margin-top:4px">finds the calls for tenders, starts the round, writes the <b>synthesis</b></div>
+<div style="font-size:.55em; line-height:1.3; margin-top:4px">finds the <b>calls for tenders</b> and proposes the round</div>
 </div>
 
-<div style="width:270px; text-align:center">
+<div style="width:215px; text-align:center">
 <img src="assets/agente-tecnico.svg" alt="Technical lead" width="120" style="margin:0">
 <div style="font-size:.7em; font-weight:800; color:#1a73e8; margin-top:4px">TECHNICAL</div>
 <div style="font-size:.55em; line-height:1.3; margin-top:4px">the <b>feasibility</b> sheet: what we cover and what we don't</div>
 </div>
 
-<div style="width:270px; text-align:center">
+<div style="width:215px; text-align:center">
 <img src="assets/agente-legale.svg" alt="Legal lead" width="120" style="margin:0">
 <div style="font-size:.7em; font-weight:800; color:#7b61ff; margin-top:4px">LEGAL</div>
 <div style="font-size:.55em; line-height:1.3; margin-top:4px">the <b>clauses</b> sheet: acceptable, to negotiate, critical</div>
 </div>
 
-<div style="width:270px; text-align:center">
+<div style="width:215px; text-align:center">
 <img src="assets/agente-delivery.svg" alt="Delivery lead" width="120" style="margin:0">
 <div style="font-size:.7em; font-weight:800; color:#188038; margin-top:4px">DELIVERY</div>
 <div style="font-size:.55em; line-height:1.3; margin-top:4px">the <b>team and dates</b> sheet: does the timing hold?</div>
+</div>
+
+<div style="width:215px; text-align:center">
+<img src="assets/agente-account.svg" alt="Offer lead" width="120" style="margin:0; filter:hue-rotate(160deg)">
+<div style="font-size:.7em; font-weight:800; color:#c62828; margin-top:4px">OFFER</div>
+<div style="font-size:.55em; line-height:1.3; margin-top:4px">the <b>synthesis</b> of the three sheets, and the decision</div>
 </div>
 
 </div>
 
 <div style="margin-top:14px; font-size:.7em">
 
-In the demo **you play all four parts**, one after the other.
+In the demo **you play all five parts**, one after the other.
 
 </div>
 
 Note:
-Four assistants, each with a text file in the project that says who it is and what it can do. In a real company they would be four
-people on four computers. In the demo you play all of them, and it is the quickest way to see how the work moves.
+Five assistants, each with a text file in the project that says who it is and what it can do, and a single job: its prompt,
+with its parameters. In a real company they would be five people on five computers. In the demo you play all of them, and it is the quickest way to see how the work moves.
 
 ---
 
@@ -188,6 +194,40 @@ An agent is a text file, and a file can be changed. That is why no agent starts 
 this window. Telling the two parts apart matters: at the top is what someone wrote, at the bottom is what the app can
 guarantee. If, after your yes, the agent's tools or its identity card (the `a2a` block) change, the enabling
 lapses and must be done again.
+
+---
+
+<!-- .slide: data-background-image="assets/citta-sfondo-chiaro.svg" -->
+
+## It begins by starting the workflow
+
+<div style="display:flex; gap:34px; align-items:center; justify-content:center">
+
+<img src="assets/schermate/avvia-workflow.png" alt="The «Start a workflow» window with the proposed initial value" width="640" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #d6deea">
+
+<div style="width:460px; text-align:left; font-size:.64em; line-height:1.4">
+
+<div class="fragment fade-up">
+
+1. One click on the icon next to the **workflow document**.
+2. Give the **initial values**: here the portal page, already proposed.
+3. A **round** opens: the first step arrives **to start** to whoever answers for it.
+
+</div>
+
+<div class="fragment fade-up" style="margin-top:12px; background:#fff; border-left:8px solid #1a73e8; border-radius:10px; padding:12px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12)">
+The agent's assignment is <b>its prompt</b>, with the parameters filled in by the workflow: you read it before starting it.
+</div>
+
+</div>
+
+</div>
+
+Note:
+You do not launch an agent: you start the process. The workflow says which values are needed to begin, and proposes them
+already filled in. From there each step goes to whoever answers for its agent, who starts it when they want. The agent does
+not receive a message written by someone: it receives its prompt, the one written in its card, with the round's values in
+place of the parameters.
 
 ---
 
@@ -238,7 +278,7 @@ Honesty: the site is a file in the project; in a company the assistant would rea
 
 <div style="display:flex; flex-direction:column; align-items:center; gap:18px; margin-top:6px">
 
-<img src="assets/schermate/slide-da-avviare.png" alt="The three sheets «to start» in the mailbox, with the round's assignment" width="900" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #d6deea">
+<img src="assets/schermate/posta-da-avviare-tre.png" alt="The three sheets «to start» in the mailbox, and the round with the search approved" width="820" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #d6deea">
 
 <div class="r-hstack" style="gap:16px; align-items:center; font-size:.62em">
 <div style="background:#fff; border-radius:12px; padding:10px 18px; box-shadow:0 6px 18px rgba(15,27,45,.12); font-weight:800; color:#f29900">your button</div>
@@ -260,6 +300,36 @@ starts the three sheets, and puts them «to start» in the mailbox of the person
 instructions. The button carries three values chosen by the account manager: the code of the call for tenders, the downloaded tender document
 and the search. They end up in each lead's assignment: that is how they receive the document to work on. If an agent has
 more than one owner, whoever presses the button chooses who does it.
+
+---
+
+<!-- .slide: data-background-image="assets/citta-sfondo-chiaro.svg" -->
+
+## Whoever starts a step can add something
+
+<div style="display:flex; gap:34px; align-items:center; justify-content:center">
+
+<img src="assets/schermate/avvio-passo-entry-point.png" alt="The window that starts the technical sheet with the «focus» entry point and the automatic start checkbox" width="620" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #d6deea">
+
+<div style="width:470px; text-align:left; font-size:.62em; line-height:1.4">
+
+<div class="fragment fade-up" style="background:#fff; border-left:8px solid #1a73e8; border-radius:10px; padding:12px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); margin-bottom:12px">
+<b>An entry point</b><br>A parameter the workflow asks of whoever starts the step: here, what the technical sheet must focus on.
+</div>
+
+<div class="fragment fade-up" style="background:#fff; border-left:8px solid #188038; border-radius:10px; padding:12px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12)">
+<b>From now on by themselves</b><br>Whoever answers for an agent can choose that its steps start without asking: it is their choice, on their computer.
+</div>
+
+</div>
+
+</div>
+
+Note:
+The agent's parameters are filled in by the workflow: with the round's variables, with the documents of the earlier steps,
+with a fixed text. One can be left to whoever starts the step: that is the entry point. If it is required, the step does not
+start without it; if it is optional, it can be left empty. And whoever trusts their agent can tick the automatic start: the
+steps start by themselves, except those waiting for a required entry point.
 
 ---
 
@@ -442,6 +512,39 @@ it writes «to be clarified» and does not make it up.
 
 <!-- .slide: data-background-image="assets/citta-sfondo-chiaro.svg" -->
 
+## Not convinced? You take it over
+
+<div style="display:flex; gap:34px; align-items:center; justify-content:center">
+
+<img src="assets/schermate/copia-rilancia.png" alt="In the agent copy: the strip with «Relaunch the agent here» and Mark explaining what to do" width="640" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #d6deea">
+
+<div style="width:460px; text-align:left; font-size:.62em; line-height:1.4">
+
+<div class="fragment fade-up">
+
+1. **Take it over**: you are in the agent's copy, and Mark works there with you.
+2. Fix the sheet, or the **prompt of the agent** that wrote it.
+3. **Relaunch the agent here**: it redoes the same assignment, with the retouched card.
+
+</div>
+
+<div class="fragment fade-up" style="margin-top:12px; background:#fff; border-left:8px solid #188038; border-radius:10px; padding:12px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12)">
+There is still <b>one</b> delivery to approve, updated. Your project does not change until you approve.
+</div>
+
+</div>
+
+</div>
+
+Note:
+Rejecting is the exception. The normal way is to take it over: fix it yourself, or fix the agent, because if it gets it wrong
+because of how it is written, it will get it wrong in the next round too. You relaunch it in its copy, with the same values of
+the round, and you see at once whether the fix works.
+
+---
+
+<!-- .slide: data-background-image="assets/citta-sfondo-chiaro.svg" -->
+
 ## Approving moves the round forward
 
 <div style="display:flex; flex-direction:column; align-items:center; gap:16px; margin-top:0">
@@ -451,16 +554,17 @@ it writes «to be clarified» and does not make it up.
 <div style="font-size:1.4em; color:#8a99ad">→</div>
 <div class="fragment fade-up" style="background:#fff; border-radius:12px; padding:12px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); width:240px"><b>2. The round record</b><br>writes who approved, and when</div>
 <div style="font-size:1.4em; color:#8a99ad">→</div>
-<div class="fragment fade-up" style="background:#fff; border-radius:12px; padding:12px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); width:240px"><b>3. At the third one</b><br>the synthesis starts by itself</div>
+<div class="fragment fade-up" style="background:#fff; border-radius:12px; padding:12px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); width:240px"><b>3. At the third one</b><br>the synthesis is to start, with the sheets</div>
 </div>
 
-<img class="fragment fade-up" src="assets/schermate/slide-giro-approvata.png" alt="After the first approval: one green line, two awaiting approval, the synthesis waiting" width="460" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #d6deea">
+<img class="fragment fade-up" src="assets/schermate/posta-sintesi-da-avviare.png" alt="The synthesis to start, with the three approved sheets in the assignment" width="640" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #d6deea">
 
 </div>
 
 Note:
 One click, and the round moves on. Nobody passes the work by hand and no agent notifies another: the synthesis waits until the
-three sheets are approved, then starts by itself on the account manager's computer, with the paths of the three sheets. It does not write
+three sheets are approved, then it arrives to start for the offer lead, with the paths of the three sheets (or it starts
+by itself, if they chose so). It does not write
 a synthesis on incomplete work, because it does not start until the work is complete.
 
 ---
@@ -495,7 +599,7 @@ a synthesis on incomplete work, because it does not start until the work is comp
 </div>
 
 Note:
-With the three sheets approved, the synthesis starts by itself: the account manager writes the indicators that matter to them. First
+With the three sheets approved, the offer lead's assistant writes the indicators they need to decide. First
 it puts in the table «The five criteria»: 1 and 5 as it had judged them in the search, 2, 3 and 4 as the
 three sheets closed them, each with the sheet it comes from. The most useful part
 is «where the sheets add up»: a point that shows up in two sheets under two different names, or two points that on their own look
@@ -585,7 +689,7 @@ the end of April; legal flags the withdrawal if the decree is late. Each one hol
 ✔ enable each agent<br>
 ✔ read and check each sheet<br>
 ✔ approve or reject<br>
-✔ start the work and choose who does it<br>
+✔ start the workflow and the steps of your agents<br>
 ✔ decide whether to bid
 </div>
 </div>
@@ -631,7 +735,7 @@ The synthesis (its wording changes at every trial)
 The calls for tenders site: it is a file in the project<br>
 Pentagroup, the client and all the data<br>
 The specification: derived from a real one and rewritten<br>
-The four people: you play all of them
+The five people: you play all of them
 </div>
 </div>
 
@@ -654,15 +758,16 @@ would happen with your own documents.
 
 # Try it yourself
 
-Six trials, about an hour: **enable, search, start, check, approve, decide.**
+Seven trials, about an hour: **enable, start the workflow, check, approve, decide, close the round.**
 
 <div style="display:flex; justify-content:center; align-items:flex-end; gap:24px; margin-top:6px">
 <img src="assets/agente-account.svg" alt="" width="90" style="margin:0">
 <img src="assets/agente-tecnico.svg" alt="" width="90" style="margin:0">
 <img src="assets/agente-legale.svg" alt="" width="90" style="margin:0">
 <img src="assets/agente-delivery.svg" alt="" width="90" style="margin:0">
+<img src="assets/agente-account.svg" alt="" width="90" style="margin:0; filter:hue-rotate(160deg)">
 </div>
 
 Note:
-Closing: point to the six trials in the same section. Remind people that every trial uses a little of the AI engine subscription,
+Closing: point to the seven trials in the same section. Remind people that every trial uses a little of the AI engine subscription,
 that about ten calls are needed in all, and that the simplest path starts from «Create demo project».

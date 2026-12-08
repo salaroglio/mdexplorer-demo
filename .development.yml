@@ -20,4 +20,4 @@ harness:
 agentCity:
   ownershipDoc: agent-city/tender/responsibilities.md
   workflowDocs:
-  - agent-city/tender/workflow.md
+  - agent-city/tender/tender.workflow.md

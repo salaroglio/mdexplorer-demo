@@ -19,6 +19,7 @@ Everything you see is a markdown file inside a git repository.
 - **half an hour** — `tour/`: ten things to try yourself
 - **an hour** — `case-study/`: a project for the AI to work on
 - **half an hour more** — `agent-city/`: agents that live in the project
+- **for developers** — `code-graph/`: code read and queried
 
 ---
 
@@ -41,7 +42,7 @@ Everything you see is a markdown file inside a git repository.
 
 - **Alpina Servizi** (invented) tries an AI assistant for its help desk: requirements, architecture, plan, minutes.
   The documents hide **three inconsistencies**: ask MarkAgent to find them
-- **The agent city**: four people, four agents, a call for tenders. The agents prepare, you decide
+- **The agent city**: five people, five agents, a call for tenders. You start the workflow, the agents prepare, you decide
 
 ---
 
