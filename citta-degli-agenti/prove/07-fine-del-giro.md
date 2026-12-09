@@ -9,6 +9,7 @@ title: Fine del giro
 Il giro è concluso, ma il suo lavoro sta ancora nel **ramo del giro**, non in `main`. Adesso decidi tu: porti in `main` solo
 quello che serve ai giri futuri (le schede degli agenti corrette, le responsabilità), e tieni il ramo del giro come **ramo di
 progetto** del cliente, con tutti i documenti che gli agenti hanno scritto per lui. Oppure fondi tutto in `main`.
+Qui è `main` perché il giro è partito da `main`: il giro torna sempre nel **ramo da cui è partito**.
 
 - **Porta la struttura** copia in `main` solo i file che definiscono il workflow: schede degli agenti, skill, responsabilità,
   workflow. Gli output del giro non entrano.
@@ -59,6 +60,10 @@ spunta resta la versione di `main`, con la spunta vince quella del giro.
 
 - **Fondi in main**: tutto il ramo del giro entra in `main`, output compresi, e il ramo si cancella. Va bene quando gli output
   sono del progetto e non di un cliente. Se ci sono conflitti non cambia niente, e la finestra elenca i file.
+- **Un giro partito da un altro ramo** torna lì. Se avvii il workflow stando in `cliente/nordica`, il ramo del giro nasce da
+  `cliente/nordica`, i pulsanti dicono **Fondi in cliente/nordica** e **Porta in cliente/nordica**, e `main` non cambia: così
+  la versione di un cliente cresce con altri giri. Se intanto il ramo di partenza è stato cancellato su origin, «Fondi» si
+  ferma e lo dice: lo ricrei, oppure tieni il giro come ramo di progetto.
 - **Annulla il giro** (finché il giro è aperto): il ramo del giro si cancella, e un avviso nella posta lo dice. Prima, la
   finestra ti propone le correzioni alla struttura che hai fatto nel giro, da salvare nel ramo di partenza: non si perdono in
   silenzio.

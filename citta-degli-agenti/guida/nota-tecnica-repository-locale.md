@@ -88,7 +88,7 @@ su cui si scrive; `upstream` è l'originale, da cui si prendono gli aggiornament
 |---|---|
 | Leggere e modificare i documenti | la cartella del progetto |
 | Un agente consegna una scheda | un ramo nuovo su `origin` (locale) |
-| **Autorizza** | il ramo del giro su `origin` (locale); a fine giro, «Porta la struttura» o «Fondi» portano in `main` |
+| **Autorizza** | il ramo del giro su `origin` (locale); a fine giro, «Porta la struttura» o «Fondi» portano nel ramo da cui il giro è partito (qui `main`) |
 | Il registro dei giri del workflow (chi ha avviato, consegnato, approvato) | il ramo `mde/giri` di `origin` (locale), con una copia nascosta nella cartella `.git` |
 | **Scarica tutto** | da `origin` (locale) alla cartella del progetto |
 | Commit e pubblicazione dalla barra git | `origin` (locale) |
