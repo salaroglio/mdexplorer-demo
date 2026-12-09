@@ -88,7 +88,7 @@ which you write to; `upstream` is the original, from which you take the updates.
 |---|---|
 | Reading and editing the documents | the project folder |
 | An agent delivers a sheet | a new branch on `origin` (local) |
-| **Approve** | the round branch on `origin` (local); at the end of the round, «Bring the structure» or «Merge» bring it into `main` |
+| **Approve** | the round branch on `origin` (local); at the end of the round, «Bring the structure» or «Merge» bring it into the branch the round started from (here `main`) |
 | The register of the workflow rounds (who started, delivered, approved) | the `mde/giri` branch of `origin` (local), with a hidden copy in the `.git` folder |
 | **Pull everything** | from `origin` (local) to the project folder |
 | Commit and publish from the git bar | `origin` (local) |

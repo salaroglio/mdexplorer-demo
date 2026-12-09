@@ -9,6 +9,7 @@ title: End of the round
 The round is over, but its work is still in the **round branch**, not in `main`. Now you decide: you bring into `main` only
 what future rounds need (the fixed agent cards, the responsibilities), and you keep the round branch as a **project
 branch** of the client, with all the documents the agents wrote for it. Or you merge everything into `main`.
+It is `main` here because the round started from `main`: a round always goes back to the **branch it started from**.
 
 - **Bring the structure** copies into `main` only the files that define the workflow: agent cards, skills, responsibilities,
   workflow. The round's outputs do not enter.
@@ -59,6 +60,10 @@ the `main` version stays; ticked, the round's version wins.
 
 - **Merge into main**: the whole round branch enters `main`, outputs included, and the branch is deleted. It is fine when the outputs
   belong to the project and not to a client. If there are conflicts nothing changes, and the window lists the files.
+- **A round started from another branch** goes back there. If you start the workflow while on `cliente/nordica`, the round
+  branch is born from `cliente/nordica`, the buttons say **Merge into cliente/nordica** and **Bring into cliente/nordica**,
+  and `main` does not change: this way a client's version grows with more rounds. If meanwhile the starting branch was
+  deleted on origin, «Merge» stops and says so: create it again, or keep the round as a project branch.
 - **Cancel the round** (while the round is open): the round branch is deleted, and a notice in the mailbox says so. Before that, the
   window offers you the fixes to the structure you made in the round, to save in the starting branch: they are not lost
   silently.
