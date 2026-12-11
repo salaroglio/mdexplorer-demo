@@ -12,8 +12,8 @@ mette le tre schede **da avviare** nella posta di chi ne risponde. Ogni responsa
 dire su che cosa la scheda deve insistere.
 
 - Ogni scheda è un agente con un lavoro solo: il suo incarico è il suo prompt, riempito con i valori del giro.
-- Il valore che il workflow chiede a chi avvia il passo è un **entry point**: qui `attenzione`, facoltativo, per il tecnico.
-- Chi risponde di un agente può scegliere che i suoi passi, d'ora in poi, partano da soli.
+- Il valore che il workflow chiede a chi avvia lo step è un **entry point**: qui `attenzione`, facoltativo, per il tecnico.
+- Chi risponde di un agente può scegliere che i suoi step, d'ora in poi, partano da soli.
 
 ## Premi «Avvia il giro»
 
@@ -23,12 +23,12 @@ dire su che cosa la scheda deve insistere.
    pulsante.
 3. Premilo.
 
-Se il pulsante è chiuso e c'è scritto «Prima decidi sull'artefatto», non hai ancora approvato la ricerca: è il passo finale
+Se il pulsante è chiuso e c'è scritto «Prima decidi sull'artefatto», non hai ancora approvato la ricerca: è lo step finale
 della prova 3. Se un agente avesse più responsabili (un team), sotto il pulsante comparirebbe «Chi lo fa?» con l'elenco
 delle persone: si sceglie lì.
 
 In **Da fare** compaiono subito tre righe **Da avviare**, una per scheda: «Scheda tecnica», «Scheda contrattuale», «Scheda di
-delivery». Nel giro, i tre passi «aspettano che il responsabile li avvii». Nessun agente ha scritto agli altri: lo chiede
+delivery». Nel giro, i tre step «aspettano che il responsabile li avvii». Nessun agente ha scritto agli altri: lo chiede
 «il giro del workflow».
 
 ![Le tre schede da avviare, e il giro con la ricerca approvata](../presentazione/assets/schermate/posta-da-avviare-tre.png)
@@ -37,9 +37,9 @@ delivery». Nel giro, i tre passi «aspettano che il responsabile li avvii». Ne
 
 Clicca la riga di `responsabile-tecnico` e poi **Apri per avviare**. La finestra ha l'incarico (il prompt della scheda
 tecnica, con il codice del bando, il documento di gara, la ricerca e il criterio 2 già scritti) e, sotto, un riquadro in
-più: **Da indicare per avviare il passo**, con il campo `attenzione` — «Un punto su cui la scheda tecnica deve insistere».
+più: **Da indicare per avviare lo step**, con il campo `attenzione` — «Un punto su cui la scheda tecnica deve insistere».
 
-È un **entry point**: un parametro del prompt dell'agente che il workflow non riempie da sé, ma chiede a chi avvia il passo.
+È un **entry point**: un parametro del prompt dell'agente che il workflow non riempie da sé, ma chiede a chi avvia lo step.
 Questo è facoltativo; uno obbligatorio terrebbe spento **Avvia** finché non lo scrivi. Scrivi, per esempio:
 
 > la continuità di servizio (RPO e RTO) e la qualificazione ACN
@@ -52,30 +52,30 @@ il loro spazio.
 ## Avvia le altre due, una per sempre
 
 1. Riga di `responsabile-legale`, **Apri per avviare**, **Avvia**.
-2. Riga di `responsabile-delivery`, **Apri per avviare**. Questa volta spunta **D'ora in poi avvia da soli i passi di
+2. Riga di `responsabile-delivery`, **Apri per avviare**. Questa volta spunta **D'ora in poi avvia da soli gli step di
    responsabile-delivery**, poi **Avvia**.
 
 La spunta è una scelta tua, non del workflow: resta sul tuo computer, e dal prossimo giro la scheda di delivery partirà da
-sola appena è pronta. Un passo con un entry point obbligatorio ancora da dare, però, aspetta comunque te.
+sola appena è pronta. Uno step con un entry point obbligatorio ancora da dare, però, aspetta comunque te.
 
-Se una scheda non vuoi farla, **Non lo avvio** ti chiede il perché: il passo si chiude, e chi segue il giro legge il motivo.
+Se una scheda non vuoi farla, **Non lo avvio** ti chiede il perché: lo step si chiude, e chi segue il giro legge il motivo.
 In un team c'è anche **Passa a un collega**, per darla a chi risponde dello stesso agente.
 
 ## Segui il giro
 
 Clicca il giro nella sezione **Giri**. A destra trovi i **valori del workflow** (il portale dato all'avvio; il codice, il
-documento di gara e la ricerca portati dal pulsante), i sei passi con il loro stato e i messaggi del giro.
+documento di gara e la ricerca portati dal pulsante), i sei step con il loro stato e i messaggi del giro.
 
 ![Il giro: la ricerca approvata e le tre schede al lavoro](../presentazione/assets/schermate/posta-giro-lavorano.png)
 
 | Riga | Che cosa vuol dire | Sfondo |
 |---|---|---|
-| aspetta che il responsabile lo avvii | il passo è «da avviare» nella posta di chi ne risponde | ambra |
+| aspetta che il responsabile lo avvii | lo step è «da avviare» nella posta di chi ne risponde | ambra |
 | sta lavorando | l'agente sta scrivendo | azzurro |
 | in approvazione | il lavoro c'è: aspetta la decisione del suo responsabile | ambra |
 | approvato | il lavoro è nel progetto | verde |
 | rifiutato, fermo | il responsabile l'ha rifiutato: non riparte da solo | rosso |
-| aspetta i passi prima di lui | la sintesi: diventa «da avviare» quando le tre schede sono approvate | grigio |
+| aspetta gli step prima di lui | la sintesi: diventa «da avviare» quando le tre schede sono approvate | grigio |
 
 Le righe cambiano da sole. È quello che vede **chi ha avviato il giro**: in azienda gli dice a che punto è ciascun
 collega, anche se i colleghi lavorano su altri computer.

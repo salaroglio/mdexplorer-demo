@@ -50,7 +50,7 @@ tasso di primo contatto più basso.*
 
 > Qual è il cammino da Program.Main a MetricheRisoluzione.TassoPrimoContatto?
 
-`code_path` trova il cammino più corto: **uno** solo passo, `Main` chiama `TassoPrimoContatto()` alla riga 28. Mark
+`code_path` trova il cammino più corto: **uno** solo step, `Main` chiama `TassoPrimoContatto()` alla riga 28. Mark
 aggiunge il cammino lungo, quello dei dati: `Main` passa l'oggetto `metriche` a `ServizioAssistente`, che lo aggiorna
 con `RegistraRisolto` e `RegistraScalato`, e alla fine `Main` legge il tasso.
 

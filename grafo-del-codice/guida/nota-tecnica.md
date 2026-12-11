@@ -83,7 +83,7 @@ memoria per il database del grafo. Le query di Mark al grafo rispondono in decin
 progetto così grande è l'unica che supera i tre secondi. Il programma d'esempio di questa sezione, quindici file, si
 analizza in meno di un secondo.
 
-«Descrivi con Mark» è l'unico passo che consuma il tuo abbonamento AI: una richiesta all'LLM per ogni gruppo di simboli dello
+«Descrivi con Mark» è l'unico step che consuma il tuo abbonamento AI: una richiesta all'LLM per ogni gruppo di simboli dello
 stesso file allo stesso livello, solo per quello che manca o è cambiato. Per i quindici file d'esempio sono 34 richieste,
 un paio di minuti. Su PlantUML sarebbero 13.429 richieste su 49 livelli, più 3.229 getter, setter e costanti che
 MdExplorer descrive da solo senza chiedere niente: per questo la finestra mostra il conto prima di partire, e per questo

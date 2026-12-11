@@ -11,7 +11,7 @@ dentro, tu scegli quali leggere, e «Analizza il codice» lo fa: in pochi second
 
 - Un gesto: tasto destro sulla cartella `esempio`, «Segna come ambiente di sviluppo».
 - La finestra «Ambiente di sviluppo» dice cosa ha trovato (C#, 15 file) e cosa farà.
-- «Analizza il codice» scrive i file del grafo in `.mde-code/` e li carica nel database del grafo. Senza AI: la descrizione è il passo 2, nella prova 4.
+- «Analizza il codice» scrive i file del grafo in `.mde-code/` e li carica nel database del grafo. Senza AI: la descrizione è lo step 2, nella prova 4.
 
 ## Cosa fare
 
@@ -27,10 +27,10 @@ dentro, tu scegli quali leggere, e «Analizza il codice» lo fa: in pochi second
    La riga «Le modifiche si leggono da Git» dice come MdExplorer capirà, la prossima volta, cosa rianalizzare.
 4. Sotto **«Descrizione del codice con l'LLM»** scegli **«Solo su richiesta»**. L'altra voce, «Descrivi tutto, in
    background», fa partire Mark da solo dopo ogni lettura del codice: comodo nel lavoro di tutti i giorni, ma qui vuoi
-   vedere un passo alla volta. La scelta si cambia quando vuoi, nella stessa finestra.
-5. Guarda i due passi in fondo. **«1 · Analisi del codice»**, «Analizza il codice»: legge il codice con il parser, classi,
+   vedere uno step alla volta. La scelta si cambia quando vuoi, nella stessa finestra.
+5. Guarda i due step in fondo. **«1 · Analisi del codice»**, «Analizza il codice»: legge il codice con il parser, classi,
    funzioni e chi chiama chi, senza AI. **«2 · Descrizione»**, «Descrivi con Mark»: per ora è spento, con la scritta
-   «Prima va eseguita l'analisi del codice (passo 1).»
+   «Prima va eseguita l'analisi del codice (step 1).»
 6. Premi **«Analizza il codice»**.
 
 ## Cosa succede
@@ -46,7 +46,7 @@ In un paio di secondi la finestra mostra **«Analisi del codice completata»**:
 Ora «Descrivi con Mark» è acceso. In fondo ci sono **«Apri il grafo»** ([prova 2](02-guarda-il-grafo.md)) e **«Apri il
 report»**.
 
-Sotto «Descrivi con Mark» c'è il preventivo del passo 2, che fai nella [prova 4](04-analizza-il-codice.md): una tabella che
+Sotto «Descrivi con Mark» c'è il preventivo dello step 2, che fai nella [prova 4](04-analizza-il-codice.md): una tabella che
 dice «non ancora calcolato». I numeri si calcolano a comando, perché il calcolo rilegge tutti i file del grafo della
 cartella. Premi **«Ricalcola»**: in pochi secondi la tabella dice **56 simboli da descrivere in 15 file** e **34
 richieste all'LLM** su 5 livelli, e la riga «Descrizioni e triple calcolate il …» dice quando. Se la tabella non c'è,

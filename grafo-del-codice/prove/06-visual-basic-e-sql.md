@@ -28,7 +28,7 @@ su questa tabella?» ha una risposta nel grafo, anche quando la query è costrui
 
    ![Analisi del codice completata: 2 file nell'ambito, 2 rianalizzati, 2 file del grafo caricati, 0 falliti](assets/schermate/struttura-estratta-vb.png)
 
-4. Apri il tab **«Mark Agent»** e fai le domande qui sotto. Se la conversazione era già aperta prima del passo 3 e usi
+4. Apri il tab **«Mark Agent»** e fai le domande qui sotto. Se la conversazione era già aperta prima dello step 3 e usi
    Copilot o opencode, premi **«Nuova sessione chat»**. Le schermate di questa pagina sono di Claude Code con Sonnet, con
    la conversazione allargata (l'icona accanto al motore).
 
@@ -100,7 +100,7 @@ Mark segue la catena fino in fondo, e nota anche l'ordine: il gestore stampa pri
 - Le letture di un campo dentro un metodo, come per il C#: `OperatoriAttivi` usa la costante `SqlOperatoriAttivi`, ma
   la relazione va dalla costante alla tabella, non dal metodo.
 
-## Il prossimo passo
+## Il prossimo step
 
 La [prova 7](07-mark-controlla-il-grafo.md): chiedere a Mark se quello che il grafo dice è vero. E la
 [prova 8](08-il-codice-e-il-database.md): il database di questo programma, in PL/SQL, entra nel grafo, e le tabelle e la

@@ -1,7 +1,7 @@
 # CHANGELOG
 
 ## 2.1.0 — 2026-12-11
-- Città degli agenti, **prova 8, «Chiedi una modifica a giro aperto»**: la scheda del passo nella posta, la mappa del workflow con «sei qui», il passo da vicino, la richiesta di modifica a chi risponde del passo vicino e la modifica che vale subito nel giro in corso.
+- Città degli agenti, **prova 8, «Chiedi una modifica a giro aperto»**: la scheda dello step nella posta, la mappa del workflow con «sei qui», lo step da vicino, la richiesta di modifica a chi risponde dello step vicino e la modifica che vale subito nel giro in corso.
 - Serve MdExplorer 2026.12.11.8 o più nuovo.
 
 ## 2.0.0 — 2026-12-04

@@ -96,7 +96,7 @@ Scrivi `.mde-languages/webforms/findings/rilevazione-AAAA-MM-GG.md` (crea la car
 `.md`), con la convenzione dei documenti di MdExplorer (TL;DR in testa):
 
 1. **Perimetro**: pagine, controlli utente, master page; linguaggio del code-behind; progetti o siti senza progetto.
-2. **Censimento**: i numeri del passo 2, in tabella.
+2. **Censimento**: i numeri dello step 2, in tabella.
 3. **Prova delle regole**: i numeri all'inizio e alla fine; le correzioni, una per una.
 4. **Quello che le regole non leggono**: per ogni forma, quante volte, perché sfugge, uno **scheletro** di 5-15 righe con i
    tag veri di ASP.NET e i nomi sostituiti da segnaposto.

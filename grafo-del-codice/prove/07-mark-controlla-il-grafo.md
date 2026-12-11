@@ -32,7 +32,7 @@ Mark chiama `code_ontology`. Lo strumento restituisce due cose.
   file, quali tipi di simbolo e quali relazioni, con i numeri. Per il Visual Basic ci sono `reads` e `writes`; per un
   linguaggio che non legge l'SQL non ci sono, e allora «chi scrive su questa tabella?» non ha risposta nel grafo.
 
-È il passo che la skill chiede a Mark per primo: sapere che cosa c'è prima di cercarlo, e dire subito quando una domanda
+È lo step che la skill chiede a Mark per primo: sapere che cosa c'è prima di cercarlo, e dire subito quando una domanda
 chiede una relazione che quel linguaggio non produce.
 
 ![Mark spiega com'è fatto il grafo, elenca che cosa ha prodotto il parser del Visual Basic e corregge due sue risposte di prima](assets/schermate/mark-ontologia.png)
@@ -59,7 +59,7 @@ La risposta onesta qui è *non decidibile dalla sola `Archivia`*: la tabella la 
 chiamante, `Avvio.Prepara`, passa `"STORICO_RAPPORTI"`; un chiamante nuovo potrebbe passarne un'altra. Il simbolo esterno `?`
 del grafo è giusto: dice proprio questo.
 
-![Mark: sì, ma solo per come viene chiamata oggi; il metodo è Public e cancella da qualunque tabella gli si passi](assets/schermate/mark-verifica.png)
+![Mark: sì, ma solo per come viene chiamata oggi; il metodo è Public e cancella da qualunque tabella gli si step](assets/schermate/mark-verifica.png)
 
 Mark risponde così: «sì, ma solo per come viene chiamata oggi, non per come è scritta». Cerca tutte le chiamate, ne trova
 una, la confronta con il grafo, e precisa il «solo»: su `STORICO_RAPPORTI` scrive anche `Prepara`.

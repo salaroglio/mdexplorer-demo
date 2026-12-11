@@ -26,7 +26,7 @@ Lui prepara. **Tu verifichi. Tu decidi.**
 
 Note:
 Aprire dicendo cosa si vedrà: una gara d'appalto vera nella forma, inventata nei nomi. Cinque persone, ognuna con un assistente
-AI. Il messaggio da portare a casa è uno: gli assistenti preparano il lavoro, ma nessun lavoro passa al passo successivo
+AI. Il messaggio da portare a casa è uno: gli assistenti preparano il lavoro, ma nessun lavoro passa allo step successivo
 senza un gesto di una persona. Chi viene dopo chi lo dice un piano scritto, il workflow: si avvia il workflow, e MdExplorer lo esegue.
 
 ---
@@ -211,7 +211,7 @@ decade e va rifatta.
 
 1. Un clic sull'icona accanto al **documento del workflow**.
 2. Dai i **valori iniziali**: qui la pagina del portale, già proposta.
-3. Si apre un **giro**: il primo passo arriva **da avviare** a chi ne risponde.
+3. Si apre un **giro**: il primo step arriva **da avviare** a chi ne risponde.
 
 </div>
 
@@ -225,14 +225,14 @@ L'incarico dell'agente è <b>il suo prompt</b>, con i parametri riempiti dal wor
 
 Note:
 Non si lancia un agente: si avvia il processo. Il workflow dice quali valori servono per cominciare, e li propone già
-compilati. Da lì ogni passo va a chi risponde del suo agente, che lo avvia quando vuole. L'agente non riceve un messaggio
+compilati. Da lì ogni step va a chi risponde del suo agente, che lo avvia quando vuole. L'agente non riceve un messaggio
 scritto da qualcuno: riceve il suo prompt, quello scritto nella sua scheda, con i valori del giro al posto dei parametri.
 
 ---
 
 <!-- .slide: data-background-image="assets/citta-sfondo-chiaro.svg" -->
 
-## Passo 1: l'account manager cerca il bando
+## Step 1: l'account manager cerca il bando
 
 <div style="display:flex; gap:34px; align-items:center; justify-content:center">
 
@@ -273,7 +273,7 @@ Onestà: il sito è un file nel progetto, in azienda l'assistente lo leggerebbe 
 
 <!-- .slide: data-background-image="assets/citta-sfondo-chiaro.svg" -->
 
-## Passo 2: premi «Avvia il giro»
+## Step 2: premi «Avvia il giro»
 
 <div style="display:flex; flex-direction:column; align-items:center; gap:18px; margin-top:6px">
 
@@ -304,7 +304,7 @@ più responsabili, chi preme il pulsante sceglie chi lo fa.
 
 <!-- .slide: data-background-image="assets/citta-sfondo-chiaro.svg" -->
 
-## Chi avvia un passo può aggiungere qualcosa
+## Chi avvia uno step può aggiungere qualcosa
 
 <div style="display:flex; gap:34px; align-items:center; justify-content:center">
 
@@ -317,7 +317,7 @@ più responsabili, chi preme il pulsante sceglie chi lo fa.
 </div>
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #188038; border-radius:10px; padding:12px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12)">
-<b>D'ora in poi da soli</b><br>Chi risponde di un agente può scegliere che i suoi passi partano senza chiedere: è una scelta sua, sul suo computer.
+<b>D'ora in poi da soli</b><br>Chi risponde di un agente può scegliere che i suoi step partano senza chiedere: è una scelta sua, sul suo computer.
 </div>
 
 </div>
@@ -325,9 +325,9 @@ più responsabili, chi preme il pulsante sceglie chi lo fa.
 </div>
 
 Note:
-I parametri dell'agente li riempie il workflow: con le variabili del giro, con i documenti dei passi prima, con un testo fisso.
-Uno può restare a chi avvia il passo: è l'entry point. Obbligatorio, il passo non parte senza; facoltativo, si può lasciare
-vuoto. E chi si fida del suo agente può spuntare l'avvio automatico: i passi partono da soli, tranne quelli che aspettano un
+I parametri dell'agente li riempie il workflow: con le variabili del giro, con i documenti degli step prima, con un testo fisso.
+Uno può restare a chi avvia lo step: è l'entry point. Obbligatorio, lo step non parte senza; facoltativo, si può lasciare
+vuoto. E chi si fida del suo agente può spuntare l'avvio automatico: gli step partono da soli, tranne quelli che aspettano un
 entry point obbligatorio.
 
 ---
@@ -348,7 +348,7 @@ entry point obbligatorio.
 <div style="width:440px; text-align:left; font-size:.62em; line-height:1.4">
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #1a73e8; border-radius:10px; padding:12px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); margin-bottom:12px">
-<b>Un piano scritto</b><br>Un file del progetto: chi lavora dopo chi, chi avvia ogni passo, che cosa si aspetta.
+<b>Un piano scritto</b><br>Un file del progetto: chi lavora dopo chi, chi avvia ogni step, che cosa si aspetta.
 </div>
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #f29900; border-radius:10px; padding:12px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); margin-bottom:12px">
@@ -376,16 +376,16 @@ registro in git: chi ha avviato, consegnato, approvato, e quando.
 
 <div style="display:flex; gap:30px; align-items:center; justify-content:center">
 
-<img src="assets/schermate/slide-giro-lavorano.png" alt="Il giro nella sezione Giri: i passi con chi ne risponde e lo stato" width="680" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #d6deea">
+<img src="assets/schermate/slide-giro-lavorano.png" alt="Il giro nella sezione Giri: gli step con chi ne risponde e lo stato" width="680" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #d6deea">
 
 <div style="width:440px; text-align:left; font-size:.62em; line-height:1.4">
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #1a73e8; border-radius:10px; padding:12px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); margin-bottom:12px">
-<b>Il giro è una voce</b><br>Nella sezione «Giri» della posta, con una riga per passo e chi ne risponde. Cambia stato da sola.
+<b>Il giro è una voce</b><br>Nella sezione «Giri» della posta, con una riga per step e chi ne risponde. Cambia stato da sola.
 </div>
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #f29900; border-radius:10px; padding:12px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); margin-bottom:12px">
-<b>Il colore dice lo stato</b><br>Da avviare, sta lavorando, in approvazione, approvata; la sintesi aspetta i passi prima di lei.
+<b>Il colore dice lo stato</b><br>Da avviare, sta lavorando, in approvazione, approvata; la sintesi aspetta gli step prima di lei.
 </div>
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #d93025; border-radius:10px; padding:12px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12)">
@@ -688,7 +688,7 @@ a fine aprile; il legale segnala il recesso se il decreto ritarda. Ognuno ha una
 ✔ abiliti ogni agente<br>
 ✔ leggi e verifichi ogni scheda<br>
 ✔ approvi o rifiuti<br>
-✔ avvii il workflow e i passi dei tuoi agenti<br>
+✔ avvii il workflow e gli step dei tuoi agenti<br>
 ✔ decidi se partecipare
 </div>
 </div>

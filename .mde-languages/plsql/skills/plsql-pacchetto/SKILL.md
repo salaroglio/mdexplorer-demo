@@ -54,7 +54,7 @@ cursori, condizioni e testo delle query non diventano nodi: li trovi nel sorgent
 
 ### Le carenze già note, da misurare per prime
 
-Chi mantiene il pacchetto le conosce ma non sa quanto pesano qui. Contale (passo 2) e mettile nella rilevazione con i
+Chi mantiene il pacchetto le conosce ma non sa quanto pesano qui. Contale (step 2) e mettile nella rilevazione con i
 numeri, prima di proporre correzioni:
 
 - **Package con la sola specifica**: quanti `.pks` (o `.spc`) senza il corpo corrispondente. Le loro procedure sono solo
@@ -63,7 +63,7 @@ numeri, prima di proporre correzioni:
   `FOR r IN c`: la tabella che il cursore legge finisce sul package, non sulla procedura che lo usa.
 - **SQL in una stringa**: `EXECUTE IMMEDIATE`, `OPEN … FOR 'SELECT …'`, `DBMS_SQL`: il pacchetto non guarda dentro le
   stringhe del PL/SQL, quindi quelle tabelle e procedure mancano.
-- **`END;` senza nome** a chiudere procedure e funzioni (vedi il passo 2.2), blocchi `BEGIN … END;` dentro un trigger.
+- **`END;` senza nome** a chiudere procedure e funzioni (vedi lo step 2.2), blocchi `BEGIN … END;` dentro un trigger.
 - **Commenti `/* … */`** su più righe che contengono SQL o nomi di procedure.
 
 ## 1. Dove sono i sorgenti del database
@@ -138,12 +138,12 @@ Scrivi `.mde-languages/plsql/findings/rilevazione-AAAA-MM-GG.md` (crea la cartel
 lì dentro), con la convenzione dei documenti di MdExplorer (TL;DR in testa):
 
 1. **Perimetro**: file per estensione, oggetti per tipo.
-2. **Censimento**: i numeri del passo 2, in tabella.
+2. **Censimento**: i numeri dello step 2, in tabella.
 3. **Prova delle regole**: i numeri di `code_language_try` all'inizio e alla fine; le correzioni fatte, una per una (la
    regola YAML, il motivo, prima/dopo, i punti controllati come `percorso:riga` senza copiare il contenuto).
 4. **Quello che le regole non leggono**: per ogni forma, quante volte compare, perché sfugge, e uno **scheletro** di 5-15
    righe con le parole di PL/SQL vere e i nomi sostituiti da segnaposto.
-5. **Il codice che chiama il database**: le forme del passo 5, con numeri ed espressioni regolari.
+5. **Il codice che chiama il database**: le forme dello step 5, con numeri ed espressioni regolari.
 6. **Domande aperte** per chi mantiene il pacchetto.
 
 Rileggi la rilevazione prima di chiudere: se c'è un nome vero, una query o una stringa di connessione, toglili.

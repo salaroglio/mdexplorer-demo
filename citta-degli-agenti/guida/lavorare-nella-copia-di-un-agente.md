@@ -65,7 +65,7 @@ qui** nella striscia in alto.
 
 ![Nella copia dell'agente: la striscia con «Rilancia l'agente qui» e «Torna al mio lavoro»](../presentazione/assets/schermate/copia-rilancia.png)
 
-La finestra dice **che cosa rifà**: il passo, la scheda usata, i valori del giro. L'agente rifà **lo stesso incarico**, con la
+La finestra dice **che cosa rifà**: lo step, la scheda usata, i valori del giro. L'agente rifà **lo stesso incarico**, con la
 scheda com'è adesso nella copia; se hai cambiato i suoi strumenti o la sua interfaccia, la finestra te lo mostra e ti chiede
 di fidarti per questo rilancio. Alla fine il lavoro è salvato e pubblicato sul ramo dell'agente: la consegna da approvare
 resta una, aggiornata. Guardala nel tab **Differenze**, poi torna al tuo lavoro e autorizza.
@@ -102,9 +102,9 @@ come quella di un agente, ma è tua:
 - ci entri all'avvio (casella **Entra nel giro**, già spuntata) o dalla posta, con **Entra nel giro** sulla riga del ramo del
   giro o nel messaggio «Tocca a te»;
 - una striscia sotto la barra degli strumenti dice in quale giro sei, con **Torna al progetto**;
-- i passi che toccano a te si chiudono da lì: premi l'esito, MdExplorer ti mostra che cosa entra nel giro, autorizzi il commit e
+- gli step che toccano a te si chiudono da lì: premi l'esito, MdExplorer ti mostra che cosa entra nel giro, autorizzi il commit e
   la pubblicazione nel ramo del giro;
-- una scheda dell'agente corretta lì, e salvata nel ramo del giro, vale subito per gli agenti dei passi che partono dopo;
+- una scheda dell'agente corretta lì, e salvata nel ramo del giro, vale subito per gli agenti degli step che partono dopo;
 - quando il giro finisce (prova 7), la copia si chiude da sola.
 
 Fuori dalla copia del giro, quello che scrivi il giro non lo vede. Puoi avere più giri aperti insieme: ognuno ha la sua copia.

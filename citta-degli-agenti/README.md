@@ -8,7 +8,7 @@ title: La città degli agenti
 
 In MdExplorer gli agenti AI possono abitare un progetto, ognuno con un nome, un ruolo e il lavoro di una persona. Questa
 sezione ti fa provare **come si lavora con loro**: ogni persona ha il suo agente, l'agente prepara, la persona verifica e
-approva; chi lavora dopo chi lo dice il workflow del progetto: lo avvii tu, e i passi li porta MdExplorer. Il caso è una gara d'appalto di un'azienda inventata, Pentagroup.
+approva; chi lavora dopo chi lo dice il workflow del progetto: lo avvii tu, e gli step li porta MdExplorer. Il caso è una gara d'appalto di un'azienda inventata, Pentagroup.
 
 - Sette prove, in ordine, circa un'ora in tutto (la maggior parte è attesa).
 - Gli agenti **scrivono schede**, ma nessuna scheda entra nel progetto senza la tua approvazione.
@@ -48,7 +48,7 @@ prima di cominciare.
 | 5 | [Approva, e il giro va avanti](prove/05-approva-e-passa-il-lavoro.md) | approvi tre schede: dopo la terza la sintesi è da avviare, con le schede nell'incarico | 8 min |
 | 6 | [La sintesi e la tua decisione](prove/06-la-sintesi-e-la-tua-decisione.md) | correggi una scheda a metà giro, leggi la sintesi, decidi dalla copia del giro | 10 min |
 | 7 | [Fine del giro](prove/07-fine-del-giro.md) | porti in `main` le schede corrette e tieni il ramo del giro come ramo del cliente | 4 min |
-| 8 | [Chiedi una modifica a giro aperto](prove/08-chiedi-una-modifica.md) | guardi il passo sulla mappa, chiedi una modifica al passo vicino e la vedi valere nel giro in corso | 8 min |
+| 8 | [Chiedi una modifica a giro aperto](prove/08-chiedi-una-modifica.md) | guardi lo step sulla mappa, chiedi una modifica allo step vicino e la vedi valere nel giro in corso | 8 min |
 
 ## Prima di cominciare
 

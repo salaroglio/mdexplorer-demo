@@ -20,7 +20,7 @@ Qui è `main` perché il giro è partito da `main`: il giro torna sempre nel **r
 
 ## Dove sei
 
-Nella posta, sezione **Giri**, seleziona il giro: dice «concluso: 6 su 6 passi». Sopra i passi c'è la riga **Il giro lavora nel
+Nella posta, sezione **Giri**, seleziona il giro: dice «concluso: 6 su 6 step». Sopra gli step c'è la riga **Il giro lavora nel
 ramo «workflow/…», nato da «main»**, con due pulsanti: **Porta la struttura** e **Fondi in main**.
 
 Nel ramo del giro adesso ci sono due tipi di file:

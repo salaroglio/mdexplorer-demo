@@ -159,6 +159,6 @@ Ogni descrizione dice chi l'ha scritta (`writtenBy`: le istruzioni, il motore e 
   nomi, senza colonne.
 - **Quali relazioni valgono.** Su un progetto grande (PlantUML: 3.662 file Java) un terzo delle relazioni è ambiguo e il
   cammino più corto fra due classi lontane può passare per un `import` comune, che non dice niente. Decidere che cosa
-  è conoscenza e che cosa è rumore è il prossimo passo di MdExplorer.
+  è conoscenza e che cosa è rumore è il prossimo step di MdExplorer.
 
 [Torna alla sezione](../README.md)

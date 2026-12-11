@@ -10,7 +10,7 @@ Un test end-to-end controlla un sito come farebbe una persona: apre una pagina, 
 cosa compare. In MdExplorer il test è un file markdown scritto in italiano. MarkAgent lo esegue su un
 browser vero, scrive l'esito nel file e lascia uno script che si rigioca senza AI.
 
-- Chi conosce il sito scrive i passi: non serve saper programmare.
+- Chi conosce il sito scrive gli step: non serve saper programmare.
 - Ogni esecuzione lascia esito, screenshot e un report, tutti nel progetto.
 - Lo script generato si rigioca in pochi secondi, senza agente e senza costi.
 
@@ -26,7 +26,7 @@ Il suo primo test è questo:
 3. ✔ Compare il testo "Un IDE, ma il linguaggio è il tuo"
 ```
 
-Una riga numerata è un passo. Una riga con **✔** è una verifica: se non torna, il test fallisce.
+Una riga numerata è uno step. Una riga con **✔** è una verifica: se non torna, il test fallisce.
 
 ## Cosa succede quando lo esegui
 
@@ -42,7 +42,7 @@ skinparam ArrowColor #5F6368
 start
 :Leggi il file di test;
 :Apri il sito in un browser vero;
-:Esegui i passi, uno alla volta;
+:Esegui gli step, uno alla volta;
 if (Le verifiche tornano?) then (sì)
   :Scrivi l'esito: superato;
 else (no)
@@ -67,14 +67,14 @@ stop
 
 | Esito | Cosa vuol dire |
 |---|---|
-| ✅ superato | i passi sono stati eseguiti e le verifiche tornano |
+| ✅ superato | gli step sono stati eseguiti e le verifiche tornano |
 | ❌ l'applicazione sbaglia | una verifica non torna: è un difetto del sito |
 | ⚠️ esecuzione non riuscita | il test non è arrivato in fondo: non si sa se il sito sia giusto |
 
 ## Perché è un buon esempio di AI verificabile
 
 L'agente non dice «ho controllato, va tutto bene». Lascia le prove: lo screenshot di ogni verifica, il
-report passo per passo e uno script che chiunque può rigiocare. La volta dopo l'agente non serve più.
+report step per step e uno script che chiunque può rigiocare. La volta dopo l'agente non serve più.
 
 Le credenziali di un sito stanno in un file che non entra in git, e l'agente non le vede mai: le inserisce
 MdExplorer al momento giusto.

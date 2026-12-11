@@ -74,7 +74,7 @@ che la cartella fosse segnata (con Copilot o opencode). «Nuova sessione chat» 
   nel database a gruppi, ogni 200 richieste o ogni cinque minuti: le ultime Mark può non vederle ancora.
 - **«Cosa fa il template di questo componente Angular?»** I template HTML non sono nel grafo.
 - **«Qual è il cammino fra due classi lontane in un progetto enorme?»** Può passare per un `import` comune, che non
-  dice niente: pesare le relazioni è il prossimo passo di MdExplorer.
+  dice niente: pesare le relazioni è il prossimo step di MdExplorer.
 
 ## Quanto costano
 

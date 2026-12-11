@@ -65,7 +65,7 @@ endlegend
 @enduml
 ```
 
-Dopo il primo scaricamento, GitHub non compare più in nessun passo.
+Dopo il primo scaricamento, GitHub non compare più in nessun step.
 
 ## Che cos'è la cartella `.origin.git`
 

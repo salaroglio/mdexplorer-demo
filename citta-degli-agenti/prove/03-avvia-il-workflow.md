@@ -7,7 +7,7 @@ title: Avvia il workflow
 ## TL;DR
 
 Un giro della gara non comincia lanciando un agente: comincia **avviando il workflow**. Gli dai il suo valore iniziale (la
-pagina del portale del committente) e MdExplorer apre il giro. Il primo passo, la ricerca dell'account manager, arriva nella
+pagina del portale del committente) e MdExplorer apre il giro. Il primo step, la ricerca dell'account manager, arriva nella
 tua posta **da avviare**: lo avvii tu, l'agente legge le procedure e propone il giro sul bando compatibile.
 
 - Il workflow si avvia dall'icona accanto al suo documento nell'albero, o da **Avvia un workflow** nella posta degli agenti;
@@ -22,7 +22,7 @@ tua posta **da avviare**: lo avvii tu, l'agente legge le procedure e propone il 
 
    ![La cartella della gara: accanto al documento del workflow, l'icona per avviarlo](../presentazione/assets/schermate/albero-gara.png)
 
-2. Cliccala. Si apre **Avvia un workflow — Gara: dal bando alla decisione**: che cosa fa il workflow, quali passi partono per
+2. Cliccala. Si apre **Avvia un workflow — Gara: dal bando alla decisione**: che cosa fa il workflow, quali step partono per
    primi, e i **valori iniziali**. Qui ce n'è uno, `portale`: la pagina del portale con le procedure pubblicate. È già
    compilato con il valore che il workflow propone (`citta-degli-agenti/gara/portale-nordica/bandi.md`); con **Scegli il
    documento** ne indicheresti un altro.
@@ -51,13 +51,13 @@ Quello che scrivi qui entra nel giro; quello che scrivi fuori, il giro non lo ve
 Puoi avviarlo anche dalla posta degli agenti (il fumetto nella barra degli strumenti), con il pulsante **Avvia un workflow**
 in alto: apre la stessa finestra.
 
-## Avvia il primo passo
+## Avvia il primo step
 
 Apri la posta. In **Da fare** c'è una riga di `account-manager`, **Da avviare**: «Cerca i bandi: lo chiede il giro del
-workflow». Sotto, nella sezione **Giri**, il giro appena aperto con i suoi sei passi: il primo «aspetta che il responsabile
-lo avvii», gli altri «aspettano i passi prima di lui».
+workflow». Sotto, nella sezione **Giri**, il giro appena aperto con i suoi sei step: il primo «aspetta che il responsabile
+lo avvii», gli altri «aspettano gli step prima di lui».
 
-![La ricerca da avviare: l'incarico composto dal prompt dell'agente, e il giro con i suoi sei passi](../presentazione/assets/schermate/posta-da-avviare.png)
+![La ricerca da avviare: l'incarico composto dal prompt dell'agente, e il giro con i suoi sei step](../presentazione/assets/schermate/posta-da-avviare.png)
 
 Clicca la riga e leggi l'**incarico**. Non l'ha scritto nessuno a mano: è il prompt della scheda dell'agente (in fondo a
 `.github/agents/account-manager.agent.md`, sezione «Prompt template») con il parametro `<portale>` sostituito dal valore che
@@ -77,7 +77,7 @@ repository locale, non su quello pubblico del demo.
 
 Nel giro la riga «Cerca i bandi» diventa **sta lavorando**.
 
-![Il giro aperto: i valori del workflow e i sei passi, il primo al lavoro](../presentazione/assets/schermate/giro-avviato.png)
+![Il giro aperto: i valori del workflow e i sei step, il primo al lavoro](../presentazione/assets/schermate/giro-avviato.png)
 
 ## Leggi il messaggio
 
@@ -129,7 +129,7 @@ passa avanti finché non hai approvato quello che lo giustifica.
 
 ## Cosa è successo
 
-- Hai avviato il **workflow**, non un agente: il giro è nato con il suo valore iniziale, e MdExplorer ha messo il primo passo
+- Hai avviato il **workflow**, non un agente: il giro è nato con il suo valore iniziale, e MdExplorer ha messo il primo step
   nella posta di chi ne risponde.
 - L'agente ha ricevuto **il suo prompt** riempito dal workflow: lo stesso prompt che avresti lanciato a mano, con il portale
   al posto di `<portale>`.
@@ -142,8 +142,8 @@ passa avanti finché non hai approvato quello che lo giustifica.
 - **Accanto a `gara.workflow.md` non c'è l'icona.** La città non è accesa, o il documento non è fra i documenti del workflow
   del progetto: rifai la [prova 1](01-accendi-la-citta.md).
 - **Nessun messaggio dopo due minuti.** Il motore AI non risponde: controlla che la riga di comando (`copilot`, `claude`,
-  `opencode` o `codex`) sia installata e con l'accesso fatto, o scegli un altro motore nella finestra di avvio del passo.
-- **Il passo dice «non riuscito».** Il motivo è in cima al giro, in rosso, con che cosa fare.
+  `opencode` o `codex`) sia installata e con l'accesso fatto, o scegli un altro motore nella finestra di avvio dello step.
+- **Lo step dice «non riuscito».** Il motivo è in cima al giro, in rosso, con che cosa fare.
 - **Il fumetto non ha il numero.** Apri la posta e clicca la freccia circolare in alto a destra.
 
 [Prova 4: avvia il giro sul bando](04-avvia-il-giro.md) · [Prova 2](02-abilita-gli-agenti.md) · [Indice della sezione](../README.md)

@@ -6,7 +6,7 @@ title: "Prova 4: fai descrivere il codice a Mark"
 
 ## TL;DR
 
-Il grafo sa *chi chiama chi*, non *a che cosa serve*. «Descrivi con Mark» è il secondo passo della finestra «Ambiente
+Il grafo sa *chi chiama chi*, non *a che cosa serve*. «Descrivi con Mark» è il secondo step della finestra «Ambiente
 di sviluppo»: Mark legge il codice e scrive a che cosa serve ogni file e, per ogni simbolo, una descrizione con il
 significato dei parametri e del valore restituito. Comincia dalle funzioni che non chiamano nessuno e sale: chi
 chiama una funzione la trova già descritta. Le descrizioni finiscono nel grafo, da lì si cerca **per significato**, e
@@ -19,11 +19,11 @@ se una non va bene la fai correggere a Mark parlandogli.
 
 ## Cosa fare
 
-1. Tasto destro su `esempio` → **«Ambiente di sviluppo…»**. La finestra ha due passi, uno sotto l'altro:
+1. Tasto destro su `esempio` → **«Ambiente di sviluppo…»**. La finestra ha due step, uno sotto l'altro:
    **«1 · Analisi del codice»** con «Analizza il codice», che hai già fatto nella [prova 1](01-segna-la-cartella.md), e
    **«2 · Descrizione»** con **«Descrivi con Mark»**. Il primo legge il codice con il parser, senza AI; il secondo
    chiede a Mark.
-2. Guarda la tabella sotto i passi. Dice che cosa c'è da fare prima di spendere una sola richiesta:
+2. Guarda la tabella sotto gli step. Dice che cosa c'è da fare prima di spendere una sola richiesta:
 
    | Riga | Nella nostra esecuzione |
    |---|---|

@@ -74,7 +74,7 @@ trigger; lo legge il pacchetto di linguaggio in `.mde-languages/plsql/`. E le **
 Il grafo di un programma grande (MdExplorer è stato provato su PlantUML, 3.662 file Java), gli altri linguaggi
 (PowerShell, che come il C# non chiede niente; TypeScript, JavaScript, Python e Java, con una grammatica scaricata al
 primo uso; quelli aggiunti con un pacchetto, oltre al PL/SQL della prova 8 e alle Web Forms della prova 9), il codice che sta fuori dal progetto (le radici esterne), una regola
-proposta da Mark e approvata nel wizard, e il passo successivo, che è decidere quali relazioni del grafo sono conoscenza
+proposta da Mark e approvata nel wizard, e lo step successivo, che è decidere quali relazioni del grafo sono conoscenza
 e quali rumore. Le [guide](guida/come-funziona.md) ne parlano; il resto si mostra dal vivo.
 
 [Torna all'inizio](../README.md)

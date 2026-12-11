@@ -1,5 +1,5 @@
 ---
-title: La gara, passo per passo
+title: La gara, step per step
 document_type: slides
 reveal:
   theme: white
@@ -15,7 +15,7 @@ reveal:
 
 <img src="assets/agente-account.svg" alt="L'assistente dell'account manager" width="150" style="margin:0">
 
-# La gara, passo per passo
+# La gara, step per step
 
 Parte 1: **avvii il workflow, e l'account manager cerca il bando**
 
@@ -73,7 +73,7 @@ Ogni riquadro porta a una pagina con le schermate: **cosa guardare, e cosa fare 
 </div>
 
 Note:
-I tre link aprono tre pagine di verifica, con le schermate di ciò che si deve vedere e i passi da fare se qualcosa manca.
+I tre link aprono tre pagine di verifica, con le schermate di ciò che si deve vedere e gli step da fare se qualcosa manca.
 Dalla pagina si torna alla guida con il link in fondo o con la freccia indietro di MdExplorer.
 
 ---
@@ -203,7 +203,7 @@ Non vedi l'icona? Il pannello è stretto: <b>allargalo</b> trascinando il bordo.
 
 Note:
 Non si lancia un agente: si avvia il workflow, cioè il processo. La finestra di avvio chiede i valori iniziali, qui la pagina
-del portale, e la propone già compilata. Si apre un giro, e il primo passo va nella posta di chi ne risponde. La stessa finestra
+del portale, e la propone già compilata. Si apre un giro, e il primo step va nella posta di chi ne risponde. La stessa finestra
 si apre da «Avvia un workflow», in alto nella posta degli agenti.
 
 ---
@@ -232,7 +232,7 @@ Se chiede di salvare il lavoro non salvato: <b>Committa, pubblica e avvia</b>. R
 
 Note:
 L'incarico non lo scrive nessuno a mano: è il prompt della scheda dell'agente con i valori del giro. Motore e modello si
-lasciano come sono. La finestra si chiude e nel giro il passo dice «sta lavorando».
+lasciano come sono. La finestra si chiude e nel giro lo step dice «sta lavorando».
 
 ---
 
@@ -469,7 +469,7 @@ pulsante, passa per l'avvio delle tre schede e arriva fino alla lettura di una s
 
 <div style="display:flex; gap:28px; align-items:center; justify-content:center">
 
-<img src="assets/schermate/guida-avvia-il-giro.png" alt="Dopo il pulsante: in Da fare le tre schede da avviare, in Giri il giro con i suoi passi" width="720" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #dfe3ea">
+<img src="assets/schermate/guida-avvia-il-giro.png" alt="Dopo il pulsante: in Da fare le tre schede da avviare, in Giri il giro con i suoi step" width="720" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #dfe3ea">
 
 <div style="width:440px; text-align:left; font-size:.6em; line-height:1.4">
 
@@ -516,7 +516,7 @@ agente avesse più responsabili, sotto il pulsante comparirebbe «Chi lo fa?»: 
 </div>
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #1a73e8; border-radius:10px; padding:10px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); margin-bottom:12px">
-<b>3. «Avvia»</b><br>Sulla scheda di delivery prova la spunta «D'ora in poi avvia da soli i passi di responsabile-delivery».
+<b>3. «Avvia»</b><br>Sulla scheda di delivery prova la spunta «D'ora in poi avvia da soli gli step di responsabile-delivery».
 </div>
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #5f6368; border-radius:10px; padding:10px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); margin-bottom:12px">
@@ -529,7 +529,7 @@ agente avesse più responsabili, sotto il pulsante comparirebbe «Chi lo fa?»: 
 
 Note:
 Ogni scheda la avvia chi ne risponde: nel demo sei tu tre volte. L'entry point è un parametro del prompt che il workflow
-chiede a chi avvia il passo; questo è facoltativo, uno obbligatorio terrebbe spento «Avvia». La spunta dell'avvio automatico è
+chiede a chi avvia lo step; questo è facoltativo, uno obbligatorio terrebbe spento «Avvia». La spunta dell'avvio automatico è
 una scelta di chi risponde dell'agente, sul suo computer. In un team c'è anche «Passa a un collega».
 
 ---
@@ -540,12 +540,12 @@ una scelta di chi risponde dell'agente, sul suo computer. In un team c'è anche 
 
 <div style="display:flex; gap:28px; align-items:center; justify-content:center">
 
-<img src="assets/schermate/guida-giro-lavorano.png" alt="Il giro nella sezione Giri: i passi con chi ne risponde e lo stato" width="720" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #dfe3ea">
+<img src="assets/schermate/guida-giro-lavorano.png" alt="Il giro nella sezione Giri: gli step con chi ne risponde e lo stato" width="720" style="margin:0; border-radius:12px; box-shadow:0 10px 30px rgba(15,27,45,.28); border:1px solid #dfe3ea">
 
 <div style="width:440px; text-align:left; font-size:.6em; line-height:1.4">
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #1a73e8; border-radius:10px; padding:10px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); margin-bottom:12px">
-<b>Il giro è una voce</b><br>Nella sezione «Giri», con una riga per passo: titolo e chi ne risponde. Cliccalo per il dettaglio.
+<b>Il giro è una voce</b><br>Nella sezione «Giri», con una riga per step: titolo e chi ne risponde. Cliccalo per il dettaglio.
 </div>
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #f29900; border-radius:10px; padding:10px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); margin-bottom:12px">
@@ -553,7 +553,7 @@ una scelta di chi risponde dell'agente, sul suo computer. In un team c'è anche 
 </div>
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #5f6368; border-radius:10px; padding:10px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); margin-bottom:12px">
-<b>La sintesi aspetta</b><br>«Aspetta i passi prima di lui»: diventa da avviare quando le tre schede sono approvate.
+<b>La sintesi aspetta</b><br>«Aspetta gli step prima di lui»: diventa da avviare quando le tre schede sono approvate.
 </div>
 
 </div>
@@ -625,7 +625,7 @@ vista indipendenti, che poi la sintesi mette a confronto.
 </div>
 
 <div class="fragment fade-up" style="background:#fff; border-left:8px solid #5f6368; border-radius:10px; padding:10px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); margin-bottom:12px">
-<b>E il giro</b><br>In «Giri»: tre passi «in approvazione», e la sintesi che aspetta.
+<b>E il giro</b><br>In «Giri»: tre step «in approvazione», e la sintesi che aspetta.
 </div>
 
 </div>
@@ -795,7 +795,7 @@ svegliato da questo clic finché le tre schede non sono tutte approvate.
 
 Note:
 Il registro del giro è ciò che fa andare avanti il lavoro, anche quando le persone sono su computer diversi: ogni computer lo
-legge e fa partire i passi delle sue persone. Un agente non può passare il lavoro a un altro da solo.
+legge e fa partire gli step delle sue persone. Un agente non può passare il lavoro a un altro da solo.
 
 ---
 
@@ -906,7 +906,7 @@ Se un punto non regge, è un buon motivo per non approvare.
 <img class="fragment fade-up" src="assets/schermate/avviso-fine.png" alt="Lavoro fuso nel ramo principale." width="420" style="margin:26px 0 0 0; border-radius:10px; box-shadow:0 8px 24px rgba(15,27,45,.28); border:1px solid #d6deea">
 
 Note:
-Per la demo si approva. È l'ultimo passo del giro: dopo, tutte le sue righe sono verdi.
+Per la demo si approva. È l'ultimo step del giro: dopo, tutte le sue righe sono verdi.
 
 ---
 
@@ -1003,7 +1003,7 @@ scritto cosa c'è da decidere
 <div style="flex:1; border-radius:10px; padding:10px 16px; box-shadow:0 6px 18px rgba(15,27,45,.12); background:#fff; border-top:8px solid #f29900; padding:16px 22px">
 <div style="font-size:.55em; color:#f29900; font-weight:800; letter-spacing:.08em">TU HAI</div>
 <div style="font-size:.62em; line-height:1.55; margin-top:6px">
-avviato il workflow, premuto «Avvia il giro» e avviato i passi<br>
+avviato il workflow, premuto «Avvia il giro» e avviato gli step<br>
 letto e verificato a campione<br>
 approvato cinque volte<br>
 <b>e ora decidi se partecipare</b>, con un pulsante
@@ -1020,7 +1020,7 @@ Nella posta: **Tocca a te: «Decidi se partecipare»**, con **Partecipiamo** e *
 </div>
 
 Note:
-La raccomandazione è una riga di una sintesi, non un impegno. Chi decide è il responsabile dell'offerta, cioè la persona: il giro gli chiede la decisione come un passo suo, che si chiude con un pulsante e resta nel registro. I «punti da
+La raccomandazione è una riga di una sintesi, non un impegno. Chi decide è il responsabile dell'offerta, cioè la persona: il giro gli chiede la decisione come uno step suo, che si chiude con un pulsante e resta nel registro. I «punti da
 chiarire con il committente» sono la lista con cui presentarsi all'incontro tecnico.
 
 ---

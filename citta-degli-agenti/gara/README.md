@@ -9,11 +9,11 @@ title: La gara di Nordica
 Pentagroup, un'azienda di servizi gestiti, riceve un invito a una gara di Nordica Crediti: un capitolato di molte pagine, da
 leggere con occhi diversi (tecnici, legali, di delivery) prima di decidere se partecipare. Ogni persona ha un agente che
 prepara la sua scheda; lei la verifica e la approva; alla fine il responsabile dell'offerta ha una sintesi e decide. Chi
-lavora dopo chi lo dice il workflow del progetto: si avvia il workflow, e i passi li porta MdExplorer.
+lavora dopo chi lo dice il workflow del progetto: si avvia il workflow, e gli step li porta MdExplorer.
 
 - Cinque persone e cinque agenti, ognuno con un lavoro solo: l'account manager, tre responsabili (tecnico, legale,
   delivery) e il responsabile dell'offerta.
-- **Gli agenti preparano, le persone decidono**: nessun lavoro passa al passo dopo senza l'approvazione di chi ne risponde;
+- **Gli agenti preparano, le persone decidono**: nessun lavoro passa allo step dopo senza l'approvazione di chi ne risponde;
   i passaggi li fa MdExplorer, seguendo il workflow.
 - Tutto è inventato: l'azienda, il committente, la gara (derivata da un capitolato reale, riscritto) e il sito dei bandi.
 
@@ -62,8 +62,8 @@ solo sul suo computer. Poi:
 6. **Il responsabile dell'offerta decide**: nella posta trova «Decidi se partecipare», con la sintesi, e preme «Partecipiamo» o
    «Non partecipiamo». La decisione resta scritta nel registro del giro.
 
-Ogni passo e ogni gesto restano scritti nel **registro del giro**, in git, su un ramo a parte (`mde/giri`): ogni computer
-lo legge e fa i passi delle sue persone, senza bisogno di un server che coordini. Nel demo le cinque persone sei tu,
+Ogni step e ogni gesto restano scritti nel **registro del giro**, in git, su un ramo a parte (`mde/giri`): ogni computer
+lo legge e fa gli step delle sue persone, senza bisogno di un server che coordini. Nel demo le cinque persone sei tu,
 una dopo l'altra, su un computer solo.
 
 ## I file
@@ -80,12 +80,12 @@ una dopo l'altra, su un computer solo.
 
 Gli agenti stanno in [.github/agents](../../.github/agents/account-manager.agent.md): file markdown come gli altri. Il blocco
 `a2a:` in alto dice chi sono, che cosa leggono e consegnano e quali pulsanti possono proporre; il testo sotto dice come
-lavorano; in fondo, il **prompt** con i suoi parametri è il loro unico lavoro. Chi avvia un passo può scegliere che i passi
+lavorano; in fondo, il **prompt** con i suoi parametri è il loro unico lavoro. Chi avvia uno step può scegliere che gli step
 del suo agente, d'ora in poi, partano da soli.
 
 ## Cosa non fanno gli agenti
 
-- **Non decidono e non si passano il lavoro.** Propongono; ogni passo parte da un gesto di una persona (un pulsante,
+- **Non decidono e non si passano il lavoro.** Propongono; ogni step parte da un gesto di una persona (un pulsante,
   un avvio, un'approvazione) o da ciò che il workflow dice, mai da un agente che scrive a un altro.
 - **Non scrivono nel progetto da soli.** Ogni documento resta in una copia a parte dell'agente finché non lo approvi.
 - **Non inventano.** Se un'informazione non c'è nel capitolato o nel profilo scrivono «da chiarire»; ogni affermazione

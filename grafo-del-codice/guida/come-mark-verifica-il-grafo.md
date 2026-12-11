@@ -206,7 +206,7 @@ al codice di MdExplorer.
 
 ## La verifica: il metodo della skill `mde-code-check`
 
-| Passo | Che cosa fa Mark |
+| Step | Che cosa fa Mark |
 |---|---|
 | 0 · la struttura | `code_ontology`, se non l'ha già letto: quali relazioni produce quel linguaggio |
 | 1 · l'affermazione | in una riga, che cosa si verifica; le relazioni dal grafo con fiducia e riga |

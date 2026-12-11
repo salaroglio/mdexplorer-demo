@@ -42,7 +42,7 @@ cronologia è una sola, git.
 ## La città degli agenti
 
 Gli agenti AI possono anche **abitare** il progetto: ognuno è l'assistente di una persona, prepara il lavoro e te lo
-consegna da verificare; i passi li porta un workflow che avvii tu. [Sette prove](citta-degli-agenti/README.md) per vederlo con le
+consegna da verificare; gli step li porta un workflow che avvii tu. [Sette prove](citta-degli-agenti/README.md) per vederlo con le
 tue mani, su una gara d'appalto: cinque persone, cinque agenti, una sintesi e la tua decisione.
 
 ## Il grafo del codice

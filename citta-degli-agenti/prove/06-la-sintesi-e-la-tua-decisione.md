@@ -7,7 +7,7 @@ title: La sintesi e la tua decisione
 ## TL;DR
 
 Avviata la sintesi, l'agente del responsabile dell'offerta scrive i cinque indicatori che gli servono e aggiorna il
-registro dei bandi. È una **quarta richiesta**, e la approvi tu come le altre. Poi il giro ti chiede la decisione: un passo
+registro dei bandi. È una **quarta richiesta**, e la approvi tu come le altre. Poi il giro ti chiede la decisione: uno step
 che non è di nessun agente, ma tuo, e si chiude con un pulsante dalla copia del giro.
 
 - La sintesi mette insieme le tre schede e dice dove si sommano o si contraddicono.
@@ -18,7 +18,7 @@ che non è di nessun agente, ma tuo, e si chiude con un pulsante dalla copia del
 
 ## Prima di avviarla: correggi una scheda a metà giro (facoltativo)
 
-Il giro è un laboratorio: una scheda dell'agente corretta nella copia del giro vale subito per i passi che partono dopo.
+Il giro è un laboratorio: una scheda dell'agente corretta nella copia del giro vale subito per gli step che partono dopo.
 Prova così:
 
 1. Nella copia del giro (la striscia in alto lo dice) apri `.github/agents/responsabile-offerta.agent.md` e, nella sezione
@@ -80,29 +80,29 @@ ripartire** la fa riscrivere con il tuo motivo.
 Approvata la sintesi, in **Da fare** arriva un messaggio del workflow: **Tocca a te: «Decidi se partecipare»** (ruolo
 Responsabile offerta), con la sintesi da leggere e due pulsanti, **Partecipiamo** e **Non partecipiamo**.
 
-Il passo si chiude **dalla copia del giro**. Se sei tornato al progetto, il messaggio lo dice e ha il pulsante **Entra nel
+Lo step si chiude **dalla copia del giro**. Se sei tornato al progetto, il messaggio lo dice e ha il pulsante **Entra nel
 giro**; anche **Apri** sulla sintesi ti porta nella copia del giro, perché la sintesi sta lì («Nel ramo del giro»).
 
-![Il passo della persona, fuori dalla copia del giro](../presentazione/assets/schermate/decisione-fuori-dal-giro.png)
+![Lo step della persona, fuori dalla copia del giro](../presentazione/assets/schermate/decisione-fuori-dal-giro.png)
 
 Prima di premere, scrivi la decisione dove serve: nella copia del giro apri il [registro dei bandi](../gara/registro-bandi.md)
 e, nella riga di NC-2027-014, cambia «in valutazione» con quello che decidi. Poi premi il pulsante. Si apre **Prima di
-chiudere il passo: che cosa entra nel giro**, con il registro: scrivi il messaggio del commit e clicca **Fai il commit,
-pubblica e chiudi il passo**. Entra tutto quello che hai cambiato nella copia: se c'è qualcosa che non vuoi, annullalo prima.
+chiudere lo step: che cosa entra nel giro**, con il registro: scrivi il messaggio del commit e clicca **Fai il commit,
+pubblica e chiudi lo step**. Entra tutto quello che hai cambiato nella copia: se c'è qualcosa che non vuoi, annullalo prima.
 
-![Prima di chiudere il passo: il registro dei bandi entra nel giro con il tuo commit](../presentazione/assets/schermate/prima-di-chiudere-il-passo.png)
+![Prima di chiudere lo step: il registro dei bandi entra nel giro con il tuo commit](../presentazione/assets/schermate/prima-di-chiudere-il-passo.png)
 
 Gli agenti hanno **preparato**: hanno letto un capitolato lungo, applicato i criteri della tua azienda, incrociato le
 competenze e scritto cosa serve decidere. Ma non hanno deciso, e non potevano: la raccomandazione è una riga di una
 sintesi, non un impegno. Se vuoi partecipare lo stesso, la sintesi ti ha dato la lista delle condizioni da ottenere: i
-punti da chiarire con il committente. Premi il pulsante che scegli: il giro dice «concluso: 6 su 6 passi», e nei valori del
+punti da chiarire con il committente. Premi il pulsante che scegli: il giro dice «concluso: 6 su 6 step», e nei valori del
 workflow trovi tutto quello che ha portato, dal portale alla ricerca.
 
-![Il giro concluso: i valori del workflow e i sei passi approvati](../presentazione/assets/schermate/posta-giro-concluso.png)
+![Il giro concluso: i valori del workflow e i sei step approvati](../presentazione/assets/schermate/posta-giro-concluso.png)
 
 ## Metti in ordine
 
-Il giro è concluso: nella sezione «Giri» dice «concluso: 6 su 6 passi». Selezionalo e premi **Archivia il giro**: esce dalla
+Il giro è concluso: nella sezione «Giri» dice «concluso: 6 su 6 step». Selezionalo e premi **Archivia il giro**: esce dalla
 posta con tutti i suoi messaggi. Lo ritrovi in **Archivio**, nella barra in alto, con «Riporta in posta». Il registro del giro
 non cambia: archiviare riguarda solo la tua posta.
 

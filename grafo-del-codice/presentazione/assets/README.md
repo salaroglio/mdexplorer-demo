@@ -47,6 +47,6 @@ Gli SVG li scrive un programma Python, `grafo.py`, che sta in `docs-internal/pit
 sviluppo di MdExplorer, accanto a quello degli asset della città degli agenti. Serve solo a chi vuole ritoccarli: le
 slide usano i file SVG, non il programma. Le schermate sono l'app vera, catturate durante una prova del 13/10/2026
 sul programma d'esempio; quelle della finestra «Ambiente di sviluppo» sono state rifatte il 23/10/2026, quando la
-finestra ha preso i due passi, oggi «Analizza il codice» e «Descrivi con Mark».
+finestra ha preso i due step, oggi «Analizza il codice» e «Descrivi con Mark».
 
 [Torna alla sezione](../../README.md)

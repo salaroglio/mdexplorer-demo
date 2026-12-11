@@ -499,7 +499,7 @@ Mark ha trovato anche un punto delicato: il ticket viene archiviato prima della 
 </div>
 
 Note:
-Il grafo sa chi chiama chi, non a che cosa serve. Qui entra l'AI, nel posto giusto: è il secondo passo della finestra,
+Il grafo sa chi chiama chi, non a che cosa serve. Qui entra l'AI, nel posto giusto: è il secondo step della finestra,
 dopo «Analizza il codice». Mark descrive dalle foglie in su, così chi chiama una funzione la trova già descritta. Il
 programma prende le descrizioni solo se hanno la forma giusta, e ricorda chi le ha scritte, con quale modello, per quale
 firma e quale corpo. Nella prova: 56 simboli e 15 file, cioè 71 voci, in 34 richieste su 5 livelli, nessuna riga
@@ -583,7 +583,7 @@ descrizione e dice chi l'ha scritta. Poi chiude il cerchio con la domanda sulla 
 
 <div class="fragment fade-up" style="margin-top:26px; background:#fdecea; border-radius:12px; padding:12px 18px; color:#8c1d18; font-size:.62em; display:inline-block">
 
-Un terzo delle relazioni è ambiguo: decidere che cosa è conoscenza e che cosa è rumore è il prossimo passo.
+Un terzo delle relazioni è ambiguo: decidere che cosa è conoscenza e che cosa è rumore è il prossimo step.
 
 </div>
 

@@ -25,16 +25,16 @@ Dopo ogni approvazione, nel giro la riga della scheda diventa **verde**, approva
 
 ## La sintesi è da avviare
 
-Dopo la terza, il giro dice «4 su 6 passi» e in **Da fare** compare una riga di `responsabile-offerta`, **Da avviare**:
+Dopo la terza, il giro dice «4 su 6 step» e in **Da fare** compare una riga di `responsabile-offerta`, **Da avviare**:
 «Sintesi per decidere». Cliccala e leggi l'incarico: il prompt dell'agente con il codice del bando, la ricerca e **le tre
 schede approvate**, e sotto **I file che ricevi**, ognuna con il commit in cui è stata approvata.
 
 ![La sintesi da avviare: l'incarico con le tre schede approvate](../presentazione/assets/schermate/posta-sintesi-da-avviare.png)
 
-Clicca **Apri per avviare** e poi **Avvia**. Se nella finestra spunti «D'ora in poi avvia da soli i passi di
+Clicca **Apri per avviare** e poi **Avvia**. Se nella finestra spunti «D'ora in poi avvia da soli gli step di
 responsabile-offerta», dal prossimo giro la sintesi partirà da sola appena le schede sono approvate.
 
-## Cosa è successo, passo per passo
+## Cosa è successo, step per step
 
 | Tuo gesto | Cosa fa MdExplorer |
 |---|---|
@@ -43,7 +43,7 @@ responsabile-offerta», dal prossimo giro la sintesi partirà da sola appena le 
 | **Avvia** la sintesi | l'agente parte sul computer del suo responsabile, con il suo prompt riempito |
 
 Il collegamento fra le schede e la sintesi sta nel workflow: il parametro `schede` della sintesi riceve «le uscite `scheda`
-dei passi tecnica, contratto e delivery». Lo vedi nel [diagramma](../gara/gara.workflow.md) e in **Impostazioni dei
+degli step tecnica, contratto e delivery». Lo vedi nel [diagramma](../gara/gara.workflow.md) e in **Impostazioni dei
 workflow**, nella posta.
 
 Il registro del giro sta in git, su un ramo a parte (`mde/giri`): ogni gesto ci aggiunge una riga, con chi l'ha fatto e
@@ -56,7 +56,7 @@ responsabile non preme **Fai ripartire**; quando la nuova versione è approvata,
 
 ## E se non succede niente
 
-- **Dopo la terza approvazione la sintesi resta «aspetta i passi prima di lui».** Controlla che le tre righe siano verdi:
+- **Dopo la terza approvazione la sintesi resta «aspetta gli step prima di lui».** Controlla che le tre righe siano verdi:
   se una è ancora ambra, quella scheda non è approvata. Per rileggere la posta, la freccia circolare in alto a destra.
 - **Una riga dice «non riuscito».** Il motivo è in cima al giro, in rosso, con che cosa fare.
 
