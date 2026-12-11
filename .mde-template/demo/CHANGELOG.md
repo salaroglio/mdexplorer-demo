@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 2.1.0 — 2026-12-11
+- Città degli agenti, **prova 8, «Chiedi una modifica a giro aperto»**: la scheda del passo nella posta, la mappa del workflow con «sei qui», il passo da vicino, la richiesta di modifica a chi risponde del passo vicino e la modifica che vale subito nel giro in corso.
+- Serve MdExplorer 2026.12.11.8 o più nuovo.
+
 ## 2.0.0 — 2026-12-04
 - La città degli agenti con **il workflow al centro**. Il giro della gara comincia avviando il workflow (l'icona accanto a `citta-degli-agenti/gara/gara.workflow.md`, o «Avvia un workflow» nella posta), con il valore iniziale `portale`; ogni passo arriva «da avviare» a chi risponde del suo agente.
 - Un agente, un lavoro, un prompt: ogni scheda in `.github/agents/` ha il suo «Prompt template» con i parametri, e niente più `skills[]`. L'account manager cerca solo i bandi; la sintesi è di un agente nuovo, `responsabile-offerta`, con il ruolo «Responsabile offerta» in `responsabilita.md`, che decide anche se partecipare.

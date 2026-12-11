@@ -77,4 +77,4 @@ Se nella copia del giro c'è lavoro non salvato, nessuna delle tre parte: MdExpl
 - **«Fondi» e «Tieni» non ci sono.** Il giro è ancora in corso: si chiudono quando è concluso o fermo. «Porta la struttura»
   invece funziona anche a metà giro.
 
-[Indice della sezione](../README.md) · [Prova 6](06-la-sintesi-e-la-tua-decisione.md) · [Torna all'inizio](../../README.md)
+[Indice della sezione](../README.md) · [Prova 6](06-la-sintesi-e-la-tua-decisione.md) · [Prova 8](08-chiedi-una-modifica.md) · [Torna all'inizio](../../README.md)

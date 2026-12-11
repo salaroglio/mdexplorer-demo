@@ -3,9 +3,9 @@ id: demo
 kind: project
 title: "La demo di MdExplorer"
 description: "Un progetto da esplorare: caso studio, grafo del codice, wiki e la città degli agenti che prepara una gara."
-version: 2.0.0
+version: 2.1.0
 requires:
-  mde: 2026.12.06.14
+  mde: 2026.12.11.8
 languages:
   it: { structure: main }
   en: { structure: en }
