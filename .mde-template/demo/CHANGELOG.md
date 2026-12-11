@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 2.1.0 — 2026-12-11
+- Agent city, **trial 8, «Ask for a change while the round is open»**: the step sheet in the mail, the workflow map with «you are here», the step close up, the change request to who answers for the neighbouring step, and the change that applies at once to the round in progress.
+- Requires MdExplorer 2026.12.11.9 or newer.
+
 ## 2.0.0 — 2026-12-08
 - The agent city with **the workflow at the centre**. The tender round starts by starting the workflow (the icon next to `agent-city/tender/tender.workflow.md`, or «Start a workflow» in the mailbox), with the starting value `portal`; each step reaches whoever answers for its agent, ready to start.
 - One agent, one job, one prompt: each card in `.github/agents/` has its own «Prompt template» with its parameters, and no more `skills[]`. The account manager only searches for calls for tenders; the synthesis belongs to a new agent, `offer-lead`, with the role «Offer lead» in `responsibilities.md`, who also decides whether to bid.

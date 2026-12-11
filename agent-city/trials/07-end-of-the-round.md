@@ -77,4 +77,4 @@ If there is unsaved work in the round copy, none of the three goes ahead: MdExpl
 - **«Merge» and «Keep» are not there.** The round is still in progress: they close when it is finished or stopped. «Bring the structure»
   instead works halfway through the round too.
 
-[Section index](../README.md) · [Trial 6](06-the-synthesis-and-your-decision.md) · [Back to the start](../../README.md)
+[Section index](../README.md) · [Trial 6](06-the-synthesis-and-your-decision.md) · [Trial 8](08-ask-for-a-change.md) · [Back to the start](../../README.md)

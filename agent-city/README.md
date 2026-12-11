@@ -48,6 +48,7 @@ the work flows: read it before you start.
 | 5 | [Approve, and the round moves on](trials/05-approve-and-pass-the-work.md) | approve three sheets: after the third one the synthesis is ready to start, with the sheets in its assignment | 8 min |
 | 6 | [The synthesis and your decision](trials/06-the-synthesis-and-your-decision.md) | fix a card halfway through the round, read the synthesis, decide from the round copy | 10 min |
 | 7 | [End of the round](trials/07-end-of-the-round.md) | bring the fixed cards into `main` and keep the round branch as the client's branch | 4 min |
+| 8 | [Ask for a change while the round is open](trials/08-ask-for-a-change.md) | look at the step on the map, ask the neighbouring step for a change and see it apply to the round in progress | 8 min |
 
 ## Before you start
 
