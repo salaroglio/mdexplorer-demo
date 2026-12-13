@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Lavorare nella copia di un agente
 ---
 

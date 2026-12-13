@@ -1,4 +1,5 @@
 ---
+type: Document
 title: "Prova 10: C e C++, letti da un compilatore vero"
 ---
 

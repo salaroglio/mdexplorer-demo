@@ -1,13 +1,15 @@
 ---
+type: Slide
 title: Comitato guida del 23 ottobre
-document_type: slides
-reveal:
-  theme: white
-  config:
-    width: 1280
-    height: 720
-    slideNumber: c/t
-    transition: fade
+mde:
+  document_type: slides
+  reveal:
+    theme: white
+    config:
+      width: 1280
+      height: 720
+      slideNumber: c/t
+      transition: fade
 ---
 
 # Assistente AI per l'help desk

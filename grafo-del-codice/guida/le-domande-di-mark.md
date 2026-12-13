@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Le domande che Mark sa fare
 ---
 

@@ -1,6 +1,8 @@
 ---
+type: Document
 title: Capitolato tecnico – Piattaforma master del Progetto ATLANTE
-author: Nordica Crediti S.p.A. – Patrimonio Destinato
+mde:
+  author: Nordica Crediti S.p.A. – Patrimonio Destinato
 ---
 
 # Capitolato tecnico – Piattaforma master del Progetto ATLANTE

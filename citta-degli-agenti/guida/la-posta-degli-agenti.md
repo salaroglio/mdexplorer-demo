@@ -1,4 +1,5 @@
 ---
+type: Document
 title: La posta degli agenti
 ---
 

@@ -1,4 +1,5 @@
 ---
+type: Document
 title: "Prova 3: chiedi a Mark"
 ---
 

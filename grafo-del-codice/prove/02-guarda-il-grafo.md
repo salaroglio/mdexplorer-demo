@@ -1,4 +1,5 @@
 ---
+type: Document
 title: "Prova 2: guarda il grafo"
 ---
 

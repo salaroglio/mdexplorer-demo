@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Approva, e il giro va avanti
 ---
 

@@ -1,4 +1,5 @@
 ---
+type: Document
 title: "Prova 6: Visual Basic e l'SQL nel codice"
 ---
 

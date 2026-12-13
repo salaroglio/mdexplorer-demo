@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Verifica 2 - la città è accesa
 ---
 

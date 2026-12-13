@@ -1,4 +1,5 @@
 ---
+type: Document
 title: "Prova 4: fai descrivere il codice a Mark"
 ---
 

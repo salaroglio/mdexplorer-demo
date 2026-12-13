@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Word, PDF e sito
 ---
 

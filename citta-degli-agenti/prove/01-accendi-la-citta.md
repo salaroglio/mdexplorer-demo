@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Accendi la città
 ---
 

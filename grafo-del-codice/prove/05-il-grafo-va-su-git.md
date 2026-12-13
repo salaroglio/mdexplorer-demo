@@ -1,4 +1,5 @@
 ---
+type: Document
 title: "Prova 5: il grafo va su Git"
 ---
 

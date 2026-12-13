@@ -1,4 +1,5 @@
 ---
+type: concept
 title: Knowledge Compounding
 kind: concept
 tags: [knowledge-management, principio]

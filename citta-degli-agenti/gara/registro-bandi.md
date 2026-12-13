@@ -1,6 +1,8 @@
 ---
+type: Document
 title: Registro dei bandi di Pentagroup
-author: Ufficio commerciale Pentagroup
+mde:
+  author: Ufficio commerciale Pentagroup
 ---
 
 # Registro dei bandi di Pentagroup

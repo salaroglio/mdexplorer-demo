@@ -1,6 +1,8 @@
 ---
+type: Document
 title: Obiettivi e requisiti del pilota
-author: Giulia Ferraris
+mde:
+  author: Giulia Ferraris
 ---
 
 # Obiettivi e requisiti del pilota

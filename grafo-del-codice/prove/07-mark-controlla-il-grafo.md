@@ -1,4 +1,5 @@
 ---
+type: Document
 title: "Prova 7: Mark controlla il grafo"
 ---
 

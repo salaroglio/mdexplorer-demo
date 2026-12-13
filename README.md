@@ -1,7 +1,9 @@
 ---
+type: Document
 title: MdExplorer, il progetto demo
-author: Mark
 description: Progetto demo di MdExplorer. Una presentazione, dieci prove da fare con le proprie mani, un caso di studio su cui far lavorare l'agente AI, la città degli agenti e il grafo del codice.
+mde:
+  author: Mark
 ---
 
 # MdExplorer, il progetto demo

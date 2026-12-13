@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Nota tecnica - dove finisce il lavoro degli agenti
 ---
 

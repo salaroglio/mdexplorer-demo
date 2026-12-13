@@ -1,6 +1,8 @@
 ---
+type: Document
 title: Architettura dell'assistente
-author: Luca Bianchi
+mde:
+  author: Luca Bianchi
 ---
 
 # Architettura dell'assistente

@@ -1,4 +1,5 @@
 ---
+type: Document
 title: La gara di Nordica
 ---
 

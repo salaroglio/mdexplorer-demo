@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Il grafo del codice
 ---
 

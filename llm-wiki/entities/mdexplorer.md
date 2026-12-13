@@ -1,4 +1,5 @@
 ---
+type: entity
 title: MdExplorer
 kind: entity
 tags: [prodotti, markdown, knowledge-management, electron]

@@ -1,4 +1,5 @@
 ---
+type: concept
 title: RAG vs LLM Wiki
 kind: concept
 tags: [knowledge-management, confronto, rag]

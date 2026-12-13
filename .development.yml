@@ -1,3 +1,4 @@
+# mde-schema: 9
 folders: []
 compatibility:
   mode: mdexplorer
@@ -21,3 +22,7 @@ agentCity:
   ownershipDoc: citta-degli-agenti/gara/responsabilita.md
   workflowDocs:
   - citta-degli-agenti/gara/gara.workflow.md
+okf:
+  enabled: true
+  native: false
+  migrated: true

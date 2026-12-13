@@ -1,3 +1,7 @@
+---
+type: Document
+---
+
 # LLM Wiki — Schema (CLAUDE.md)
 
 Questo file è lo **schema** del wiki: definisce le regole che ogni agente AI (Claude, Copilot, Gemini, locale) **deve seguire** quando aggiorna il wiki. È il contratto tra umano e LLM.

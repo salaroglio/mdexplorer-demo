@@ -1,4 +1,5 @@
 ---
+type: Document
 title: "Prova 9: le pagine web"
 ---
 

@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Il rapporto settimanale, in Visual Basic
 ---
 

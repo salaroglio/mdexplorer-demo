@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Gli asset della presentazione
 ---
 

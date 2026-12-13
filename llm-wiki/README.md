@@ -1,7 +1,9 @@
 ---
+type: Document
 title: LLM Wiki — un Wiki che si auto-mantiene con l'AI
-author: Mark
 description: Demo del pattern LLM Wiki di Andrej Karpathy applicato a un progetto MdExplorer. La conoscenza si accumula nel tempo invece di essere ri-cercata ad ogni domanda.
+mde:
+  author: Mark
 ---
 
 # 🛰️ LLM Wiki con MdExplorer

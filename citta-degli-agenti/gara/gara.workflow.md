@@ -1,7 +1,9 @@
 ---
-mde_type: workflow
+type: Workflow
 title: Come si passano il lavoro
-workflow: gara.workflow.json
+mde:
+  mde_type: workflow
+  workflow: gara.workflow.json
 ---
 
 # Come si passano il lavoro

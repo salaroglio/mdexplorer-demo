@@ -1,4 +1,5 @@
 ---
+type: Document
 title: La sintesi e la tua decisione
 ---
 

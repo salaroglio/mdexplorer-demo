@@ -1,6 +1,8 @@
 ---
+type: Document
 title: Profilo di Pentagroup
-author: Ufficio commerciale Pentagroup
+mde:
+  author: Ufficio commerciale Pentagroup
 ---
 
 # Profilo di Pentagroup

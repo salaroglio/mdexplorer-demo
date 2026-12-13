@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Test scritti in italiano
 ---
 

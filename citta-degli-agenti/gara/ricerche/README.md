@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Le ricerche dei bandi
 ---
 

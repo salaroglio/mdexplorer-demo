@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Le schede della gara
 ---
 

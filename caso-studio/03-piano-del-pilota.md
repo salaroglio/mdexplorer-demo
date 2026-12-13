@@ -1,6 +1,8 @@
 ---
+type: Document
 title: Piano del pilota
-author: Giulia Ferraris
+mde:
+  author: Giulia Ferraris
 ---
 
 # Piano del pilota

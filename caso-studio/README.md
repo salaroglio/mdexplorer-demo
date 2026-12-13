@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Il caso di studio
 ---
 

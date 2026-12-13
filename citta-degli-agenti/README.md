@@ -1,4 +1,5 @@
 ---
+type: Document
 title: La città degli agenti
 ---
 

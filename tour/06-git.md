@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Git senza terminale
 ---
 

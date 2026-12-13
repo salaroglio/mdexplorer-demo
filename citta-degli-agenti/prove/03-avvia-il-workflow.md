@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Avvia il workflow
 ---
 

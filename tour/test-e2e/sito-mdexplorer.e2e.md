@@ -1,9 +1,11 @@
 ---
+type: Test
 title: Il sito di MdExplorer
-e2e:
-  baseUrl: https://www.mdexplorer.net
-  siteMap: mappa-sito-mdexplorer.md
-  artifacts: sito-mdexplorer.e2e/
+mde:
+  e2e:
+    baseUrl: https://www.mdexplorer.net
+    siteMap: mappa-sito-mdexplorer.md
+    artifacts: sito-mdexplorer.e2e/
 ---
 # Il sito di MdExplorer
 

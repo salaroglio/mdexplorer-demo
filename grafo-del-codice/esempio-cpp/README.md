@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Il motore delle priorità, in C e C++
 ---
 

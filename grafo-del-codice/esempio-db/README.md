@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Il database dell'help desk, in PL/SQL
 ---
 

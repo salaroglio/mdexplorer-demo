@@ -1,6 +1,8 @@
 ---
+type: Document
 title: Verbale del comitato guida, 18 settembre 2026
-author: Giulia Ferraris
+mde:
+  author: Giulia Ferraris
 ---
 
 # Verbale del comitato guida, 18 settembre 2026

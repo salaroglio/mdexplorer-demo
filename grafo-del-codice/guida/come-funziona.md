@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Come funziona il grafo del codice
 ---
 

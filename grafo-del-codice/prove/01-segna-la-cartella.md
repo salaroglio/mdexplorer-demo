@@ -1,4 +1,5 @@
 ---
+type: Document
 title: "Prova 1: segna la cartella"
 ---
 

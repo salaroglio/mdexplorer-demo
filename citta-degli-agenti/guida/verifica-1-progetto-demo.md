@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Verifica 1 - il progetto demo è aperto
 ---
 

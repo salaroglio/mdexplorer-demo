@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Verifica 3 - i cinque agenti sono abilitati
 ---
 

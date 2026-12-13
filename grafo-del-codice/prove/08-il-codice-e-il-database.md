@@ -1,4 +1,5 @@
 ---
+type: Document
 title: "Prova 8: il codice e il database"
 ---
 

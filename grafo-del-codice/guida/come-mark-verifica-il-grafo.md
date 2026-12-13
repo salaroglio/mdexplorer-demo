@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Come Mark verifica il grafo
 ---
 

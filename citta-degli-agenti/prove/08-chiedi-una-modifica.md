@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Chiedi una modifica a giro aperto
 ---
 

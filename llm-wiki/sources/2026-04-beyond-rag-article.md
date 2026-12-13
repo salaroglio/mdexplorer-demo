@@ -1,5 +1,6 @@
 ---
-title: "Beyond RAG: come l'LLM Wiki di Karpathy costruisce conoscenza che si accumula" — Plaban Nayak
+type: source
+title: '"Beyond RAG: come l''LLM Wiki di Karpathy costruisce conoscenza che si accumula" — Plaban Nayak'
 kind: source
 tags: [articolo, plaban-nayak, llm-wiki, rag, divulgazione]
 last_updated: 2026-05-10

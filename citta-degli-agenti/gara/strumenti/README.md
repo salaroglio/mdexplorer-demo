@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Strumenti della gara
 ---
 

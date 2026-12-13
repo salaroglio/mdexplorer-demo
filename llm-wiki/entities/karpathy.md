@@ -1,4 +1,5 @@
 ---
+type: entity
 title: Andrej Karpathy
 kind: entity
 tags: [persone, ricerca-ai, openai, tesla]
