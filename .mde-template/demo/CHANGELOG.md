@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 2.2.0 — 2026-12-13
+- The project is in the **Open Knowledge Format** (OKF): every document opens with `type`, and MdExplorer's keys (author, document type, slide settings, test steps) live under `mde:`. The «OKF» tab of the project settings checks it: 87 conformant documents out of 87.
+- The wiki (`llm-wiki/`) uses `index.md` and `log.md` in OKF's format: the index without front matter, the journal with one heading per day. The pages declare their type with `type` instead of `kind`; the rules in `llm-wiki/CLAUDE.md` follow.
+- README: the section «The documents speak OKF».
+
 ## 2.1.0 — 2026-12-11
 - Agent city, **trial 8, «Ask for a change while the round is open»**: the step sheet in the mail, the workflow map with «you are here», the step close up, the change request to who answers for the neighbouring step, and the change that applies at once to the round in progress.
 - Requires MdExplorer 2026.12.11.9 or newer.
