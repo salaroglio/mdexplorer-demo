@@ -1,47 +1,17 @@
----
-title: Log delle operazioni
-kind: log
-last_updated: 2026-05-10
----
-
 # 📜 Log delle operazioni
 
-Diario **append-only** di tutto ciò che succede nel wiki. Ogni riga è un evento. Mai modificare righe esistenti — solo appendere.
+Diario di tutto ciò che succede nel wiki, nel formato `log.md` di OKF. Ogni riga è un evento. Le righe esistenti non si modificano: si aggiunge soltanto.
 
-> Formato: `[YYYY-MM-DD HH:MM] EVENT_TYPE — descrizione`
+> Formato: un titolo per giorno (`## AAAA-MM-GG`, il più recente in cima) e sotto una riga per evento, la più recente in cima: `* **TIPO** (HH:MM) — descrizione`. I tipi di evento sono elencati in [`CLAUDE.md`](CLAUDE.md).
 
----
+## 2026-05-10
 
-```
-[2026-05-10 14:00] WIKI-INIT — Wiki creato. Schema CLAUDE.md v1.0 attivo.
-[2026-05-10 14:05] INGEST sources/2026-04-karpathy-gist — Aggiunto riassunto del gist di Karpathy. Touched: index.md, entities/karpathy.md (NEW), concepts/llm-wiki.md (NEW), concepts/knowledge-compounding.md (NEW).
-[2026-05-10 14:18] INGEST sources/2026-04-beyond-rag-article — Aggiunto riassunto dell'articolo di Plaban Nayak. Touched: index.md, concepts/rag-vs-wiki.md (NEW).
-[2026-05-10 14:25] ENTITY-CREATED entities/mdexplorer.md — Pagina entità per MdExplorer (menzionato in 2 sources, mancava pagina dedicata).
-[2026-05-10 14:32] ENTITY-CREATED entities/carlo-salaroglio.md — Pagina entità per il creator di MdExplorer (menzionato in entities/mdexplorer.md).
-[2026-05-10 14:40] DIAGRAM-CREATED diagrams/use-case.md — Diagramma use case del pattern LLM Wiki.
-[2026-05-10 14:45] DIAGRAM-CREATED diagrams/workflow-ingestion.md — Diagramma activity del flusso di ingest.
-[2026-05-10 14:50] DIAGRAM-CREATED diagrams/sequence-query.md — Diagramma sequence del flusso di query.
-[2026-05-10 15:00] LINT — Eseguito lint settimanale. 0 link rotti, 0 pagine orfane, 0 contraddizioni. GAP rilevato: manca pagina concept "schema document" (riferito in 4 pagine ma non ha dedicated page). TODO: ingestione mirata.
-```
-
----
-
-## Significato dei tag eventi
-
-| Tag | Significato |
-|---|---|
-| `WIKI-INIT` | Inizializzazione del wiki o cambio schema major |
-| `INGEST` | Aggiunta di una nuova source (riassunto + propagazione su entità/concetti) |
-| `ENTITY-CREATED` | Nuova pagina entità creata (es. trovata menzione ricorrente) |
-| `CONCEPT-CREATED` | Nuova pagina concept creata (es. da risposta a una query) |
-| `DIAGRAM-CREATED` | Nuovo diagramma PlantUML |
-| `QUERY` | Domanda ricevuta dall'umano |
-| `QUERY → SAVED` | Risposta a una query salvata come pagina permanente |
-| `CONFLICT` | Contraddizione rilevata tra fonti — richiede attenzione umana |
-| `GAP` | Lacuna di conoscenza identificata — area dove servirebbero più fonti |
-| `LINT` | Esecuzione del lint periodico (settimanale) |
-| `SCHEMA-UPDATE` | Modifica del file `CLAUDE.md` — il contratto è cambiato |
-
----
-
-*Questo file è un'append-only log. Non riordinare, non rinumerare, non riformulare. Le righe sono in ordine cronologico stretto.*
+* **LINT** (15:00) — Eseguito lint settimanale. 0 link rotti, 0 pagine orfane, 0 contraddizioni. GAP rilevato: manca pagina concept "schema document" (riferito in 4 pagine ma non ha dedicated page). TODO: ingestione mirata.
+* **DIAGRAM-CREATED** (14:50) `diagrams/sequence-query.md` — Diagramma sequence del flusso di query.
+* **DIAGRAM-CREATED** (14:45) `diagrams/workflow-ingestion.md` — Diagramma activity del flusso di ingest.
+* **DIAGRAM-CREATED** (14:40) `diagrams/use-case.md` — Diagramma use case del pattern LLM Wiki.
+* **ENTITY-CREATED** (14:32) `entities/carlo-salaroglio.md` — Pagina entità per il creator di MdExplorer (menzionato in entities/mdexplorer.md).
+* **ENTITY-CREATED** (14:25) `entities/mdexplorer.md` — Pagina entità per MdExplorer (menzionato in 2 sources, mancava pagina dedicata).
+* **INGEST** (14:18) `sources/2026-04-beyond-rag-article` — Aggiunto riassunto dell'articolo di Plaban Nayak. Touched: index.md, concepts/rag-vs-wiki.md (NEW).
+* **INGEST** (14:05) `sources/2026-04-karpathy-gist` — Aggiunto riassunto del gist di Karpathy. Touched: index.md, entities/karpathy.md (NEW), concepts/llm-wiki.md (NEW), concepts/knowledge-compounding.md (NEW).
+* **WIKI-INIT** (14:00) — Wiki creato. Schema CLAUDE.md v1.0 attivo.

@@ -1,7 +1,6 @@
 ---
 type: source
 title: '"Beyond RAG: come l''LLM Wiki di Karpathy costruisce conoscenza che si accumula" — Plaban Nayak'
-kind: source
 tags: [articolo, plaban-nayak, llm-wiki, rag, divulgazione]
 last_updated: 2026-05-10
 source_url: https://levelup.gitconnected.com/beyond-rag-how-andrej-karpathys-llm-wiki-pattern-builds-knowledge-that-actually-compounds-31a08528665e

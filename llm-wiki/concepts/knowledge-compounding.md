@@ -1,7 +1,6 @@
 ---
 type: concept
 title: Knowledge Compounding
-kind: concept
 tags: [knowledge-management, principio]
 last_updated: 2026-05-10
 ---

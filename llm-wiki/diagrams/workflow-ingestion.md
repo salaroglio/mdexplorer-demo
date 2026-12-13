@@ -1,7 +1,6 @@
 ---
 type: diagram
 title: Workflow di ingest di una nuova source
-kind: diagram
 diagram_type: activity
 last_updated: 2026-05-10
 ---

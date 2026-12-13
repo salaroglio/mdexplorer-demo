@@ -1,9 +1,3 @@
----
-title: Indice del wiki
-kind: index
-last_updated: 2026-05-10
----
-
 # 📚 Indice del wiki
 
 Catalogo orientato al contenuto. Una riga per pagina, raggruppato per categoria.

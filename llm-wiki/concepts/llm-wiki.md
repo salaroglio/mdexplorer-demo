@@ -1,7 +1,6 @@
 ---
 type: concept
 title: LLM Wiki
-kind: concept
 tags: [knowledge-management, ai-agents, pattern, karpathy]
 last_updated: 2026-05-10
 ---

@@ -1,7 +1,6 @@
 ---
 type: concept
 title: RAG vs LLM Wiki
-kind: concept
 tags: [knowledge-management, confronto, rag]
 last_updated: 2026-05-10
 ---

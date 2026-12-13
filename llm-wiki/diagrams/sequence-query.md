@@ -1,7 +1,6 @@
 ---
 type: diagram
 title: Sequence di una query (domanda → risposta → nuova pagina)
-kind: diagram
 diagram_type: sequence
 last_updated: 2026-05-10
 ---
