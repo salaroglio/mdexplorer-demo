@@ -1,9 +1,3 @@
----
-title: Wiki index
-kind: index
-last_updated: 2026-05-10
----
-
 # 📚 Wiki index
 
 Content-oriented catalogue. One line per page, grouped by category.

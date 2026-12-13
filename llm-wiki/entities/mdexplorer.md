@@ -1,7 +1,6 @@
 ---
 type: entity
 title: MdExplorer
-kind: entity
 tags: [products, markdown, knowledge-management, electron]
 last_updated: 2026-05-10
 ---

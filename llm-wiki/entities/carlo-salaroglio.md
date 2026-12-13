@@ -1,7 +1,6 @@
 ---
 type: entity
 title: Carlo Salaroglio
-kind: entity
 tags: [people, developers, italy, creator]
 last_updated: 2026-05-10
 ---

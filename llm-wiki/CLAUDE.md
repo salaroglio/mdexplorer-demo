@@ -22,13 +22,13 @@ Every useful answer becomes a new page or updates existing pages, **so that the 
 | `concepts/` | Concept pages (ideas, patterns, techniques) | `concept-name.md` (kebab-case) |
 | `diagrams/` | PlantUML diagrams that illustrate the domain | `description-type.md` |
 | `index.md` | Browsable catalogue, one line per page, grouped by category | (single file) |
-| `log.md` | Append-only journal of all operations | (single file) |
+| `log.md` | Journal of all operations, one heading per day | (single file) |
 
 ## 🧾 Rules for page files
 
 Every page (`sources/`, `entities/`, `concepts/`) **must have**:
 
-1. **YAML front matter** with the fields: `title`, `kind` (`source`/`entity`/`concept`), `tags` (list), `last_updated` (ISO date)
+1. **YAML front matter** with the fields: `type` first (`source`/`entity`/`concept`/`diagram`, as OKF asks), `title`, `tags` (list), `last_updated` (ISO date). `index.md` and `log.md` have no front matter: they are the two files OKF reserves for the index and the journal
 2. **A "Summary" section** at the top — 2-4 lines that explain what the thing is
 3. **A "Key points" section** — a bullet list of independent statements, each with `[source: source-id#anchor]`
 4. **A "See also" section** — links to related entities and concepts (`[[entities/name]]` or `[concepts/name](concepts/name.md)`)
@@ -42,8 +42,8 @@ When the human adds a new document to `sources/raw/` (PDF file, link, transcript
 2. Identify the **new or updated entities** → create/update `entities/*.md`
 3. Identify the **new or updated concepts** → create/update `concepts/*.md`
 4. Add all the touched pages to `index.md` (under the right category)
-5. Append one line to `log.md`:
-   `[YYYY-MM-DD HH:MM] INGEST sources/<id> → touched: <file list>`
+5. Add one line to `log.md`, at the top of today's heading (`## YYYY-MM-DD`; if it is missing, create it above the others):
+   `* **INGEST** (HH:MM) `sources/<id>` — touched: <file list>`
 6. If you find a **contradiction** with existing pages, do NOT overwrite: add a note
    `> ⚠️ Contradiction with [page X]: ...` and log it in `log.md` as `CONFLICT`
 7. Show the human a **short diff** of the touched files and wait for approval before committing
@@ -70,7 +70,7 @@ Once a week the human runs a **lint** on the wiki. The LLM must:
 3. Find unresolved **contradictions** between pages
 4. Find **claims without a source** (bullets without `[source: ...]`)
 5. Suggest **missing pages** (entities mentioned many times but without a dedicated page)
-6. Output: a markdown report in `log.md` under the section `# Lint YYYY-MM-DD`
+6. Output: one line `* **LINT** (HH:MM) — <outcome>` in `log.md`, under the day of the lint
 
 ## 🎨 Writing style
 
@@ -83,10 +83,26 @@ Once a week the human runs a **lint** on the wiki. The LLM must:
 ## 🚫 What NOT to do
 
 - Do not delete content in `sources/raw/` (it is **immutable**)
-- Do not change `log.md` except by appending (never edit old lines)
+- Do not change `log.md` except by adding lines (never edit old lines)
 - Do not invent sources — if you have no source, write `[source: TODO]` and log it in `log.md`
 - Do not create new folders without updating this `CLAUDE.md` first
 
+## Event types of the journal
+
+| Tag | Meaning |
+|---|---|
+| `WIKI-INIT` | Initialization of the wiki or major schema change |
+| `INGEST` | A new source was added (summary + propagation to entities/concepts) |
+| `ENTITY-CREATED` | New entity page created (e.g. a recurring mention was found) |
+| `CONCEPT-CREATED` | New concept page created (e.g. from the answer to a query) |
+| `DIAGRAM-CREATED` | New PlantUML diagram |
+| `QUERY` | Question received from the human |
+| `QUERY → SAVED` | Answer to a query saved as a permanent page |
+| `CONFLICT` | Contradiction found between sources — needs human attention |
+| `GAP` | Knowledge gap identified — an area where more sources would be needed |
+| `LINT` | Run of the periodic (weekly) lint |
+| `SCHEMA-UPDATE` | Change to the `CLAUDE.md` file — the contract has changed |
+
 ---
 
-*Schema version 1.0 — 2026-05-10. When you update this file, append one line to `log.md`: `SCHEMA-UPDATE: <description>`.*
+*Schema version 1.0 — 2026-05-10. When you update this file, add one line to `log.md`: `* **SCHEMA-UPDATE** (HH:MM) — <description>`.*

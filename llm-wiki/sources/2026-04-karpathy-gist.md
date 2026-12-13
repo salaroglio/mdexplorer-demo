@@ -1,7 +1,6 @@
 ---
 type: source
 title: Karpathy gist on LLM Wiki (April 2026)
-kind: source
 tags: [karpathy, llm-wiki, primary-source]
 last_updated: 2026-05-10
 source_url: https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f
