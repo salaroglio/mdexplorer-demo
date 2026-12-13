@@ -67,6 +67,20 @@ Nei documenti sono nascoste **tre incongruenze**: chiedi a MarkAgent di trovarle
 La cartella [llm-wiki](llm-wiki/README.md) mostra un altro modo di usare un progetto MdExplorer: un wiki che
 un agente AI tiene aggiornato, secondo lo schema proposto da Andrej Karpathy.
 
+## I documenti parlano OKF
+
+Tutti i documenti di questo progetto sono nell'**Open Knowledge Format** (OKF), il formato aperto proposto da
+Google per dare agli agenti AI la conoscenza di un'organizzazione: una cartella di file markdown, ognuno con
+i suoi metadati in testa e il suo `type`. Qualunque strumento che legge OKF li capisce senza MdExplorer.
+
+- Apri un documento: la fascia sopra il testo dice il tipo, l'autore e, dove ci sono, lo stato e la scadenza.
+- Il pulsante con l'etichetta nella barra degli strumenti cambia tipo, stato, descrizione e tag.
+- In «Impostazioni del progetto», scheda «OKF», «Verifica» controlla tutti i documenti in un colpo.
+
+Le chiavi di MdExplorer (l'autore, il tipo di documento, le impostazioni delle slide) stanno sotto `mde:`,
+così non si confondono con quelle di OKF. Il [wiki](llm-wiki/README.md) usa anche `index.md` e `log.md`,
+i due file che OKF riserva all'indice e al diario di una cartella.
+
 ## Come è fatto questo progetto
 
 ```plantuml
