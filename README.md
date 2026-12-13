@@ -67,6 +67,20 @@ The folder holds the requirements, the architecture, the plan, the minutes of a 
 The [llm-wiki](llm-wiki/README.md) folder shows another way to use an MdExplorer project: a wiki that an AI
 agent keeps up to date, following the pattern proposed by Andrej Karpathy.
 
+## The documents speak OKF
+
+Every document of this project is in the **Open Knowledge Format** (OKF), the open format proposed by Google
+to give AI agents the knowledge of an organisation: a folder of markdown files, each with its front matter
+and its `type`. Any tool that reads OKF understands them without MdExplorer.
+
+- Open a document: the strip above the text shows its type, its author and, where present, status and expiry.
+- The tag button in the toolbar changes type, status, description and tags.
+- In «Project settings», tab «OKF», «Check» verifies every document at once.
+
+MdExplorer's own keys (the author, the document type, the slide settings) live under `mde:`, so they never
+mix with OKF's. The [wiki](llm-wiki/README.md) also uses `index.md` and `log.md`, the two files OKF reserves
+for the index and the journal of a folder.
+
 ## How this project is laid out
 
 ```plantuml
