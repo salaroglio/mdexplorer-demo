@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 2.2.0 — 2026-12-13
+- Il progetto è nell'**Open Knowledge Format** (OKF): ogni documento apre con `type`, e le chiavi di MdExplorer (autore, tipo di documento, impostazioni delle slide, step dei test) stanno sotto `mde:`. La scheda «OKF» delle impostazioni del progetto lo verifica: 87 documenti conformi su 87.
+- Il wiki (`llm-wiki/`) usa `index.md` e `log.md` nel formato di OKF: l'indice senza metadati, il diario con un titolo per giorno. Le pagine dichiarano il tipo con `type` al posto di `kind`; le regole in `llm-wiki/CLAUDE.md` seguono.
+- README: la sezione «I documenti parlano OKF».
+
 ## 2.1.0 — 2026-12-11
 - Città degli agenti, **prova 8, «Chiedi una modifica a giro aperto»**: la scheda dello step nella posta, la mappa del workflow con «sei qui», lo step da vicino, la richiesta di modifica a chi risponde dello step vicino e la modifica che vale subito nel giro in corso.
 - Serve MdExplorer 2026.12.11.9 o più nuovo.
