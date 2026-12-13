@@ -1,6 +1,8 @@
 ---
+type: Document
 title: Goals and requirements of the pilot
-author: Giulia Ferraris
+mde:
+  author: Giulia Ferraris
 ---
 
 # Goals and requirements of the pilot

@@ -1,4 +1,5 @@
 ---
+type: Document
 title: How Mark checks the graph
 ---
 

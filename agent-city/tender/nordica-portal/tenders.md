@@ -1,6 +1,8 @@
 ---
+type: Document
 title: Nordica Crediti procedures – supplier area
-author: Nordica Crediti S.p.A.
+mde:
+  author: Nordica Crediti S.p.A.
 ---
 
 # Nordica Crediti procedures

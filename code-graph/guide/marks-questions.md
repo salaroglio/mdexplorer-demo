@@ -1,4 +1,5 @@
 ---
+type: Document
 title: The questions Mark can answer
 ---
 

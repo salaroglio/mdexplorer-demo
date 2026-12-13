@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Check 2 - the city is on
 ---
 

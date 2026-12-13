@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Enable the agents
 ---
 

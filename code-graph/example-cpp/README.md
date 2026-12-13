@@ -1,4 +1,5 @@
 ---
+type: Document
 title: The priority engine, in C and C++
 ---
 

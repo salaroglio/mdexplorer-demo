@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Approve, and the round moves on
 ---
 

@@ -1,4 +1,5 @@
 ---
+type: entity
 title: Carlo Salaroglio
 kind: entity
 tags: [people, developers, italy, creator]

@@ -1,3 +1,4 @@
+# mde-schema: 9
 folders: []
 compatibility:
   mode: mdexplorer
@@ -21,3 +22,7 @@ agentCity:
   ownershipDoc: agent-city/tender/responsibilities.md
   workflowDocs:
   - agent-city/tender/tender.workflow.md
+okf:
+  enabled: true
+  native: false
+  migrated: true

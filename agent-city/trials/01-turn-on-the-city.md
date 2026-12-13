@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Turn on the city
 ---
 

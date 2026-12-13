@@ -1,4 +1,5 @@
 ---
+type: Document
 title: How the code graph works
 ---
 

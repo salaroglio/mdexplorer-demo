@@ -1,4 +1,5 @@
 ---
+type: Document
 title: "Technical note: Fuseki, Java, the grammars and the compiler"
 ---
 

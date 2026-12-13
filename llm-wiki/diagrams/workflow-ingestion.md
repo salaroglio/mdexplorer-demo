@@ -1,4 +1,5 @@
 ---
+type: diagram
 title: Ingest workflow of a new source
 kind: diagram
 diagram_type: activity

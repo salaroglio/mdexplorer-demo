@@ -1,7 +1,9 @@
 ---
+type: Document
 title: MdExplorer, the demo project
-author: Mark
 description: The demo project of MdExplorer. A presentation, ten things to try with your own hands, and a case study for the AI agent to work on.
+mde:
+  author: Mark
 ---
 
 # MdExplorer, the demo project

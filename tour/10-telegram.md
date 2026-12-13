@@ -1,4 +1,5 @@
 ---
+type: Document
 title: The Telegram remote control
 ---
 

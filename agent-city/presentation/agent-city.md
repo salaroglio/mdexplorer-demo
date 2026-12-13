@@ -1,14 +1,16 @@
 ---
+type: Slide
 title: One assistant for every person
-document_type: slides
-reveal:
-  theme: white
-  config:
-    width: 1280
-    height: 720
-    slideNumber: c/t
-    transition: fade
-    pdfSeparateFragments: false
+mde:
+  document_type: slides
+  reveal:
+    theme: white
+    config:
+      width: 1280
+      height: 720
+      slideNumber: c/t
+      transition: fade
+      pdfSeparateFragments: false
 ---
 
 <!-- .slide: data-background-color="#0a1322" data-background-image="assets/citta-sfondo.svg" -->

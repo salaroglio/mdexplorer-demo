@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Ask for a change while the round is open
 ---
 

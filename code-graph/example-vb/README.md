@@ -1,4 +1,5 @@
 ---
+type: Document
 title: The weekly report, in Visual Basic
 ---
 

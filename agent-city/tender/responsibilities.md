@@ -1,6 +1,8 @@
 ---
-mde_type: ownership
+type: Ownership
 title: Who answers for which agent
+mde:
+  mde_type: ownership
 ---
 
 # Who answers for which agent

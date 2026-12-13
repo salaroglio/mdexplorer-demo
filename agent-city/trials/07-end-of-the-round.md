@@ -1,4 +1,5 @@
 ---
+type: Document
 title: End of the round
 ---
 

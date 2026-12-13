@@ -1,4 +1,5 @@
 ---
+type: Document
 title: "Trial 10: C and C++, read by a real compiler"
 ---
 

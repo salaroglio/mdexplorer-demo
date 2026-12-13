@@ -1,6 +1,8 @@
 ---
+type: Document
 title: Pilot plan
-author: Giulia Ferraris
+mde:
+  author: Giulia Ferraris
 ---
 
 # Pilot plan

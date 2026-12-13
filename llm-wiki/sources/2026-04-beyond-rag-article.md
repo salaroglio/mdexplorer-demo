@@ -1,5 +1,6 @@
 ---
-title: "Beyond RAG: How Andrej Karpathy's LLM Wiki Pattern Builds Knowledge That Actually Compounds" — Plaban Nayak
+type: source
+title: '"Beyond RAG: How Andrej Karpathy''s LLM Wiki Pattern Builds Knowledge That Actually Compounds" — Plaban Nayak'
 kind: source
 tags: [article, plaban-nayak, llm-wiki, rag, explainer]
 last_updated: 2026-05-10

@@ -1,4 +1,5 @@
 ---
+type: Document
 title: The help desk web pages, in Web Forms
 ---
 

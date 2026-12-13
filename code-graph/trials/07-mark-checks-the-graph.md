@@ -1,4 +1,5 @@
 ---
+type: Document
 title: "Trial 7: Mark checks the graph"
 ---
 

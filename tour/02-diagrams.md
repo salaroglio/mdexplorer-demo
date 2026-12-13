@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Diagrams that answer
 ---
 

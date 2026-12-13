@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Check 3 - the five agents are enabled
 ---
 

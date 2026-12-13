@@ -1,6 +1,8 @@
 ---
+type: Document
 title: Minutes of the steering committee, 18 September 2026
-author: Giulia Ferraris
+mde:
+  author: Giulia Ferraris
 ---
 
 # Minutes of the steering committee, 18 September 2026

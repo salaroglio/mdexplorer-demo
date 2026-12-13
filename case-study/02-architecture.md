@@ -1,6 +1,8 @@
 ---
+type: Document
 title: Architecture of the assistant
-author: Luca Bianchi
+mde:
+  author: Luca Bianchi
 ---
 
 # Architecture of the assistant

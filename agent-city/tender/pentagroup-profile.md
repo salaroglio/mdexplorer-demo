@@ -1,6 +1,8 @@
 ---
+type: Document
 title: Pentagroup profile
-author: Pentagroup sales office
+mde:
+  author: Pentagroup sales office
 ---
 
 # Pentagroup profile

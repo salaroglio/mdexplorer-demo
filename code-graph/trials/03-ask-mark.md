@@ -1,4 +1,5 @@
 ---
+type: Document
 title: "Trial 3: ask Mark"
 ---
 

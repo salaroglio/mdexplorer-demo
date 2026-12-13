@@ -1,6 +1,8 @@
 ---
+type: Document
 title: Technical specification – Master platform of the ATLANTE project
-author: Nordica Crediti S.p.A. – Ring-fenced Fund
+mde:
+  author: Nordica Crediti S.p.A. – Ring-fenced Fund
 ---
 
 # Technical specification – Master platform of the ATLANTE project

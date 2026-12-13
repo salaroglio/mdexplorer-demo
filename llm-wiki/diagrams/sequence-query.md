@@ -1,4 +1,5 @@
 ---
+type: diagram
 title: Sequence of a query (question → answer → new page)
 kind: diagram
 diagram_type: sequence

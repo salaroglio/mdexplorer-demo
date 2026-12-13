@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Tests written in plain language
 ---
 

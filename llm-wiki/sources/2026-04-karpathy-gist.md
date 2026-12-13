@@ -1,4 +1,5 @@
 ---
+type: source
 title: Karpathy gist on LLM Wiki (April 2026)
 kind: source
 tags: [karpathy, llm-wiki, primary-source]

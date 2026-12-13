@@ -1,4 +1,5 @@
 ---
+type: Document
 title: "Trial 2: look at the graph"
 ---
 

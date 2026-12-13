@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Technical note - where the agents' work ends up
 ---
 

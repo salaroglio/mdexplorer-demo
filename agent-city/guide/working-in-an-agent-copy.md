@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Working in an agent copy
 ---
 

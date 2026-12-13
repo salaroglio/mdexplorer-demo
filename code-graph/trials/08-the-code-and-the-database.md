@@ -1,4 +1,5 @@
 ---
+type: Document
 title: "Trial 8: the code and the database"
 ---
 

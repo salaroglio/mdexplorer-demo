@@ -1,4 +1,5 @@
 ---
+type: Document
 title: The synthesis and your decision
 ---
 

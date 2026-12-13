@@ -1,4 +1,5 @@
 ---
+type: diagram
 title: LLM Wiki use case
 kind: diagram
 diagram_type: use-case

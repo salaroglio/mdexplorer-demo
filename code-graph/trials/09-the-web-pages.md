@@ -1,4 +1,5 @@
 ---
+type: Document
 title: "Trial 9: the web pages"
 ---
 

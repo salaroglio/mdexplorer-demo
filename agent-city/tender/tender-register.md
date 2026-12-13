@@ -1,6 +1,8 @@
 ---
+type: Document
 title: Pentagroup tender register
-author: Pentagroup sales office
+mde:
+  author: Pentagroup sales office
 ---
 
 # Pentagroup tender register

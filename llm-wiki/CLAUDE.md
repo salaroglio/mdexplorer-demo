@@ -1,3 +1,7 @@
+---
+type: Document
+---
+
 # LLM Wiki — Schema (CLAUDE.md)
 
 This file is the **schema** of the wiki: it defines the rules that every AI agent (Claude Code, GitHub Copilot, opencode) **must follow** when it updates the wiki. It is the contract between the human and the LLM.

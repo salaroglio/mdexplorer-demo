@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Start the round and read the sheets
 ---
 

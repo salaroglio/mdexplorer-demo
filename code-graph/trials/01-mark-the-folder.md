@@ -1,4 +1,5 @@
 ---
+type: Document
 title: "Trial 1: mark the folder"
 ---
 

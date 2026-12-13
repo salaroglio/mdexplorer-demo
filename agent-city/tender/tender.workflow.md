@@ -1,7 +1,9 @@
 ---
-mde_type: workflow
+type: Workflow
 title: How they pass the work
-workflow: tender.workflow.json
+mde:
+  mde_type: workflow
+  workflow: tender.workflow.json
 ---
 
 # How they pass the work

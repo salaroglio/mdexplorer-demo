@@ -1,4 +1,5 @@
 ---
+type: Document
 title: "Trial 6: Visual Basic and the SQL in the code"
 ---
 

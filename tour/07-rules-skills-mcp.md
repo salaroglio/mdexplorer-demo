@@ -1,4 +1,5 @@
 ---
+type: Document
 title: Rules, skills and MCP
 ---
 

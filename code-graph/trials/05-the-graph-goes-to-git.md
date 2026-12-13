@@ -1,4 +1,5 @@
 ---
+type: Document
 title: "Trial 5: the graph goes to Git"
 ---
 

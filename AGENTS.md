@@ -1,3 +1,7 @@
+---
+type: Document
+---
+
 # Project instructions
 
 This is the demo project of MdExplorer. Whoever is talking to you is trying it out: help them see what can be done.
