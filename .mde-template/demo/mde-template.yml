@@ -5,7 +5,7 @@ title: "The MdExplorer demo"
 description: "A project to explore: case study, code graph, wiki and the agent city preparing a tender."
 version: 2.2.0
 requires:
-  mde: 2026.12.11.9
+  mde: 2026.12.13.9
 languages:
   it: { structure: main }
   en: { structure: en }
