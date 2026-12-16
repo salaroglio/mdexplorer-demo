@@ -11,15 +11,18 @@
     },
     "codice": {
       "description": "il codice del bando su cui si fa il giro, scelto con «Avvia il giro»",
-      "from": "ricerca.avvia-giro"
+      "from": "ricerca.avvia-giro",
+      "type": "text"
     },
     "capitolato": {
       "description": "il documento di gara che l'account manager ha scaricato dal portale per quel bando",
-      "from": "ricerca.avvia-giro"
+      "from": "ricerca.avvia-giro",
+      "type": "file"
     },
     "ricerca": {
       "description": "la ricerca dell'account manager, con la domanda che lascia a ciascun responsabile",
-      "from": "ricerca.avvia-giro"
+      "from": "ricerca.avvia-giro",
+      "type": "file"
     }
   },
   "steps": [

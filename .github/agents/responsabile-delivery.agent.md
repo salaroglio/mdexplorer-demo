@@ -99,10 +99,10 @@ Ogni affermazione cita la **sezione** del documento di gara: la persona deve pot
 ## Parameters
 
 ```params
-# @param CODICE — il codice del bando
+# @param CODICE — il codice del bando, type: text
 # @param CAPITOLATO — il documento di gara, type: file
 # @param RICERCA — la ricerca sui bandi, con la domanda per il tuo criterio, type: file
-# @param CRITERIO — il criterio di valutazione che ti spetta
+# @param CRITERIO — il criterio di valutazione che ti spetta, type: text
 ```
 
 ## Task
