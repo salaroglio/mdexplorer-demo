@@ -101,9 +101,9 @@ Ogni dato cita la scheda da cui viene.
 ## Parameters
 
 ```params
-# @param CODICE — il codice del bando
+# @param CODICE — il codice del bando, type: text
 # @param RICERCA — la ricerca sui bandi, con i criteri 1 e 5, type: file
-# @param SCHEDE — le schede approvate, con i criteri 2, 3 e 4
+# @param SCHEDE — le schede approvate, con i criteri 2, 3 e 4, type: files
 ```
 
 ## Task
