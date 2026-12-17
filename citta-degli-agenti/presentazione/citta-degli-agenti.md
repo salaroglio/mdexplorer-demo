@@ -265,10 +265,10 @@ Il sito dei bandi è un file di esempio: nel demo <b>simula</b> quello del commi
 
 Note:
 Il primo assistente fa il lavoro noioso: guardare ogni giorno cosa c'è di nuovo. Scarta due procedure con un motivo che si può
-controllare (una è fuori dall'attività, una ha pochi giorni per rispondere) e ne propone una. Per quella scarica il documento di
-gara: non lo ricopia lui, lancia il programma `gara/strumenti/scarica-documento-di-gara.mjs`, che lo copia identico. Nella
-ricerca lascia una domanda a ciascun responsabile, sul criterio che tocca a lui. Da approvare arrivano due file: la ricerca e il
-documento di gara. Non avvia niente: aspetta te.
+controllare (una è fuori dall'attività, una ha pochi giorni per rispondere) e ne propone una. Nella ricerca lascia una domanda a
+ciascun responsabile, sul criterio che tocca a lui. Da approvare arriva la ricerca. Non avvia niente: aspetta te. Il documento di
+gara non lo scarica lui: quando premi «Avvia il giro», il workflow esegue il programma `gara/strumenti/scarica-documento-di-gara.mjs`,
+isolato, che lo copia identico. L'agente decide, il programma esegue.
 Onestà: il sito è un file nel progetto, in azienda l'assistente lo leggerebbe con uno strumento di navigazione.
 
 ---
@@ -297,9 +297,10 @@ Onestà: il sito è un file nel progetto, in azienda l'assistente lo leggerebbe 
 Note:
 Un pulsante sotto il messaggio, con scritto che cosa succede: è il tuo gesto, e si apre solo dopo che hai approvato la ricerca.
 L'assistente dell'account manager non si sveglia e non incarica nessuno: MdExplorer legge nel workflow che questo pulsante fa
-partire le tre schede, e le mette «da avviare» nella posta di chi ne risponde. Ognuno la avvia quando vuole, con le sue
-indicazioni. Il pulsante porta con sé tre valori scelti dall'account manager: il codice del bando, il documento di gara scaricato
-e la ricerca. Finiscono nell'incarico di ciascun responsabile: è così che ricevono il documento su cui lavorare. Se un agente ha
+partire prima il programma che scarica il documento di gara, isolato, e poi le tre schede, che mette «da avviare» nella posta
+di chi ne risponde. Ognuno la avvia quando vuole, con le sue indicazioni. Il pulsante porta con sé due valori scelti
+dall'account manager: il codice del bando e la ricerca. Finiscono nell'incarico di ciascun responsabile, con il documento
+scaricato dal programma: è così che ricevono il documento su cui lavorare. Se un agente ha
 più responsabili, chi preme il pulsante sceglie chi lo fa.
 
 ---

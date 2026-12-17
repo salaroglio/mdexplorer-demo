@@ -14,11 +14,6 @@
       "from": "ricerca.avvia-giro",
       "type": "text"
     },
-    "capitolato": {
-      "description": "il documento di gara che l'account manager ha scaricato dal portale per quel bando",
-      "from": "ricerca.avvia-giro",
-      "type": "file"
-    },
     "ricerca": {
       "description": "la ricerca dell'account manager, con la domanda che lascia a ciascun responsabile",
       "from": "ricerca.avvia-giro",
@@ -35,14 +30,37 @@
       }
     },
     {
-      "id": "tecnica",
-      "agent": "responsabile-tecnico",
-      "title": "Scheda tecnica",
+      "id": "scarica",
+      "title": "Scarica il documento di gara",
+      "run": "citta-degli-agenti/gara/strumenti/scarica-documento-di-gara.mjs",
+      "args": [
+        "{codice}"
+      ],
+      "owner": "Account manager",
       "trigger": {
         "reply": "avvia-giro",
         "to": "ricerca"
       },
+      "produces": [
+        {
+          "id": "capitolato",
+          "path": "citta-degli-agenti/gara/documenti-di-gara/*-capitolato.md"
+        }
+      ]
+    },
+    {
+      "id": "tecnica",
+      "agent": "responsabile-tecnico",
+      "title": "Scheda tecnica",
+      "trigger": {
+        "after": [
+          "scarica"
+        ]
+      },
       "inputs": {
+        "capitolato": {
+          "from": "scarica.capitolato"
+        },
         "criterio": "2 — competenza",
         "attenzione": {
           "ask": "optional",
@@ -55,10 +73,14 @@
       "agent": "responsabile-legale",
       "title": "Scheda contrattuale",
       "trigger": {
-        "reply": "avvia-giro",
-        "to": "ricerca"
+        "after": [
+          "scarica"
+        ]
       },
       "inputs": {
+        "capitolato": {
+          "from": "scarica.capitolato"
+        },
         "criterio": "4 — rischio contrattuale"
       }
     },
@@ -67,10 +89,14 @@
       "agent": "responsabile-delivery",
       "title": "Scheda di delivery",
       "trigger": {
-        "reply": "avvia-giro",
-        "to": "ricerca"
+        "after": [
+          "scarica"
+        ]
       },
       "inputs": {
+        "capitolato": {
+          "from": "scarica.capitolato"
+        },
         "criterio": "3 — tempi di consegna"
       }
     },

@@ -87,7 +87,7 @@ modello, ma il contenuto è questo:
 
 ```text
 [ESITO] Tre procedure nuove sul portale:
-- NC-2027-014: compatibile; piattaforma (criterio 1), 53 giorni alla scadenza (criterio 5). Documento scaricato.
+- NC-2027-014: compatibile; piattaforma (criterio 1), 53 giorni alla scadenza (criterio 5).
 - NC-2027-012: non compatibile; rivendita di licenze (criterio 1) e solo 16 giorni (criterio 5).
 - NC-2027-011: non compatibile; manutenzione immobili, quindi lavori edili (criterio 1).
 citta-degli-agenti/gara/ricerche/ricerca-2027-03-08.md
@@ -101,13 +101,12 @@ casella, per scrivere all'agente con parole tue. Per ora sono **chiusi** tutti e
 
 ## Leggi la ricerca e approvala
 
-Sotto il messaggio, la riga rientrata **Da approvare: l'artefatto** è la richiesta di approvazione. Cliccala: ci sono **due
-file**, tutti e due «nella copia dell'agente»:
+Sotto il messaggio, la riga rientrata **Da approvare: l'artefatto** è la richiesta di approvazione. Cliccala: c'è **un
+file**, «nella copia dell'agente»: `citta-degli-agenti/gara/ricerche/ricerca-2027-03-08.md`, la ricerca, scritta
+dall'agente.
 
-- `citta-degli-agenti/gara/ricerche/ricerca-2027-03-08.md`, la ricerca, scritta dall'agente;
-- `citta-degli-agenti/gara/documenti-di-gara/NC-2027-014-capitolato.md`, il capitolato del bando compatibile. Non l'ha
-  scritto l'agente: l'ha copiato byte per byte il programma `citta-degli-agenti/gara/strumenti/scarica-documento-di-gara.mjs`,
-  che l'agente ha lanciato. Un documento ufficiale non si ricopia a mano.
+Il capitolato del bando non c'è ancora, ed è voluto: l'agente decide, non esegue. Lo scaricherà il workflow, con un
+**programma**, dopo che avrai premuto il pulsante (prova 4).
 
 ![La richiesta di approvazione della ricerca e del capitolato](../presentazione/assets/schermate/posta-approva-ricerca.png)
 
@@ -124,7 +123,7 @@ gli altri tre dicono «da valutare nel giro», e da chi); **Per i responsabili**
    scadenza di NC-2027-012 (24 marzo) sono **16 giorni**, a quella di NC-2027-014 (30 aprile) **53**. Tornano?
 3. Apri il [registro](../gara/registro-bandi.md): le due procedure già viste **non** sono nel messaggio. Perché?
 
-Poi torna alla richiesta e premi **Autorizza**: i due file entrano nel progetto, e la riga «Cerca i bandi» del giro diventa
+Poi torna alla richiesta e premi **Autorizza**: la ricerca entra nel progetto, e la riga «Cerca i bandi» del giro diventa
 verde. Solo adesso il pulsante «Avvia il giro» si apre. È una regola dell'app, non una cortesia dell'agente: un lavoro non
 passa avanti finché non hai approvato quello che lo giustifica.
 

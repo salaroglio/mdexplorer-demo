@@ -175,7 +175,7 @@ Il sito è un **file del progetto che lo simula**. In azienda sarebbe il sito ve
 
 Note:
 Tre documenti, tutti nel progetto, tutti apribili. Il documento di gara di ogni bando sta accanto al sito, in
-`portale-nordica/documenti/`: l'assistente non lo legge, lo scarica per i responsabili. Vale la pena aprirne uno prima di lanciare l'agente, per esempio il sito dei
+`portale-nordica/documenti/`: l'assistente non lo legge; lo scarica un programma del workflow per i responsabili. Vale la pena aprirne uno prima di lanciare l'agente, per esempio il sito dei
 bandi: così chi guarda sa cosa c'è dentro e potrà giudicare il risultato. Dire subito che il sito è simulato.
 
 ---
@@ -307,8 +307,8 @@ finisce il robot sparisce: se è ancora lì, sta ancora lavorando.
 
 Note:
 La posta è un elenco solo: i messaggi degli agenti e i lavori da approvare stanno insieme. Dopo la ricerca le voci sono due,
-tutte e due dell'account manager: il messaggio e il suo lavoro da approvare, con due file: la ricerca e il documento di gara
-scaricato.
+tutte e due dell'account manager: il messaggio e il suo lavoro da approvare, la ricerca. Il documento di gara arriva dopo il
+pulsante, scaricato da un programma del workflow.
 
 ---
 
@@ -424,7 +424,6 @@ si faccia la demo.
 ✔ letto tre documenti<br>
 ✔ scartato due bandi, dicendo perché<br>
 ✔ scritto la ricerca in un documento<br>
-✔ scaricato il documento di gara, con il programma del progetto<br>
 ✔ proposto un pulsante, chiuso finché non approvi
 </div>
 </div>

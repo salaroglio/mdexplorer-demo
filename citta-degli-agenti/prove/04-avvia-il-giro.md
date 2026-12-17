@@ -8,9 +8,12 @@ title: Avvia il giro e leggi le schede
 ## TL;DR
 
 Approvata la ricerca, premi «Avvia il giro su NC-2027-014» sotto il messaggio dell'account manager. Il pulsante porta nel
-giro tre valori (il codice del bando, il documento di gara, la ricerca) e il [workflow della gara](../gara/gara.workflow.md)
-mette le tre schede **da avviare** nella posta di chi ne risponde. Ogni responsabile la avvia quando vuole; il tecnico può
-dire su che cosa la scheda deve insistere.
+giro due valori (il codice del bando e la ricerca) e il [workflow della gara](../gara/gara.workflow.md) fa partire per primo
+uno **step programma**: MdExplorer esegue lui il programma che scarica il documento di gara. Poi mette le tre schede **da
+avviare** nella posta di chi ne risponde. Ogni responsabile la avvia quando vuole; il tecnico può dire su che cosa la
+scheda deve insistere.
+
+- Un lavoro esatto lo fa un programma, non un agente: copiare un documento ufficiale non si chiede a un modello.
 
 - Ogni scheda è un agente con un lavoro solo: il suo incarico è il suo prompt, riempito con i valori del giro.
 - Il valore che il workflow chiede a chi avvia lo step è un **entry point**: qui `attenzione`, facoltativo, per il tecnico.
@@ -20,15 +23,31 @@ dire su che cosa la scheda deve insistere.
 
 1. Nella posta clicca il messaggio di `account-manager` della prova 3.
 2. Sotto il testo c'è **Che cosa puoi rispondere a account-manager**, con il pulsante **Avvia il giro su NC-2027-014** e la
-   sua descrizione: il documento di gara e la ricerca su cui lavoreranno i responsabili. I percorsi li ha messi l'agente nel
-   pulsante.
+   sua descrizione: il codice del bando e la ricerca su cui lavoreranno i responsabili. Li ha messi l'agente nel pulsante.
 3. Premilo.
 
 Se il pulsante è chiuso e c'è scritto «Prima decidi sull'artefatto», non hai ancora approvato la ricerca: è lo step finale
 della prova 3. Se un agente avesse più responsabili (un team), sotto il pulsante comparirebbe «Chi lo fa?» con l'elenco
 delle persone: si sceglie lì.
 
-In **Da fare** compaiono subito tre righe **Da avviare**, una per scheda: «Scheda tecnica», «Scheda contrattuale», «Scheda di
+## Scarica il documento di gara, con un programma
+
+In **Da fare** compare una riga **Da avviare**: «Scarica il documento di gara». Non è un agente: è il programma
+`citta-degli-agenti/gara/strumenti/scarica-documento-di-gara.mjs`, con l'argomento `NC-2027-014`, di cui risponde
+l'account manager.
+
+1. Clicca la riga e premi **Avvia**.
+2. MdExplorer lancia il programma in una copia del ramo del giro, **isolato**: può scrivere solo nella sua copia, senza
+   rete. In pochi secondi lo step è **fatto**.
+3. Il file che il programma dichiara, `documenti-di-gara/NC-2027-014-capitolato.md`, entra nel ramo del giro, identico
+   al documento del portale. Non c'è niente da approvare: un programma che finisce bene ha fatto esattamente il suo lavoro.
+
+Se il bando non avesse un documento allegato, il programma si fermerebbe con un errore e lo step risulterebbe **non
+riuscito**, con il motivo: il giro aspetterebbe che il documento arrivi.
+
+## Le tre schede da avviare
+
+Dopo il download, in **Da fare** compaiono tre righe **Da avviare**, una per scheda: «Scheda tecnica», «Scheda contrattuale», «Scheda di
 delivery». Nel giro, i tre step «aspettano che il responsabile li avvii». Nessun agente ha scritto agli altri: lo chiede
 «il giro del workflow».
 

@@ -16,6 +16,8 @@ un lavoro solo, con il suo prompt e i suoi parametri. MdExplorer li unisce, li e
 
 - Il giro comincia **avviando il workflow** (l'icona accanto a questo documento nell'albero): si dà la pagina del portale,
   e la ricerca dell'account manager arriva nella sua posta da avviare; il pulsante «Avvia il giro su …» sceglie il bando.
+- Il documento di gara lo scarica uno **step programma**: MdExplorer esegue `strumenti/scarica-documento-di-gara.mjs`,
+  isolato, quando l'account manager lo avvia. Il file entra nel giro senza approvazione.
 - Le tre schede le avvia ciascun responsabile (il tecnico può indicare un punto su cui insistere); la sintesi la avvia il
   responsabile dell'offerta, che poi decide se partecipare con un pulsante.
 - Chi risponde di un agente può scegliere che i suoi step partano da soli; una scheda rifiutata si rifà con «Fai ripartire».
@@ -25,8 +27,8 @@ un lavoro solo, con il suo prompt e i suoi parametri. MdExplorer li unisce, li e
 ```plantuml(@workflow, ./gara.workflow.json)
 ```
 
-Ogni riquadro è un turno di lavoro: il nome in grassetto è lo step, sotto c'è l'agente; il riquadro bianco con la
-persona è la decisione del responsabile dell'offerta. Gli omini sono i ruoli di [responsabilita.md](responsabilita.md), con che cosa
+Ogni riquadro è un turno di lavoro: il nome in grassetto è lo step, sotto c'è l'agente; il riquadro tratteggiato è il
+programma che scarica il documento di gara; il riquadro bianco con la persona è la decisione del responsabile dell'offerta. Gli omini sono i ruoli di [responsabilita.md](responsabilita.md), con che cosa
 fanno: avviano, approvano, decidono. In verde i documenti che un lavoro legge, in lilla quelli che consegna; un esagono è
 un pulsante, un esito o un'attesa. Un clic sul riquadro apre la scheda dell'agente, uno su un file il documento.
 
